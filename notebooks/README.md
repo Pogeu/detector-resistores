@@ -45,6 +45,8 @@ fontes, condições e limitações das comparações recentes.
     faixas previamente identificados por máscaras de referência.
 14. `14_teste_integrado_hires.ipynb`: comparação exploratória de dois
     detectores com o mesmo leitor em 106 imagens com um resistor cada.
+15. `15_comparacao_leitura_pos_treino.ipynb`: compara os modelos Samu original
+    e ampliado com o mesmo leitor nessas 106 imagens e em limiares diferentes.
 
 ## Ambiente
 
