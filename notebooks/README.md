@@ -76,6 +76,9 @@ Os caminhos esperados dentro da raiz de dados são:
   no notebook ou no Git. A credencial anteriormente utilizada retornou 401.
 - `RESISTOR_WAIT_GPU=1` faz o notebook 12 aguardar a GPU ficar livre antes do
   treino; sem essa opção, ele falha se a memória disponível for insuficiente.
+- Para retomar um treino interrompido, defina `RESISTOR_RESUME_WEIGHTS` com o
+  caminho de `weights/last.pt` do próprio treino e execute novamente o notebook
+  12 no mesmo ambiente e com os mesmos caminhos de dados.
 
 Na pedrogpu os dados existentes estão em
 `/home/pedro/detector-resistores/data`. A execução desta branch foi separada em
