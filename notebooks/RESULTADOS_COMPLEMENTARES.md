@@ -82,8 +82,7 @@ O notebook 09 documenta o procedimento de exportação e auditoria sem salvar a
 chave. O arquivo de dataset citado por Muminović e Šokić retornou HTTP 404.
 
 O notebook 12 prepara o treino do YOLO11n com os dados ampliados, seguido de
-escolha de limiar na validação e teste no Samu. Uma execução está aguardando
-a GPU ficar livre na pedrogpu; seus resultados devem ser acrescentados somente
-após o término e conferência da execução.
+escolha de limiar na validação e teste no Samu. Os resultados desse treino
+devem ser acrescentados somente após o término e conferência da execução.
 Também falta um conjunto independente anotado com caixas, faixas, resistência
 e tolerância para validar o sistema completo em imagens com várias peças.
