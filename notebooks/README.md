@@ -8,6 +8,9 @@ Os resultados medidos e suas limitações estão em [RESULTADOS.md](RESULTADOS.m
 Os resumos numéricos estão em [resultados/](resultados/README.md).
 As prioridades para melhorar o trabalho, sem ampliar o escopo, estão em
 [MELHORIAS.md](MELHORIAS.md).
+A [pesquisa complementar](PESQUISA_COMPLEMENTAR.md) e os
+[resultados dos novos benchmarks](RESULTADOS_COMPLEMENTARES.md) descrevem as
+fontes, condições e limitações das comparações recentes.
 
 1. `01_dados_e_deteccao.ipynb`: inventário, divisão, pré-processamento,
    treinamento YOLO e avaliação de contagem e localização.
@@ -28,6 +31,20 @@ As prioridades para melhorar o trabalho, sem ampliar o escopo, estão em
    valores e tolerâncias quando as previsões anotadas estiverem disponíveis.
 7. `07_treino_faixas.ipynb`: treino e teste de um segmentador de faixas a
    partir de máscaras Barrettotte/HiRes, com grupos separados por valor.
+8. `08_benchmark_classico_controlado.ipynb`: comparação controlada de espaços
+   de cor, mediana e CLAHE, com seleção na validação do Samu.
+9. `09_dados_faixas_complementares.ipynb`: exportação e inventário do dataset
+   Jaymarks de faixas, quando uma credencial Roboflow válida estiver disponível.
+10. `10_ampliacao_dataset.ipynb`: amplia somente o treino com dados já baixados
+    do ResistorDataset de Harish, preservando validação e teste do Samu.
+11. `11_haar_cascade.ipynb`: comparação pareada do Haar externo com o detector
+    clássico e o YOLO nas mesmas imagens, com intervalos bootstrap.
+12. `12_treino_yolo_ampliado.ipynb`: treino e avaliação do YOLO com o conjunto
+    ampliado; requer GPU livre e os pesos iniciais genéricos locais.
+13. `13_classificadores_de_cor.ipynb`: k-NN e floresta aleatória em pixels de
+    faixas previamente identificados por máscaras de referência.
+14. `14_teste_integrado_hires.ipynb`: comparação exploratória de dois
+    detectores com o mesmo leitor em 106 imagens com um resistor cada.
 
 ## Ambiente
 
@@ -49,6 +66,16 @@ Os caminhos esperados dentro da raiz de dados são:
 - `sources/kaggle-eralpozcan/extracted/` e `sources/github-hires/` para o
   teste complementar do segmentador. Suas dependências fazem parte do extra
   `notebooks-hires`.
+- `derived/source-detectors/roboflow-resistordataset/` para o complemento do
+  notebook 10; `sources/github-jens-segaert/` para o Haar externo do notebook 11.
+  O repositório externo não informa uma licença de redistribuição; obtenha-o da
+  [fonte original](https://github.com/JensSegaert/Resistorvalue_OpenCV).
+  Se o OpenCV do ambiente não incluir `CascadeClassifier`, use uma instalação
+  isolada do OpenCV 4 e aponte `RESISTOR_OPENCV_EXTRA` para seu diretório.
+- O notebook 09 requer `ROBOFLOW_API_KEY` no ambiente. Nunca registre a chave
+  no notebook ou no Git. A credencial anteriormente utilizada retornou 401.
+- `RESISTOR_WAIT_GPU=1` faz o notebook 12 aguardar a GPU ficar livre antes do
+  treino; sem essa opção, ele falha se a memória disponível for insuficiente.
 
 Na pedrogpu os dados existentes estão em
 `/home/pedro/detector-resistores/data`. A execução desta branch foi separada em

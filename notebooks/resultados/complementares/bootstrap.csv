@@ -1,0 +1,4 @@
+metodo,f1_ic95_inferior,f1_ic95_superior,exata_positivas_ic95_inferior,exata_positivas_ic95_superior
+Haar externo,0.0,0.007353166726813423,0.08,0.21
+Distância ao fundo,0.22563909774436092,0.3905762927286106,0.56,0.75
+"YOLO Samu conf. 0,25",0.7301562956470932,0.9432314410480349,0.87975,0.98

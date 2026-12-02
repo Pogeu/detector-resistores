@@ -1,0 +1,23 @@
+{
+  "metodo": "floresta",
+  "espaco": "RGB",
+  "pixels_amostrados": 8220,
+  "imagens": 112,
+  "acuracia": 0.6635036496350365,
+  "f1_macro": 0.4943410921154618,
+  "suporte_por_cor": {
+    "preto": 1160,
+    "azul": 0,
+    "marrom": 1580,
+    "dourado": 1680,
+    "verde": 340,
+    "cinza": 180,
+    "laranja": 760,
+    "violeta": 0,
+    "vermelho": 1160,
+    "prateado": 0,
+    "branco": 580,
+    "amarelo": 780
+  },
+  "escopo": "pixels amostrados usando máscaras de referência; não avalia localização nem resistência"
+}
