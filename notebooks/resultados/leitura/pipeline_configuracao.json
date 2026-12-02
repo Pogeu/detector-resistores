@@ -1,0 +1,12 @@
+{
+  "detector": "geral_antigo",
+  "imgsz": 640,
+  "preprocessamento": "clahe",
+  "confianca_deteccao": 0.25,
+  "sha256_detector": "6179e76bea5e56f836b8eef27f9824ca6fdd46806f1e7a652cb61b517602855f",
+  "segmentador": "complementar",
+  "segmentador_sha256": "376b62c76e8698c4ea01b5826535a686e39fd76f2ed6ff316b2ebd45c65cca25",
+  "manifesto_validacao_sha256": "7317aa653ed2f0237695efd659c5a3fff355e32fd84b3ca75a84a556cb554dcd",
+  "resolucao_segmentacao": 256,
+  "selecionado_por": "acerto de valor, cobertura de faixas e contagem na validação"
+}

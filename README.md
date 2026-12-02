@@ -1,7 +1,8 @@
 # Detector de resistores
 
 > **Trabalho conforme a proposta atual:** consulte a [proposta aprovada](Proposta_Processamento_de_Sinais_2_Deteccao_de_Resistores_Pedro_Bastos.pdf),
-> [os notebooks](notebooks/README.md) e a [análise de melhorias](notebooks/MELHORIAS.md).
+> [os notebooks](notebooks/README.md), a [análise de melhorias](notebooks/MELHORIAS.md)
+> e o [diagnóstico de leitura e múltiplas peças](notebooks/RESULTADOS_LEITURA.md).
 > O escopo dessa implementação são imagens estáticas com resistores separados;
 > os scripts e relatórios históricos abaixo permanecem como referência.
 

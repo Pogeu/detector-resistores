@@ -1,0 +1,337 @@
+cena,metodo,fonte,grupo,valor_real,tolerancia_real,detectado,faixas_candidatas,candidato,tolerancia_candidata,valor_apresentado,status,candidato_correto,valor_correto,tolerancia_candidata_correta
+colagem-001,selecionado,5B-120R-T1-6_jpg.rf.rrZcbear2z0tNBugNYlF.jpg,5B-120R-T1,120.0,1.0,R1,brown|red|black|black|brown,120.0,1.0,,revisar,True,False,True
+colagem-001,selecionado,4B-100K-T5-10_jpg.rf.Ontvy94V3dU86bbcaVg6.jpg,4B-100K-T5,100000.0,5.0,,,,,,não detectado,False,False,False
+colagem-001,selecionado,4B-120K-T5-9_jpg.rf.esTwWndjDzhiyvjkb7FQ.jpg,4B-120K-T5,120000.0,5.0,R2,brown|red|yellow|gold,120000.0,5.0,,revisar,True,False,True
+colagem-001,selecionado,4B-1R5-T5-4_jpg.rf.HcKEcrWdElAe9deTLTpP.jpg,4B-1R5-T5,1.5,5.0,R3,brown|green|gold,1.5,20.0,,revisar,True,False,False
+colagem-001,samu_ampliado,5B-120R-T1-6_jpg.rf.rrZcbear2z0tNBugNYlF.jpg,5B-120R-T1,120.0,1.0,,,,,,não detectado,False,False,False
+colagem-001,samu_ampliado,4B-100K-T5-10_jpg.rf.Ontvy94V3dU86bbcaVg6.jpg,4B-100K-T5,100000.0,5.0,,,,,,não detectado,False,False,False
+colagem-001,samu_ampliado,4B-120K-T5-9_jpg.rf.esTwWndjDzhiyvjkb7FQ.jpg,4B-120K-T5,120000.0,5.0,,,,,,não detectado,False,False,False
+colagem-001,samu_ampliado,4B-1R5-T5-4_jpg.rf.HcKEcrWdElAe9deTLTpP.jpg,4B-1R5-T5,1.5,5.0,,,,,,não detectado,False,False,False
+colagem-001,pipeline_anterior,5B-120R-T1-6_jpg.rf.rrZcbear2z0tNBugNYlF.jpg,5B-120R-T1,120.0,1.0,R1,brown|red|black|black|brown,120.0,1.0,,revisar,True,False,True
+colagem-001,pipeline_anterior,4B-100K-T5-10_jpg.rf.Ontvy94V3dU86bbcaVg6.jpg,4B-100K-T5,100000.0,5.0,,,,,,não detectado,False,False,False
+colagem-001,pipeline_anterior,4B-120K-T5-9_jpg.rf.esTwWndjDzhiyvjkb7FQ.jpg,4B-120K-T5,120000.0,5.0,R3,brown|red|yellow|gold,120000.0,5.0,,revisar,True,False,True
+colagem-001,pipeline_anterior,4B-1R5-T5-4_jpg.rf.HcKEcrWdElAe9deTLTpP.jpg,4B-1R5-T5,1.5,5.0,R2,brown|green|gold|gold,1.5,5.0,,revisar,True,False,True
+colagem-002,selecionado,4B-390R-T5-6_jpg.rf.edTPGo77SZASniwswhVY.jpg,4B-390R-T5,390.0,5.0,R2,orange|grey|brown|gold,380.0,5.0,,revisar,False,False,True
+colagem-002,selecionado,4B-1K8-T5-9_jpg.rf.xvYXxmonk3UMJm38x5kj.jpg,4B-1K8-T5,1800.0,5.0,R1,,,,,revisar,False,False,False
+colagem-002,selecionado,4B-1K8-T5-1_jpg.rf.j6C06SMJDnyzPgrQQYQg.jpg,4B-1K8-T5,1800.0,5.0,R4,brown|grey|red|gold,1800.0,5.0,,revisar,True,False,True
+colagem-002,selecionado,4B-1K8-T5-4_jpg.rf.yAmaPg7ptZEsTHbBcVWG.jpg,4B-1K8-T5,1800.0,5.0,R3,brown|grey|red|gold,1800.0,5.0,,revisar,True,False,True
+colagem-002,samu_ampliado,4B-390R-T5-6_jpg.rf.edTPGo77SZASniwswhVY.jpg,4B-390R-T5,390.0,5.0,,,,,,não detectado,False,False,False
+colagem-002,samu_ampliado,4B-1K8-T5-9_jpg.rf.xvYXxmonk3UMJm38x5kj.jpg,4B-1K8-T5,1800.0,5.0,,,,,,não detectado,False,False,False
+colagem-002,samu_ampliado,4B-1K8-T5-1_jpg.rf.j6C06SMJDnyzPgrQQYQg.jpg,4B-1K8-T5,1800.0,5.0,,,,,,não detectado,False,False,False
+colagem-002,samu_ampliado,4B-1K8-T5-4_jpg.rf.yAmaPg7ptZEsTHbBcVWG.jpg,4B-1K8-T5,1800.0,5.0,,,,,,não detectado,False,False,False
+colagem-002,pipeline_anterior,4B-390R-T5-6_jpg.rf.edTPGo77SZASniwswhVY.jpg,4B-390R-T5,390.0,5.0,R2,orange|white|brown|gold,390.0,5.0,,revisar,True,False,True
+colagem-002,pipeline_anterior,4B-1K8-T5-9_jpg.rf.xvYXxmonk3UMJm38x5kj.jpg,4B-1K8-T5,1800.0,5.0,R1,brown|grey|red|gold,1800.0,5.0,,revisar,True,False,True
+colagem-002,pipeline_anterior,4B-1K8-T5-1_jpg.rf.j6C06SMJDnyzPgrQQYQg.jpg,4B-1K8-T5,1800.0,5.0,R4,brown|grey|red|gold,1800.0,5.0,,revisar,True,False,True
+colagem-002,pipeline_anterior,4B-1K8-T5-4_jpg.rf.yAmaPg7ptZEsTHbBcVWG.jpg,4B-1K8-T5,1800.0,5.0,R3,brown|grey|red|gold,1800.0,5.0,,revisar,True,False,True
+colagem-003,selecionado,5B-120R-T1-8_jpg.rf.hNcBCJu7HhLf856iDMAe.jpg,5B-120R-T1,120.0,1.0,R1,brown|brown|black|black|brown,110.0,1.0,,revisar,False,False,True
+colagem-003,selecionado,4B-39R-T5-8_jpg.rf.yQOludV6L2WvafEQ5Xhu.jpg,4B-39R-T5,39.0,5.0,R2,orange|black|gold,3.0,20.0,,revisar,False,False,False
+colagem-003,selecionado,4B-2M2-T5-7_jpg.rf.9LYCOW9E1IlY8OcsQ8kk.jpg,4B-2M2-T5,2200000.0,5.0,R3,red|red|green|gold,2200000.0,5.0,,revisar,True,False,True
+colagem-003,selecionado,4B-100K-T5-2_jpg.rf.QmWYKql5WOvuFeGRKiRq.jpg,4B-100K-T5,100000.0,5.0,R4,brown|grey|yellow|gold,180000.0,5.0,,revisar,False,False,True
+colagem-003,samu_ampliado,5B-120R-T1-8_jpg.rf.hNcBCJu7HhLf856iDMAe.jpg,5B-120R-T1,120.0,1.0,,,,,,não detectado,False,False,False
+colagem-003,samu_ampliado,4B-39R-T5-8_jpg.rf.yQOludV6L2WvafEQ5Xhu.jpg,4B-39R-T5,39.0,5.0,,,,,,não detectado,False,False,False
+colagem-003,samu_ampliado,4B-2M2-T5-7_jpg.rf.9LYCOW9E1IlY8OcsQ8kk.jpg,4B-2M2-T5,2200000.0,5.0,,,,,,não detectado,False,False,False
+colagem-003,samu_ampliado,4B-100K-T5-2_jpg.rf.QmWYKql5WOvuFeGRKiRq.jpg,4B-100K-T5,100000.0,5.0,,,,,,não detectado,False,False,False
+colagem-003,pipeline_anterior,5B-120R-T1-8_jpg.rf.hNcBCJu7HhLf856iDMAe.jpg,5B-120R-T1,120.0,1.0,R1,brown|red|black|black|brown,120.0,1.0,,revisar,True,False,True
+colagem-003,pipeline_anterior,4B-39R-T5-8_jpg.rf.yQOludV6L2WvafEQ5Xhu.jpg,4B-39R-T5,39.0,5.0,R2,orange|white|black|gold,39.0,5.0,,revisar,True,False,True
+colagem-003,pipeline_anterior,4B-2M2-T5-7_jpg.rf.9LYCOW9E1IlY8OcsQ8kk.jpg,4B-2M2-T5,2200000.0,5.0,R3,red|red|green|gold,2200000.0,5.0,,revisar,True,False,True
+colagem-003,pipeline_anterior,4B-100K-T5-2_jpg.rf.QmWYKql5WOvuFeGRKiRq.jpg,4B-100K-T5,100000.0,5.0,,,,,,não detectado,False,False,False
+colagem-004,selecionado,4B-2M2-T5-5_jpg.rf.dVUqdeR3oboBGJ4r6Mkx.jpg,4B-2M2-T5,2200000.0,5.0,,,,,,não detectado,False,False,False
+colagem-004,selecionado,4B-390K-T5-4_jpg.rf.q7aEvdPLX6nF2fRL2UKd.jpg,4B-390K-T5,390000.0,5.0,R1,orange|grey|yellow|gold,380000.0,5.0,,revisar,False,False,True
+colagem-004,selecionado,4B-39R-T5-1_jpg.rf.RMtoHqFsDMZx2sVT73tm.jpg,4B-39R-T5,39.0,5.0,R3,orange|black|brown|gold,300.0,5.0,,revisar,False,False,True
+colagem-004,selecionado,5B-240R-T1-4_jpg.rf.RG9J2XcemxUe6quNu4eL.jpg,5B-240R-T1,240.0,1.0,R2,red|yellow|black|black|brown,240.0,1.0,,revisar,True,False,True
+colagem-004,samu_ampliado,4B-2M2-T5-5_jpg.rf.dVUqdeR3oboBGJ4r6Mkx.jpg,4B-2M2-T5,2200000.0,5.0,,,,,,não detectado,False,False,False
+colagem-004,samu_ampliado,4B-390K-T5-4_jpg.rf.q7aEvdPLX6nF2fRL2UKd.jpg,4B-390K-T5,390000.0,5.0,R1,orange|grey|yellow|gold,380000.0,5.0,,revisar,False,False,True
+colagem-004,samu_ampliado,4B-39R-T5-1_jpg.rf.RMtoHqFsDMZx2sVT73tm.jpg,4B-39R-T5,39.0,5.0,,,,,,não detectado,False,False,False
+colagem-004,samu_ampliado,5B-240R-T1-4_jpg.rf.RG9J2XcemxUe6quNu4eL.jpg,5B-240R-T1,240.0,1.0,,,,,,não detectado,False,False,False
+colagem-004,pipeline_anterior,4B-2M2-T5-5_jpg.rf.dVUqdeR3oboBGJ4r6Mkx.jpg,4B-2M2-T5,2200000.0,5.0,,,,,,não detectado,False,False,False
+colagem-004,pipeline_anterior,4B-390K-T5-4_jpg.rf.q7aEvdPLX6nF2fRL2UKd.jpg,4B-390K-T5,390000.0,5.0,R1,orange|white|yellow|gold,390000.0,5.0,,revisar,True,False,True
+colagem-004,pipeline_anterior,4B-39R-T5-1_jpg.rf.RMtoHqFsDMZx2sVT73tm.jpg,4B-39R-T5,39.0,5.0,R3,orange|white|black|gold,39.0,5.0,,revisar,True,False,True
+colagem-004,pipeline_anterior,5B-240R-T1-4_jpg.rf.RG9J2XcemxUe6quNu4eL.jpg,5B-240R-T1,240.0,1.0,R2,red|yellow|black|black|brown,240.0,1.0,,revisar,True,False,True
+colagem-005,selecionado,4B-2M2-T5-10_jpg.rf.6uCcU8SA62SLG5qwrbc5.jpg,4B-2M2-T5,2200000.0,5.0,R1,red|red|green|gold,2200000.0,5.0,,revisar,True,False,True
+colagem-005,selecionado,4B-390K-T5-1_jpg.rf.43JHnd8WYeGAPCuciXIc.jpg,4B-390K-T5,390000.0,5.0,R2,orange|grey|yellow|gold,380000.0,5.0,,revisar,False,False,True
+colagem-005,selecionado,4B-120K-T5-2_jpg.rf.egYduv2WxBxrFDzzuAKT.jpg,4B-120K-T5,120000.0,5.0,R4,brown|red|yellow|gold,120000.0,5.0,,revisar,True,False,True
+colagem-005,selecionado,4B-390K-T5-8_jpg.rf.LuUvPA2QDEaavTY2a0tT.jpg,4B-390K-T5,390000.0,5.0,R3,orange|yellow|gold,3.4000000000000004,20.0,,revisar,False,False,False
+colagem-005,samu_ampliado,4B-2M2-T5-10_jpg.rf.6uCcU8SA62SLG5qwrbc5.jpg,4B-2M2-T5,2200000.0,5.0,,,,,,não detectado,False,False,False
+colagem-005,samu_ampliado,4B-390K-T5-1_jpg.rf.43JHnd8WYeGAPCuciXIc.jpg,4B-390K-T5,390000.0,5.0,,,,,,não detectado,False,False,False
+colagem-005,samu_ampliado,4B-120K-T5-2_jpg.rf.egYduv2WxBxrFDzzuAKT.jpg,4B-120K-T5,120000.0,5.0,,,,,,não detectado,False,False,False
+colagem-005,samu_ampliado,4B-390K-T5-8_jpg.rf.LuUvPA2QDEaavTY2a0tT.jpg,4B-390K-T5,390000.0,5.0,,,,,,não detectado,False,False,False
+colagem-005,pipeline_anterior,4B-2M2-T5-10_jpg.rf.6uCcU8SA62SLG5qwrbc5.jpg,4B-2M2-T5,2200000.0,5.0,R1,red|red|green|gold,2200000.0,5.0,,revisar,True,False,True
+colagem-005,pipeline_anterior,4B-390K-T5-1_jpg.rf.43JHnd8WYeGAPCuciXIc.jpg,4B-390K-T5,390000.0,5.0,R2,orange|white|yellow|gold,390000.0,5.0,,revisar,True,False,True
+colagem-005,pipeline_anterior,4B-120K-T5-2_jpg.rf.egYduv2WxBxrFDzzuAKT.jpg,4B-120K-T5,120000.0,5.0,,,,,,não detectado,False,False,False
+colagem-005,pipeline_anterior,4B-390K-T5-8_jpg.rf.LuUvPA2QDEaavTY2a0tT.jpg,4B-390K-T5,390000.0,5.0,R3,orange|white|yellow|gold,390000.0,5.0,,revisar,True,False,True
+colagem-006,selecionado,4B-1K8-T5-3_jpg.rf.yWsjNAO1nepr8z9IYVXb.jpg,4B-1K8-T5,1800.0,5.0,R2,brown|grey|red|gold,1800.0,5.0,,revisar,True,False,True
+colagem-006,selecionado,5B-120R-T1-9_jpg.rf.546JU6r2LAYFCRh7MAyY.jpg,5B-120R-T1,120.0,1.0,R1,brown|red|black|black|brown,120.0,1.0,,revisar,True,False,True
+colagem-006,selecionado,5B-300K-T1-5_jpg.rf.4FT3jT2CktLAYZHKIXWk.jpg,5B-300K-T1,300000.0,1.0,R3,red|black|black|orange|brown,200000.0,1.0,,revisar,False,False,True
+colagem-006,selecionado,4B-39R-T5-5_jpg.rf.V4xgkvHSSiwGqE26IYsc.jpg,4B-39R-T5,39.0,5.0,,,,,,não detectado,False,False,False
+colagem-006,samu_ampliado,4B-1K8-T5-3_jpg.rf.yWsjNAO1nepr8z9IYVXb.jpg,4B-1K8-T5,1800.0,5.0,,,,,,não detectado,False,False,False
+colagem-006,samu_ampliado,5B-120R-T1-9_jpg.rf.546JU6r2LAYFCRh7MAyY.jpg,5B-120R-T1,120.0,1.0,,,,,,não detectado,False,False,False
+colagem-006,samu_ampliado,5B-300K-T1-5_jpg.rf.4FT3jT2CktLAYZHKIXWk.jpg,5B-300K-T1,300000.0,1.0,,,,,,não detectado,False,False,False
+colagem-006,samu_ampliado,4B-39R-T5-5_jpg.rf.V4xgkvHSSiwGqE26IYsc.jpg,4B-39R-T5,39.0,5.0,,,,,,não detectado,False,False,False
+colagem-006,pipeline_anterior,4B-1K8-T5-3_jpg.rf.yWsjNAO1nepr8z9IYVXb.jpg,4B-1K8-T5,1800.0,5.0,R2,brown|grey|red|gold,1800.0,5.0,,revisar,True,False,True
+colagem-006,pipeline_anterior,5B-120R-T1-9_jpg.rf.546JU6r2LAYFCRh7MAyY.jpg,5B-120R-T1,120.0,1.0,R1,brown|red|black|black|brown,120.0,1.0,,revisar,True,False,True
+colagem-006,pipeline_anterior,5B-300K-T1-5_jpg.rf.4FT3jT2CktLAYZHKIXWk.jpg,5B-300K-T1,300000.0,1.0,R4,orange|black|black|orange|brown,300000.0,1.0,,revisar,True,False,True
+colagem-006,pipeline_anterior,4B-39R-T5-5_jpg.rf.V4xgkvHSSiwGqE26IYsc.jpg,4B-39R-T5,39.0,5.0,R3,orange|white|black|gold,39.0,5.0,,revisar,True,False,True
+colagem-007,selecionado,4B-390R-T5-8_jpg.rf.XnvGswUT7mAtwOvOBP89.jpg,4B-390R-T5,390.0,5.0,,,,,,não detectado,False,False,False
+colagem-007,selecionado,4B-100K-T5-4_jpg.rf.ruUA0USXIodlm781FGNK.jpg,4B-100K-T5,100000.0,5.0,R1,brown|black|yellow|gold,100000.0,5.0,,revisar,True,False,True
+colagem-007,selecionado,4B-39R-T5-2_jpg.rf.KuPGyalfGyKoq8Hmczdp.jpg,4B-39R-T5,39.0,5.0,R2,orange|black|gold,3.0,20.0,,revisar,False,False,False
+colagem-007,selecionado,5B-120R-T1-1_jpg.rf.SMeA2oetApVT2jSBUyML.jpg,5B-120R-T1,120.0,1.0,R3,brown|red|black|black|brown,120.0,1.0,,revisar,True,False,True
+colagem-007,samu_ampliado,4B-390R-T5-8_jpg.rf.XnvGswUT7mAtwOvOBP89.jpg,4B-390R-T5,390.0,5.0,,,,,,não detectado,False,False,False
+colagem-007,samu_ampliado,4B-100K-T5-4_jpg.rf.ruUA0USXIodlm781FGNK.jpg,4B-100K-T5,100000.0,5.0,,,,,,não detectado,False,False,False
+colagem-007,samu_ampliado,4B-39R-T5-2_jpg.rf.KuPGyalfGyKoq8Hmczdp.jpg,4B-39R-T5,39.0,5.0,,,,,,não detectado,False,False,False
+colagem-007,samu_ampliado,5B-120R-T1-1_jpg.rf.SMeA2oetApVT2jSBUyML.jpg,5B-120R-T1,120.0,1.0,R1,brown|red|black|black|brown,120.0,1.0,,revisar,True,False,True
+colagem-007,pipeline_anterior,4B-390R-T5-8_jpg.rf.XnvGswUT7mAtwOvOBP89.jpg,4B-390R-T5,390.0,5.0,,,,,,não detectado,False,False,False
+colagem-007,pipeline_anterior,4B-100K-T5-4_jpg.rf.ruUA0USXIodlm781FGNK.jpg,4B-100K-T5,100000.0,5.0,R1,brown|black|yellow|gold,100000.0,5.0,,revisar,True,False,True
+colagem-007,pipeline_anterior,4B-39R-T5-2_jpg.rf.KuPGyalfGyKoq8Hmczdp.jpg,4B-39R-T5,39.0,5.0,R2,orange|white|black|gold,39.0,5.0,,revisar,True,False,True
+colagem-007,pipeline_anterior,5B-120R-T1-1_jpg.rf.SMeA2oetApVT2jSBUyML.jpg,5B-120R-T1,120.0,1.0,R3,brown|red|black|black|brown,120.0,1.0,,revisar,True,False,True
+colagem-008,selecionado,4B-120K-T5-6_jpg.rf.VcGshF6BKvJaU7ihwWTK.jpg,4B-120K-T5,120000.0,5.0,R1,brown|red|yellow|gold,120000.0,5.0,,revisar,True,False,True
+colagem-008,selecionado,4B-1R5-T5-5_jpg.rf.JRL6lhqUH8uoJEZafaM3.jpg,4B-1R5-T5,1.5,5.0,R2,brown|green|gold|gold,1.5,5.0,,revisar,True,False,True
+colagem-008,selecionado,4B-23R-T5-4_jpg.rf.TOHgAO25L3M3BX5ReIzr.jpg,4B-23R-T5,23.0,5.0,R4,red|red|black|gold,22.0,5.0,,revisar,False,False,True
+colagem-008,selecionado,5B-200K-T1-9_jpg.rf.f5RPo1Iw4O9DYEp4gVSG.jpg,5B-200K-T1,200000.0,1.0,R3,red|black|black|orange|brown,200000.0,1.0,,revisar,True,False,True
+colagem-008,samu_ampliado,4B-120K-T5-6_jpg.rf.VcGshF6BKvJaU7ihwWTK.jpg,4B-120K-T5,120000.0,5.0,,,,,,não detectado,False,False,False
+colagem-008,samu_ampliado,4B-1R5-T5-5_jpg.rf.JRL6lhqUH8uoJEZafaM3.jpg,4B-1R5-T5,1.5,5.0,,,,,,não detectado,False,False,False
+colagem-008,samu_ampliado,4B-23R-T5-4_jpg.rf.TOHgAO25L3M3BX5ReIzr.jpg,4B-23R-T5,23.0,5.0,R1,red|red|black|gold,22.0,5.0,,revisar,False,False,True
+colagem-008,samu_ampliado,5B-200K-T1-9_jpg.rf.f5RPo1Iw4O9DYEp4gVSG.jpg,5B-200K-T1,200000.0,1.0,R2,red|black|black|orange|brown,200000.0,1.0,,revisar,True,False,True
+colagem-008,pipeline_anterior,4B-120K-T5-6_jpg.rf.VcGshF6BKvJaU7ihwWTK.jpg,4B-120K-T5,120000.0,5.0,R1,brown|red|yellow|gold,120000.0,5.0,,revisar,True,False,True
+colagem-008,pipeline_anterior,4B-1R5-T5-5_jpg.rf.JRL6lhqUH8uoJEZafaM3.jpg,4B-1R5-T5,1.5,5.0,,,,,,não detectado,False,False,False
+colagem-008,pipeline_anterior,4B-23R-T5-4_jpg.rf.TOHgAO25L3M3BX5ReIzr.jpg,4B-23R-T5,23.0,5.0,R3,red|red|black|gold,22.0,5.0,,revisar,False,False,True
+colagem-008,pipeline_anterior,5B-200K-T1-9_jpg.rf.f5RPo1Iw4O9DYEp4gVSG.jpg,5B-200K-T1,200000.0,1.0,R2,red|black|black|orange|brown,200000.0,1.0,,revisar,True,False,True
+colagem-009,selecionado,5B-120R-T1-5_jpg.rf.CLidkKr1Y8mSCCWFbPJQ.jpg,5B-120R-T1,120.0,1.0,R2,brown|red|black|black|brown,120.0,1.0,,revisar,True,False,True
+colagem-009,selecionado,4B-39R-T5-7_jpg.rf.NBwBqklRJDzy5QflMaL9.jpg,4B-39R-T5,39.0,5.0,R1,orange|black|gold,3.0,20.0,,revisar,False,False,False
+colagem-009,selecionado,4B-100K-T5-7_jpg.rf.tCDtWVsvTaM9R2WqPoHB.jpg,4B-100K-T5,100000.0,5.0,R3,brown|grey|yellow|gold,180000.0,5.0,,revisar,False,False,True
+colagem-009,selecionado,4B-390R-T5-4_jpg.rf.Oq2eAoje9EQXtc1f8T3O.jpg,4B-390R-T5,390.0,5.0,R4,orange|grey|white|brown|gold,3890.0,5.0,,revisar,False,False,True
+colagem-009,samu_ampliado,5B-120R-T1-5_jpg.rf.CLidkKr1Y8mSCCWFbPJQ.jpg,5B-120R-T1,120.0,1.0,,,,,,não detectado,False,False,False
+colagem-009,samu_ampliado,4B-39R-T5-7_jpg.rf.NBwBqklRJDzy5QflMaL9.jpg,4B-39R-T5,39.0,5.0,,,,,,não detectado,False,False,False
+colagem-009,samu_ampliado,4B-100K-T5-7_jpg.rf.tCDtWVsvTaM9R2WqPoHB.jpg,4B-100K-T5,100000.0,5.0,,,,,,não detectado,False,False,False
+colagem-009,samu_ampliado,4B-390R-T5-4_jpg.rf.Oq2eAoje9EQXtc1f8T3O.jpg,4B-390R-T5,390.0,5.0,,,,,,não detectado,False,False,False
+colagem-009,pipeline_anterior,5B-120R-T1-5_jpg.rf.CLidkKr1Y8mSCCWFbPJQ.jpg,5B-120R-T1,120.0,1.0,R1,brown|red|black|black|brown,120.0,1.0,,revisar,True,False,True
+colagem-009,pipeline_anterior,4B-39R-T5-7_jpg.rf.NBwBqklRJDzy5QflMaL9.jpg,4B-39R-T5,39.0,5.0,R2,orange|white|black|brown|gold,3900.0,5.0,,revisar,False,False,True
+colagem-009,pipeline_anterior,4B-100K-T5-7_jpg.rf.tCDtWVsvTaM9R2WqPoHB.jpg,4B-100K-T5,100000.0,5.0,R3,brown|black|yellow|gold,100000.0,5.0,,revisar,True,False,True
+colagem-009,pipeline_anterior,4B-390R-T5-4_jpg.rf.Oq2eAoje9EQXtc1f8T3O.jpg,4B-390R-T5,390.0,5.0,R4,orange|white|brown|gold,390.0,5.0,,revisar,True,False,True
+colagem-010,selecionado,5B-240R-T1-2_jpg.rf.TVEplAfGfY5btwOXFbZj.jpg,5B-240R-T1,240.0,1.0,R2,red|yellow|black|black|brown,240.0,1.0,,revisar,True,False,True
+colagem-010,selecionado,4B-1K8-T5-2_jpg.rf.jJcl1wWddQdp2rt66O8t.jpg,4B-1K8-T5,1800.0,5.0,R1,brown|grey|red|gold,1800.0,5.0,,revisar,True,False,True
+colagem-010,selecionado,5B-240R-T1-5_jpg.rf.2ZpLOPT5Q2SuUyf1EhGH.jpg,5B-240R-T1,240.0,1.0,R3,red|yellow|black|black|brown,240.0,1.0,,revisar,True,False,True
+colagem-010,selecionado,5B-240R-T1-7_jpg.rf.4V0zg53ihb9x799JlvRg.jpg,5B-240R-T1,240.0,1.0,R4,red|yellow|black|black|brown,240.0,1.0,,revisar,True,False,True
+colagem-010,samu_ampliado,5B-240R-T1-2_jpg.rf.TVEplAfGfY5btwOXFbZj.jpg,5B-240R-T1,240.0,1.0,,,,,,não detectado,False,False,False
+colagem-010,samu_ampliado,4B-1K8-T5-2_jpg.rf.jJcl1wWddQdp2rt66O8t.jpg,4B-1K8-T5,1800.0,5.0,,,,,,não detectado,False,False,False
+colagem-010,samu_ampliado,5B-240R-T1-5_jpg.rf.2ZpLOPT5Q2SuUyf1EhGH.jpg,5B-240R-T1,240.0,1.0,,,,,,não detectado,False,False,False
+colagem-010,samu_ampliado,5B-240R-T1-7_jpg.rf.4V0zg53ihb9x799JlvRg.jpg,5B-240R-T1,240.0,1.0,,,,,,não detectado,False,False,False
+colagem-010,pipeline_anterior,5B-240R-T1-2_jpg.rf.TVEplAfGfY5btwOXFbZj.jpg,5B-240R-T1,240.0,1.0,R2,red|yellow|black|black|brown,240.0,1.0,,revisar,True,False,True
+colagem-010,pipeline_anterior,4B-1K8-T5-2_jpg.rf.jJcl1wWddQdp2rt66O8t.jpg,4B-1K8-T5,1800.0,5.0,R1,brown|grey|red|gold,1800.0,5.0,,revisar,True,False,True
+colagem-010,pipeline_anterior,5B-240R-T1-5_jpg.rf.2ZpLOPT5Q2SuUyf1EhGH.jpg,5B-240R-T1,240.0,1.0,R4,red|yellow|black|black|brown,240.0,1.0,,revisar,True,False,True
+colagem-010,pipeline_anterior,5B-240R-T1-7_jpg.rf.4V0zg53ihb9x799JlvRg.jpg,5B-240R-T1,240.0,1.0,R3,red|yellow|black|black|brown,240.0,1.0,,revisar,True,False,True
+colagem-011,selecionado,5B-120R-T1-3_jpg.rf.2bOkc2Rww5p5NaZMNNXa.jpg,5B-120R-T1,120.0,1.0,R1,brown|red|black|black|brown,120.0,1.0,,revisar,True,False,True
+colagem-011,selecionado,4B-100R-T5-10_jpg.rf.SEO2wkPAKJiBR2jeM3Bo.jpg,4B-100R-T5,100.0,5.0,R2,brown|black|brown|gold,100.0,5.0,,revisar,True,False,True
+colagem-011,selecionado,4B-1K8-T5-5_jpg.rf.Q9tPVkbjuLzjn95OK8BX.jpg,4B-1K8-T5,1800.0,5.0,R4,brown|grey|red|gold,1800.0,5.0,,revisar,True,False,True
+colagem-011,selecionado,5B-120R-T1-7_jpg.rf.cddYpQHEeEMWJAGdGlNs.jpg,5B-120R-T1,120.0,1.0,R3,brown|red|black|black|brown,120.0,1.0,,revisar,True,False,True
+colagem-011,samu_ampliado,5B-120R-T1-3_jpg.rf.2bOkc2Rww5p5NaZMNNXa.jpg,5B-120R-T1,120.0,1.0,,,,,,não detectado,False,False,False
+colagem-011,samu_ampliado,4B-100R-T5-10_jpg.rf.SEO2wkPAKJiBR2jeM3Bo.jpg,4B-100R-T5,100.0,5.0,,,,,,não detectado,False,False,False
+colagem-011,samu_ampliado,4B-1K8-T5-5_jpg.rf.Q9tPVkbjuLzjn95OK8BX.jpg,4B-1K8-T5,1800.0,5.0,,,,,,não detectado,False,False,False
+colagem-011,samu_ampliado,5B-120R-T1-7_jpg.rf.cddYpQHEeEMWJAGdGlNs.jpg,5B-120R-T1,120.0,1.0,,,,,,não detectado,False,False,False
+colagem-011,pipeline_anterior,5B-120R-T1-3_jpg.rf.2bOkc2Rww5p5NaZMNNXa.jpg,5B-120R-T1,120.0,1.0,R2,brown|red|black|black|brown,120.0,1.0,,revisar,True,False,True
+colagem-011,pipeline_anterior,4B-100R-T5-10_jpg.rf.SEO2wkPAKJiBR2jeM3Bo.jpg,4B-100R-T5,100.0,5.0,R1,brown|black|brown|gold,100.0,5.0,,revisar,True,False,True
+colagem-011,pipeline_anterior,4B-1K8-T5-5_jpg.rf.Q9tPVkbjuLzjn95OK8BX.jpg,4B-1K8-T5,1800.0,5.0,R4,brown|grey|red|gold,1800.0,5.0,,revisar,True,False,True
+colagem-011,pipeline_anterior,5B-120R-T1-7_jpg.rf.cddYpQHEeEMWJAGdGlNs.jpg,5B-120R-T1,120.0,1.0,R3,brown|red|black|black|brown,120.0,1.0,,revisar,True,False,True
+colagem-012,selecionado,4B-390K-T5-10_jpg.rf.YAl92IgiROggEygGTkYt.jpg,4B-390K-T5,390000.0,5.0,R1,orange|grey|yellow|gold,380000.0,5.0,,revisar,False,False,True
+colagem-012,selecionado,4B-2M2-T5-6_jpg.rf.yuaWmz7sdGfXFOcCODLt.jpg,4B-2M2-T5,2200000.0,5.0,R2,red|red|green|gold,2200000.0,5.0,,revisar,True,False,True
+colagem-012,selecionado,4B-120K-T5-1_jpg.rf.8oWIpKCrVQCWStso5Mp8.jpg,4B-120K-T5,120000.0,5.0,R4,brown|red|yellow|gold,120000.0,5.0,,revisar,True,False,True
+colagem-012,selecionado,4B-1R5-T5-6_jpg.rf.obAYx9eDjAhS9D44TY8r.jpg,4B-1R5-T5,1.5,5.0,R3,brown|green|gold|gold,1.5,5.0,,revisar,True,False,True
+colagem-012,samu_ampliado,4B-390K-T5-10_jpg.rf.YAl92IgiROggEygGTkYt.jpg,4B-390K-T5,390000.0,5.0,,,,,,não detectado,False,False,False
+colagem-012,samu_ampliado,4B-2M2-T5-6_jpg.rf.yuaWmz7sdGfXFOcCODLt.jpg,4B-2M2-T5,2200000.0,5.0,,,,,,não detectado,False,False,False
+colagem-012,samu_ampliado,4B-120K-T5-1_jpg.rf.8oWIpKCrVQCWStso5Mp8.jpg,4B-120K-T5,120000.0,5.0,,,,,,não detectado,False,False,False
+colagem-012,samu_ampliado,4B-1R5-T5-6_jpg.rf.obAYx9eDjAhS9D44TY8r.jpg,4B-1R5-T5,1.5,5.0,,,,,,não detectado,False,False,False
+colagem-012,pipeline_anterior,4B-390K-T5-10_jpg.rf.YAl92IgiROggEygGTkYt.jpg,4B-390K-T5,390000.0,5.0,,,,,,não detectado,False,False,False
+colagem-012,pipeline_anterior,4B-2M2-T5-6_jpg.rf.yuaWmz7sdGfXFOcCODLt.jpg,4B-2M2-T5,2200000.0,5.0,R1,red|red|green|gold,2200000.0,5.0,,revisar,True,False,True
+colagem-012,pipeline_anterior,4B-120K-T5-1_jpg.rf.8oWIpKCrVQCWStso5Mp8.jpg,4B-120K-T5,120000.0,5.0,R5,brown|red|yellow|gold,120000.0,5.0,,revisar,True,False,True
+colagem-012,pipeline_anterior,4B-1R5-T5-6_jpg.rf.obAYx9eDjAhS9D44TY8r.jpg,4B-1R5-T5,1.5,5.0,R4,brown|green|gold|gold,1.5,5.0,,revisar,True,False,True
+colagem-013,selecionado,4B-390R-T5-3_jpg.rf.T1hr91vuQ1tZOGGwbuNp.jpg,4B-390R-T5,390.0,5.0,R2,orange|black|brown|gold,300.0,5.0,,revisar,False,False,True
+colagem-013,selecionado,5B-240R-T1-1_jpg.rf.fKQUo9P3d5o4ILPhKEtl.jpg,5B-240R-T1,240.0,1.0,R1,red|yellow|black|black|brown,240.0,1.0,,revisar,True,False,True
+colagem-013,selecionado,4B-1R5-T5-7_jpg.rf.NEtSRej1dv7UL6MfVzGa.jpg,4B-1R5-T5,1.5,5.0,R4,brown|green|gold|gold,1.5,5.0,,revisar,True,False,True
+colagem-013,selecionado,4B-23R-T5-10_jpg.rf.UAZqOPNeh38PMaekuAPL.jpg,4B-23R-T5,23.0,5.0,R3,red|red|black|gold,22.0,5.0,,revisar,False,False,True
+colagem-013,samu_ampliado,4B-390R-T5-3_jpg.rf.T1hr91vuQ1tZOGGwbuNp.jpg,4B-390R-T5,390.0,5.0,,,,,,não detectado,False,False,False
+colagem-013,samu_ampliado,5B-240R-T1-1_jpg.rf.fKQUo9P3d5o4ILPhKEtl.jpg,5B-240R-T1,240.0,1.0,,,,,,não detectado,False,False,False
+colagem-013,samu_ampliado,4B-1R5-T5-7_jpg.rf.NEtSRej1dv7UL6MfVzGa.jpg,4B-1R5-T5,1.5,5.0,,,,,,não detectado,False,False,False
+colagem-013,samu_ampliado,4B-23R-T5-10_jpg.rf.UAZqOPNeh38PMaekuAPL.jpg,4B-23R-T5,23.0,5.0,,,,,,não detectado,False,False,False
+colagem-013,pipeline_anterior,4B-390R-T5-3_jpg.rf.T1hr91vuQ1tZOGGwbuNp.jpg,4B-390R-T5,390.0,5.0,,,,,,não detectado,False,False,False
+colagem-013,pipeline_anterior,5B-240R-T1-1_jpg.rf.fKQUo9P3d5o4ILPhKEtl.jpg,5B-240R-T1,240.0,1.0,R1,red|yellow|black|black|brown,240.0,1.0,,revisar,True,False,True
+colagem-013,pipeline_anterior,4B-1R5-T5-7_jpg.rf.NEtSRej1dv7UL6MfVzGa.jpg,4B-1R5-T5,1.5,5.0,R3,brown|green|gold|gold,1.5,5.0,,revisar,True,False,True
+colagem-013,pipeline_anterior,4B-23R-T5-10_jpg.rf.UAZqOPNeh38PMaekuAPL.jpg,4B-23R-T5,23.0,5.0,,,,,,não detectado,False,False,False
+colagem-014,selecionado,4B-390R-T5-7_jpg.rf.QSKWDCXe7ZmW64jgKF5i.jpg,4B-390R-T5,390.0,5.0,R2,orange|brown|gold,3.1,20.0,,revisar,False,False,False
+colagem-014,selecionado,4B-100K-T5-5_jpg.rf.mtiNLgbyzWX0F4u1Ux5H.jpg,4B-100K-T5,100000.0,5.0,R1,brown|grey|yellow|gold,180000.0,5.0,,revisar,False,False,True
+colagem-014,selecionado,4B-39R-T5-4_jpg.rf.FVXQLKU3ph1tw8LjhtAn.jpg,4B-39R-T5,39.0,5.0,R3,orange|black|gold,3.0,20.0,,revisar,False,False,False
+colagem-014,selecionado,4B-100K-T5-1_jpg.rf.fT6OQERvJMvrmzCsMhhW.jpg,4B-100K-T5,100000.0,5.0,R4,brown|black|yellow|gold,100000.0,5.0,,revisar,True,False,True
+colagem-014,samu_ampliado,4B-390R-T5-7_jpg.rf.QSKWDCXe7ZmW64jgKF5i.jpg,4B-390R-T5,390.0,5.0,,,,,,não detectado,False,False,False
+colagem-014,samu_ampliado,4B-100K-T5-5_jpg.rf.mtiNLgbyzWX0F4u1Ux5H.jpg,4B-100K-T5,100000.0,5.0,R1,brown|grey|yellow|gold,180000.0,5.0,,revisar,False,False,True
+colagem-014,samu_ampliado,4B-39R-T5-4_jpg.rf.FVXQLKU3ph1tw8LjhtAn.jpg,4B-39R-T5,39.0,5.0,,,,,,não detectado,False,False,False
+colagem-014,samu_ampliado,4B-100K-T5-1_jpg.rf.fT6OQERvJMvrmzCsMhhW.jpg,4B-100K-T5,100000.0,5.0,,,,,,não detectado,False,False,False
+colagem-014,pipeline_anterior,4B-390R-T5-7_jpg.rf.QSKWDCXe7ZmW64jgKF5i.jpg,4B-390R-T5,390.0,5.0,,,,,,não detectado,False,False,False
+colagem-014,pipeline_anterior,4B-100K-T5-5_jpg.rf.mtiNLgbyzWX0F4u1Ux5H.jpg,4B-100K-T5,100000.0,5.0,R1,brown|black|yellow|gold,100000.0,5.0,,revisar,True,False,True
+colagem-014,pipeline_anterior,4B-39R-T5-4_jpg.rf.FVXQLKU3ph1tw8LjhtAn.jpg,4B-39R-T5,39.0,5.0,R3,orange|white|black|gold,39.0,5.0,,revisar,True,False,True
+colagem-014,pipeline_anterior,4B-100K-T5-1_jpg.rf.fT6OQERvJMvrmzCsMhhW.jpg,4B-100K-T5,100000.0,5.0,R4,brown|black|yellow|gold,100000.0,5.0,,revisar,True,False,True
+colagem-015,selecionado,5B-120R-T1-2_jpg.rf.BaxhzhmETvWEPo5NXmRc.jpg,5B-120R-T1,120.0,1.0,R1,brown|brown|black|black|brown,110.0,1.0,,revisar,False,False,True
+colagem-015,selecionado,5B-200K-T1-4_jpg.rf.MrAFlSbCDs8nwA2qoWmq.jpg,5B-200K-T1,200000.0,1.0,R2,red|black|black|orange|brown,200000.0,1.0,,revisar,True,False,True
+colagem-015,selecionado,5B-240R-T1-8_jpg.rf.GWeL4ltSiBLzS7cQKIKm.jpg,5B-240R-T1,240.0,1.0,R4,red|yellow|black|black|brown,240.0,1.0,,revisar,True,False,True
+colagem-015,selecionado,4B-100K-T5-3_jpg.rf.a6XHNuEqJGUIg9w14oje.jpg,4B-100K-T5,100000.0,5.0,R3,brown|grey|yellow|gold,180000.0,5.0,,revisar,False,False,True
+colagem-015,samu_ampliado,5B-120R-T1-2_jpg.rf.BaxhzhmETvWEPo5NXmRc.jpg,5B-120R-T1,120.0,1.0,,,,,,não detectado,False,False,False
+colagem-015,samu_ampliado,5B-200K-T1-4_jpg.rf.MrAFlSbCDs8nwA2qoWmq.jpg,5B-200K-T1,200000.0,1.0,R1,red|black|black|orange|brown,200000.0,1.0,,revisar,True,False,True
+colagem-015,samu_ampliado,5B-240R-T1-8_jpg.rf.GWeL4ltSiBLzS7cQKIKm.jpg,5B-240R-T1,240.0,1.0,,,,,,não detectado,False,False,False
+colagem-015,samu_ampliado,4B-100K-T5-3_jpg.rf.a6XHNuEqJGUIg9w14oje.jpg,4B-100K-T5,100000.0,5.0,,,,,,não detectado,False,False,False
+colagem-015,pipeline_anterior,5B-120R-T1-2_jpg.rf.BaxhzhmETvWEPo5NXmRc.jpg,5B-120R-T1,120.0,1.0,R1,brown|red|black|black|brown,120.0,1.0,,revisar,True,False,True
+colagem-015,pipeline_anterior,5B-200K-T1-4_jpg.rf.MrAFlSbCDs8nwA2qoWmq.jpg,5B-200K-T1,200000.0,1.0,R2,red|black|black|orange|brown,200000.0,1.0,,revisar,True,False,True
+colagem-015,pipeline_anterior,5B-240R-T1-8_jpg.rf.GWeL4ltSiBLzS7cQKIKm.jpg,5B-240R-T1,240.0,1.0,R4,red|yellow|black|black|brown,240.0,1.0,,revisar,True,False,True
+colagem-015,pipeline_anterior,4B-100K-T5-3_jpg.rf.a6XHNuEqJGUIg9w14oje.jpg,4B-100K-T5,100000.0,5.0,R3,brown|black|yellow|gold,100000.0,5.0,,revisar,True,False,True
+colagem-016,selecionado,5B-200K-T1-2_jpg.rf.PoAbyiQyituv4PzH3VqO.jpg,5B-200K-T1,200000.0,1.0,R1,red|black|black|orange|brown,200000.0,1.0,,revisar,True,False,True
+colagem-016,selecionado,5B-240R-T1-3_jpg.rf.m1TnflPsgbnL3xZBADP9.jpg,5B-240R-T1,240.0,1.0,R2,red|yellow|black|black|brown,240.0,1.0,,revisar,True,False,True
+colagem-016,selecionado,4B-120K-T5-5_jpg.rf.fx3jKePTrY04WTLnp0xJ.jpg,4B-120K-T5,120000.0,5.0,R3,brown|red|yellow|gold,120000.0,5.0,,revisar,True,False,True
+colagem-016,selecionado,5B-200K-T1-7_jpg.rf.xEsSOFEF76VkKOHKi5un.jpg,5B-200K-T1,200000.0,1.0,R4,red|black|black|orange|brown,200000.0,1.0,,revisar,True,False,True
+colagem-016,samu_ampliado,5B-200K-T1-2_jpg.rf.PoAbyiQyituv4PzH3VqO.jpg,5B-200K-T1,200000.0,1.0,,,,,,não detectado,False,False,False
+colagem-016,samu_ampliado,5B-240R-T1-3_jpg.rf.m1TnflPsgbnL3xZBADP9.jpg,5B-240R-T1,240.0,1.0,,,,,,não detectado,False,False,False
+colagem-016,samu_ampliado,4B-120K-T5-5_jpg.rf.fx3jKePTrY04WTLnp0xJ.jpg,4B-120K-T5,120000.0,5.0,,,,,,não detectado,False,False,False
+colagem-016,samu_ampliado,5B-200K-T1-7_jpg.rf.xEsSOFEF76VkKOHKi5un.jpg,5B-200K-T1,200000.0,1.0,,,,,,não detectado,False,False,False
+colagem-016,pipeline_anterior,5B-200K-T1-2_jpg.rf.PoAbyiQyituv4PzH3VqO.jpg,5B-200K-T1,200000.0,1.0,R1,red|black|black|orange|brown,200000.0,1.0,,revisar,True,False,True
+colagem-016,pipeline_anterior,5B-240R-T1-3_jpg.rf.m1TnflPsgbnL3xZBADP9.jpg,5B-240R-T1,240.0,1.0,R2,red|yellow|black|black|brown,240.0,1.0,,revisar,True,False,True
+colagem-016,pipeline_anterior,4B-120K-T5-5_jpg.rf.fx3jKePTrY04WTLnp0xJ.jpg,4B-120K-T5,120000.0,5.0,R3,brown|red|yellow|gold,120000.0,5.0,,revisar,True,False,True
+colagem-016,pipeline_anterior,5B-200K-T1-7_jpg.rf.xEsSOFEF76VkKOHKi5un.jpg,5B-200K-T1,200000.0,1.0,R4,red|black|black|orange|brown,200000.0,1.0,,revisar,True,False,True
+colagem-017,selecionado,4B-23R-T5-1_jpg.rf.2Udb0Nri762ifdGvIy83.jpg,4B-23R-T5,23.0,5.0,R2,red|red|black|gold,22.0,5.0,,revisar,False,False,True
+colagem-017,selecionado,5B-120R-T1-10_jpg.rf.mgEjnqoEOzYGdMlUZ3oD.jpg,5B-120R-T1,120.0,1.0,R1,brown|red|black|black|brown,120.0,1.0,,revisar,True,False,True
+colagem-017,selecionado,4B-1K8-T5-8_jpg.rf.6rSr26CoXfWeGF0VPPpk.jpg,4B-1K8-T5,1800.0,5.0,,,,,,não detectado,False,False,False
+colagem-017,selecionado,4B-390K-T5-6_jpg.rf.Yjq3v3YJuORgSf1z0mQv.jpg,4B-390K-T5,390000.0,5.0,R3,orange|grey|yellow|gold,380000.0,5.0,,revisar,False,False,True
+colagem-017,samu_ampliado,4B-23R-T5-1_jpg.rf.2Udb0Nri762ifdGvIy83.jpg,4B-23R-T5,23.0,5.0,,,,,,não detectado,False,False,False
+colagem-017,samu_ampliado,5B-120R-T1-10_jpg.rf.mgEjnqoEOzYGdMlUZ3oD.jpg,5B-120R-T1,120.0,1.0,,,,,,não detectado,False,False,False
+colagem-017,samu_ampliado,4B-1K8-T5-8_jpg.rf.6rSr26CoXfWeGF0VPPpk.jpg,4B-1K8-T5,1800.0,5.0,,,,,,não detectado,False,False,False
+colagem-017,samu_ampliado,4B-390K-T5-6_jpg.rf.Yjq3v3YJuORgSf1z0mQv.jpg,4B-390K-T5,390000.0,5.0,,,,,,não detectado,False,False,False
+colagem-017,pipeline_anterior,4B-23R-T5-1_jpg.rf.2Udb0Nri762ifdGvIy83.jpg,4B-23R-T5,23.0,5.0,R2,red|red|black|gold,22.0,5.0,,revisar,False,False,True
+colagem-017,pipeline_anterior,5B-120R-T1-10_jpg.rf.mgEjnqoEOzYGdMlUZ3oD.jpg,5B-120R-T1,120.0,1.0,R1,brown|red|black|black|brown,120.0,1.0,,revisar,True,False,True
+colagem-017,pipeline_anterior,4B-1K8-T5-8_jpg.rf.6rSr26CoXfWeGF0VPPpk.jpg,4B-1K8-T5,1800.0,5.0,R4,brown|grey|red|gold,1800.0,5.0,,revisar,True,False,True
+colagem-017,pipeline_anterior,4B-390K-T5-6_jpg.rf.Yjq3v3YJuORgSf1z0mQv.jpg,4B-390K-T5,390000.0,5.0,R6,orange|white|yellow|gold,390000.0,5.0,,revisar,True,False,True
+colagem-018,selecionado,4B-390K-T5-2_jpg.rf.H8ezFyaa5zpWYUCZ37CW.jpg,4B-390K-T5,390000.0,5.0,R1,orange|yellow|gold,3.4000000000000004,20.0,,revisar,False,False,False
+colagem-018,selecionado,4B-390R-T5-5_jpg.rf.Q3pylDw4E9Y6aotwCEuk.jpg,4B-390R-T5,390.0,5.0,R2,orange|green|brown|gold,350.0,5.0,,revisar,False,False,True
+colagem-018,selecionado,4B-120K-T5-8_jpg.rf.cYOQTuInb0tCWcLaoBsv.jpg,4B-120K-T5,120000.0,5.0,R3,brown|red|yellow|gold,120000.0,5.0,,revisar,True,False,True
+colagem-018,selecionado,5B-240R-T1-6_jpg.rf.iAsgJpnmBuWrGE56xZls.jpg,5B-240R-T1,240.0,1.0,R4,red|yellow|black|black|brown,240.0,1.0,,revisar,True,False,True
+colagem-018,samu_ampliado,4B-390K-T5-2_jpg.rf.H8ezFyaa5zpWYUCZ37CW.jpg,4B-390K-T5,390000.0,5.0,,,,,,não detectado,False,False,False
+colagem-018,samu_ampliado,4B-390R-T5-5_jpg.rf.Q3pylDw4E9Y6aotwCEuk.jpg,4B-390R-T5,390.0,5.0,,,,,,não detectado,False,False,False
+colagem-018,samu_ampliado,4B-120K-T5-8_jpg.rf.cYOQTuInb0tCWcLaoBsv.jpg,4B-120K-T5,120000.0,5.0,,,,,,não detectado,False,False,False
+colagem-018,samu_ampliado,5B-240R-T1-6_jpg.rf.iAsgJpnmBuWrGE56xZls.jpg,5B-240R-T1,240.0,1.0,,,,,,não detectado,False,False,False
+colagem-018,pipeline_anterior,4B-390K-T5-2_jpg.rf.H8ezFyaa5zpWYUCZ37CW.jpg,4B-390K-T5,390000.0,5.0,,,,,,não detectado,False,False,False
+colagem-018,pipeline_anterior,4B-390R-T5-5_jpg.rf.Q3pylDw4E9Y6aotwCEuk.jpg,4B-390R-T5,390.0,5.0,,,,,,não detectado,False,False,False
+colagem-018,pipeline_anterior,4B-120K-T5-8_jpg.rf.cYOQTuInb0tCWcLaoBsv.jpg,4B-120K-T5,120000.0,5.0,,,,,,não detectado,False,False,False
+colagem-018,pipeline_anterior,5B-240R-T1-6_jpg.rf.iAsgJpnmBuWrGE56xZls.jpg,5B-240R-T1,240.0,1.0,R1,red|yellow|black|black|brown,240.0,1.0,,revisar,True,False,True
+colagem-019,selecionado,4B-39R-T5-6_jpg.rf.VoWInJ6xOGkkhUiR6VU8.jpg,4B-39R-T5,39.0,5.0,R2,orange|black|gold,3.0,20.0,,revisar,False,False,False
+colagem-019,selecionado,4B-100R-T5-9_jpg.rf.dTF084w9xS0Eu8s3ug3S.jpg,4B-100R-T5,100.0,5.0,R1,brown|black|brown|gold,100.0,5.0,,revisar,True,False,True
+colagem-019,selecionado,4B-2M2-T5-2_jpg.rf.4kXIydgTIWaSApVUmiQN.jpg,4B-2M2-T5,2200000.0,5.0,R3,red|red|green|gold,2200000.0,5.0,,revisar,True,False,True
+colagem-019,selecionado,4B-390K-T5-5_jpg.rf.f4pqYWOS005ECSuuXejQ.jpg,4B-390K-T5,390000.0,5.0,R4,orange|yellow|gold,3.4000000000000004,20.0,,revisar,False,False,False
+colagem-019,samu_ampliado,4B-39R-T5-6_jpg.rf.VoWInJ6xOGkkhUiR6VU8.jpg,4B-39R-T5,39.0,5.0,,,,,,não detectado,False,False,False
+colagem-019,samu_ampliado,4B-100R-T5-9_jpg.rf.dTF084w9xS0Eu8s3ug3S.jpg,4B-100R-T5,100.0,5.0,R1,brown|black|brown|gold,100.0,5.0,,revisar,True,False,True
+colagem-019,samu_ampliado,4B-2M2-T5-2_jpg.rf.4kXIydgTIWaSApVUmiQN.jpg,4B-2M2-T5,2200000.0,5.0,,,,,,não detectado,False,False,False
+colagem-019,samu_ampliado,4B-390K-T5-5_jpg.rf.f4pqYWOS005ECSuuXejQ.jpg,4B-390K-T5,390000.0,5.0,R2,orange|yellow|gold,3.4000000000000004,20.0,,revisar,False,False,False
+colagem-019,pipeline_anterior,4B-39R-T5-6_jpg.rf.VoWInJ6xOGkkhUiR6VU8.jpg,4B-39R-T5,39.0,5.0,R2,orange|white|black|gold,39.0,5.0,,revisar,True,False,True
+colagem-019,pipeline_anterior,4B-100R-T5-9_jpg.rf.dTF084w9xS0Eu8s3ug3S.jpg,4B-100R-T5,100.0,5.0,R1,,,,,revisar,False,False,False
+colagem-019,pipeline_anterior,4B-2M2-T5-2_jpg.rf.4kXIydgTIWaSApVUmiQN.jpg,4B-2M2-T5,2200000.0,5.0,,,,,,não detectado,False,False,False
+colagem-019,pipeline_anterior,4B-390K-T5-5_jpg.rf.f4pqYWOS005ECSuuXejQ.jpg,4B-390K-T5,390000.0,5.0,,,,,,não detectado,False,False,False
+colagem-020,selecionado,4B-100K-T5-9_jpg.rf.uAwmHhCkcjwQ4CtnCiBf.jpg,4B-100K-T5,100000.0,5.0,R2,brown|black|yellow|gold,100000.0,5.0,,revisar,True,False,True
+colagem-020,selecionado,4B-390K-T5-7_jpg.rf.l1b7RUHX2Gvb7wWkINsa.jpg,4B-390K-T5,390000.0,5.0,R1,orange|yellow|gold,3.4000000000000004,20.0,,revisar,False,False,False
+colagem-020,selecionado,4B-1K8-T5-7_jpg.rf.pGQIPQY4kYSIHOSIRHu9.jpg,4B-1K8-T5,1800.0,5.0,R4,brown|grey|black|red|gold,18000.0,5.0,,revisar,False,False,True
+colagem-020,selecionado,4B-39R-T5-9_jpg.rf.FZ7VMcQqJn4RBofh1IQl.jpg,4B-39R-T5,39.0,5.0,R3,orange|black|gold,3.0,20.0,,revisar,False,False,False
+colagem-020,samu_ampliado,4B-100K-T5-9_jpg.rf.uAwmHhCkcjwQ4CtnCiBf.jpg,4B-100K-T5,100000.0,5.0,,,,,,não detectado,False,False,False
+colagem-020,samu_ampliado,4B-390K-T5-7_jpg.rf.l1b7RUHX2Gvb7wWkINsa.jpg,4B-390K-T5,390000.0,5.0,,,,,,não detectado,False,False,False
+colagem-020,samu_ampliado,4B-1K8-T5-7_jpg.rf.pGQIPQY4kYSIHOSIRHu9.jpg,4B-1K8-T5,1800.0,5.0,,,,,,não detectado,False,False,False
+colagem-020,samu_ampliado,4B-39R-T5-9_jpg.rf.FZ7VMcQqJn4RBofh1IQl.jpg,4B-39R-T5,39.0,5.0,,,,,,não detectado,False,False,False
+colagem-020,pipeline_anterior,4B-100K-T5-9_jpg.rf.uAwmHhCkcjwQ4CtnCiBf.jpg,4B-100K-T5,100000.0,5.0,,,,,,não detectado,False,False,False
+colagem-020,pipeline_anterior,4B-390K-T5-7_jpg.rf.l1b7RUHX2Gvb7wWkINsa.jpg,4B-390K-T5,390000.0,5.0,R1,orange|white|yellow|gold,390000.0,5.0,,revisar,True,False,True
+colagem-020,pipeline_anterior,4B-1K8-T5-7_jpg.rf.pGQIPQY4kYSIHOSIRHu9.jpg,4B-1K8-T5,1800.0,5.0,R4,brown|grey|red|gold,1800.0,5.0,,revisar,True,False,True
+colagem-020,pipeline_anterior,4B-39R-T5-9_jpg.rf.FZ7VMcQqJn4RBofh1IQl.jpg,4B-39R-T5,39.0,5.0,R3,orange|white|black|gold,39.0,5.0,,revisar,True,False,True
+colagem-021,selecionado,4B-120K-T5-10_jpg.rf.oRhuubUHTbhfQSQKmSaw.jpg,4B-120K-T5,120000.0,5.0,,,,,,não detectado,False,False,False
+colagem-021,selecionado,4B-23R-T5-2_jpg.rf.NpDkruYBRnvtGHh2RZcR.jpg,4B-23R-T5,23.0,5.0,R1,red|red|black|gold,22.0,5.0,,revisar,False,False,True
+colagem-021,selecionado,5B-200K-T1-1_jpg.rf.SMgC7wBR2fxPoF0tQd4O.jpg,5B-200K-T1,200000.0,1.0,R3,red|black|black|orange|brown,200000.0,1.0,,revisar,True,False,True
+colagem-021,selecionado,4B-390R-T5-2_jpg.rf.FsJjKCoVdvR6zVRMoGOB.jpg,4B-390R-T5,390.0,5.0,R2,orange|brown|gold,3.1,20.0,,revisar,False,False,False
+colagem-021,samu_ampliado,4B-120K-T5-10_jpg.rf.oRhuubUHTbhfQSQKmSaw.jpg,4B-120K-T5,120000.0,5.0,,,,,,não detectado,False,False,False
+colagem-021,samu_ampliado,4B-23R-T5-2_jpg.rf.NpDkruYBRnvtGHh2RZcR.jpg,4B-23R-T5,23.0,5.0,,,,,,não detectado,False,False,False
+colagem-021,samu_ampliado,5B-200K-T1-1_jpg.rf.SMgC7wBR2fxPoF0tQd4O.jpg,5B-200K-T1,200000.0,1.0,,,,,,não detectado,False,False,False
+colagem-021,samu_ampliado,4B-390R-T5-2_jpg.rf.FsJjKCoVdvR6zVRMoGOB.jpg,4B-390R-T5,390.0,5.0,,,,,,não detectado,False,False,False
+colagem-021,pipeline_anterior,4B-120K-T5-10_jpg.rf.oRhuubUHTbhfQSQKmSaw.jpg,4B-120K-T5,120000.0,5.0,R1,brown|red|yellow|gold,120000.0,5.0,,revisar,True,False,True
+colagem-021,pipeline_anterior,4B-23R-T5-2_jpg.rf.NpDkruYBRnvtGHh2RZcR.jpg,4B-23R-T5,23.0,5.0,R2,red|red|black|gold,22.0,5.0,,revisar,False,False,True
+colagem-021,pipeline_anterior,5B-200K-T1-1_jpg.rf.SMgC7wBR2fxPoF0tQd4O.jpg,5B-200K-T1,200000.0,1.0,R4,red|black|black|orange|brown,200000.0,1.0,,revisar,True,False,True
+colagem-021,pipeline_anterior,4B-390R-T5-2_jpg.rf.FsJjKCoVdvR6zVRMoGOB.jpg,4B-390R-T5,390.0,5.0,R3,orange|white|brown|gold,390.0,5.0,,revisar,True,False,True
+colagem-022,selecionado,4B-1R5-T5-1_jpg.rf.4MKigbuhjO8FUC7lDocg.jpg,4B-1R5-T5,1.5,5.0,R1,brown|green|gold|gold,1.5,5.0,,revisar,True,False,True
+colagem-022,selecionado,4B-1K8-T5-6_jpg.rf.TQRbfB4FcKnkyJag4Ftn.jpg,4B-1K8-T5,1800.0,5.0,R2,brown|grey|red|gold,1800.0,5.0,,revisar,True,False,True
+colagem-022,selecionado,4B-390K-T5-3_jpg.rf.RrNWjIh7yEkVonAjrX2d.jpg,4B-390K-T5,390000.0,5.0,,,,,,não detectado,False,False,False
+colagem-022,selecionado,4B-39R-T5-10_jpg.rf.27RQzyvzXFAy0nNU87Bw.jpg,4B-39R-T5,39.0,5.0,,,,,,não detectado,False,False,False
+colagem-022,samu_ampliado,4B-1R5-T5-1_jpg.rf.4MKigbuhjO8FUC7lDocg.jpg,4B-1R5-T5,1.5,5.0,,,,,,não detectado,False,False,False
+colagem-022,samu_ampliado,4B-1K8-T5-6_jpg.rf.TQRbfB4FcKnkyJag4Ftn.jpg,4B-1K8-T5,1800.0,5.0,,,,,,não detectado,False,False,False
+colagem-022,samu_ampliado,4B-390K-T5-3_jpg.rf.RrNWjIh7yEkVonAjrX2d.jpg,4B-390K-T5,390000.0,5.0,,,,,,não detectado,False,False,False
+colagem-022,samu_ampliado,4B-39R-T5-10_jpg.rf.27RQzyvzXFAy0nNU87Bw.jpg,4B-39R-T5,39.0,5.0,,,,,,não detectado,False,False,False
+colagem-022,pipeline_anterior,4B-1R5-T5-1_jpg.rf.4MKigbuhjO8FUC7lDocg.jpg,4B-1R5-T5,1.5,5.0,R1,brown|green|gold|gold,1.5,5.0,,revisar,True,False,True
+colagem-022,pipeline_anterior,4B-1K8-T5-6_jpg.rf.TQRbfB4FcKnkyJag4Ftn.jpg,4B-1K8-T5,1800.0,5.0,R2,brown|grey|red|gold,1800.0,5.0,,revisar,True,False,True
+colagem-022,pipeline_anterior,4B-390K-T5-3_jpg.rf.RrNWjIh7yEkVonAjrX2d.jpg,4B-390K-T5,390000.0,5.0,R3,orange|white|yellow|gold,390000.0,5.0,,revisar,True,False,True
+colagem-022,pipeline_anterior,4B-39R-T5-10_jpg.rf.27RQzyvzXFAy0nNU87Bw.jpg,4B-39R-T5,39.0,5.0,R4,orange|white|black|gold,39.0,5.0,,revisar,True,False,True
+colagem-023,selecionado,5B-200K-T1-8_jpg.rf.91EYtFMlgWbZXVdbzreX.jpg,5B-200K-T1,200000.0,1.0,R1,red|black|black|red|brown,20000.0,1.0,,revisar,False,False,True
+colagem-023,selecionado,5B-240R-T1-9_jpg.rf.2rDhlQmsIFpb8cwSrN5L.jpg,5B-240R-T1,240.0,1.0,R2,red|yellow|black|black|brown,240.0,1.0,,revisar,True,False,True
+colagem-023,selecionado,4B-2M2-T5-9_jpg.rf.W1cjLQXlkq8vxDtEbVZL.jpg,4B-2M2-T5,2200000.0,5.0,R4,red|red|green|gold,2200000.0,5.0,,revisar,True,False,True
+colagem-023,selecionado,4B-2M2-T5-4_jpg.rf.xmJGGNSkWWafJH3ueU3F.jpg,4B-2M2-T5,2200000.0,5.0,R3,red|red|green|gold,2200000.0,5.0,,revisar,True,False,True
+colagem-023,samu_ampliado,5B-200K-T1-8_jpg.rf.91EYtFMlgWbZXVdbzreX.jpg,5B-200K-T1,200000.0,1.0,R1,red|black|black|red|brown,20000.0,1.0,,revisar,False,False,True
+colagem-023,samu_ampliado,5B-240R-T1-9_jpg.rf.2rDhlQmsIFpb8cwSrN5L.jpg,5B-240R-T1,240.0,1.0,,,,,,não detectado,False,False,False
+colagem-023,samu_ampliado,4B-2M2-T5-9_jpg.rf.W1cjLQXlkq8vxDtEbVZL.jpg,4B-2M2-T5,2200000.0,5.0,,,,,,não detectado,False,False,False
+colagem-023,samu_ampliado,4B-2M2-T5-4_jpg.rf.xmJGGNSkWWafJH3ueU3F.jpg,4B-2M2-T5,2200000.0,5.0,,,,,,não detectado,False,False,False
+colagem-023,pipeline_anterior,5B-200K-T1-8_jpg.rf.91EYtFMlgWbZXVdbzreX.jpg,5B-200K-T1,200000.0,1.0,R1,red|black|black|orange|brown,200000.0,1.0,,revisar,True,False,True
+colagem-023,pipeline_anterior,5B-240R-T1-9_jpg.rf.2rDhlQmsIFpb8cwSrN5L.jpg,5B-240R-T1,240.0,1.0,R2,red|yellow|black|black|brown,240.0,1.0,,revisar,True,False,True
+colagem-023,pipeline_anterior,4B-2M2-T5-9_jpg.rf.W1cjLQXlkq8vxDtEbVZL.jpg,4B-2M2-T5,2200000.0,5.0,R4,red|red|green|gold,,,,revisar,False,False,False
+colagem-023,pipeline_anterior,4B-2M2-T5-4_jpg.rf.xmJGGNSkWWafJH3ueU3F.jpg,4B-2M2-T5,2200000.0,5.0,R3,red|red|green|gold,2200000.0,5.0,,revisar,True,False,True
+colagem-024,selecionado,4B-100K-T5-6_jpg.rf.9wu5JGmrDSySMzAw8I9T.jpg,4B-100K-T5,100000.0,5.0,R1,brown|black|yellow|gold,100000.0,5.0,,revisar,True,False,True
+colagem-024,selecionado,5B-240R-T1-10_jpg.rf.Wzmd7DQuRSrUL26VUKli.jpg,5B-240R-T1,240.0,1.0,R2,red|yellow|black|black|brown,240.0,1.0,,revisar,True,False,True
+colagem-024,selecionado,4B-100R-T5-2_jpg.rf.DkLQaKOzkam9H8kDXG6Z.jpg,4B-100R-T5,100.0,5.0,R4,brown|black|brown|gold,100.0,5.0,,revisar,True,False,True
+colagem-024,selecionado,5B-200K-T1-5_jpg.rf.4ugQMQDvJA5nvos9i7V0.jpg,5B-200K-T1,200000.0,1.0,R3,red|black|black|orange|brown,200000.0,1.0,,revisar,True,False,True
+colagem-024,samu_ampliado,4B-100K-T5-6_jpg.rf.9wu5JGmrDSySMzAw8I9T.jpg,4B-100K-T5,100000.0,5.0,,,,,,não detectado,False,False,False
+colagem-024,samu_ampliado,5B-240R-T1-10_jpg.rf.Wzmd7DQuRSrUL26VUKli.jpg,5B-240R-T1,240.0,1.0,,,,,,não detectado,False,False,False
+colagem-024,samu_ampliado,4B-100R-T5-2_jpg.rf.DkLQaKOzkam9H8kDXG6Z.jpg,4B-100R-T5,100.0,5.0,,,,,,não detectado,False,False,False
+colagem-024,samu_ampliado,5B-200K-T1-5_jpg.rf.4ugQMQDvJA5nvos9i7V0.jpg,5B-200K-T1,200000.0,1.0,,,,,,não detectado,False,False,False
+colagem-024,pipeline_anterior,4B-100K-T5-6_jpg.rf.9wu5JGmrDSySMzAw8I9T.jpg,4B-100K-T5,100000.0,5.0,R1,brown|black|yellow|gold,100000.0,5.0,,revisar,True,False,True
+colagem-024,pipeline_anterior,5B-240R-T1-10_jpg.rf.Wzmd7DQuRSrUL26VUKli.jpg,5B-240R-T1,240.0,1.0,,,,,,não detectado,False,False,False
+colagem-024,pipeline_anterior,4B-100R-T5-2_jpg.rf.DkLQaKOzkam9H8kDXG6Z.jpg,4B-100R-T5,100.0,5.0,R3,brown|black|brown|gold,100.0,5.0,,revisar,True,False,True
+colagem-024,pipeline_anterior,5B-200K-T1-5_jpg.rf.4ugQMQDvJA5nvos9i7V0.jpg,5B-200K-T1,200000.0,1.0,R2,red|black|black|orange|brown,200000.0,1.0,,revisar,True,False,True
+colagem-025,selecionado,4B-1R5-T5-9_jpg.rf.a9eEP90ivumZCB1Nuofm.jpg,4B-1R5-T5,1.5,5.0,R1,,,,,revisar,False,False,False
+colagem-025,selecionado,4B-120K-T5-7_jpg.rf.991MtpVVIWOUlCUlD7K5.jpg,4B-120K-T5,120000.0,5.0,,,,,,não detectado,False,False,False
+colagem-025,selecionado,4B-120K-T5-3_jpg.rf.d7ONKwv56yjT8wYCRj71.jpg,4B-120K-T5,120000.0,5.0,R2,brown|red|yellow|gold,120000.0,5.0,,revisar,True,False,True
+colagem-025,selecionado,4B-1R5-T5-2_jpg.rf.hVVNpwrbJodwi3hadrxB.jpg,4B-1R5-T5,1.5,5.0,R3,brown|green|gold|gold,1.5,5.0,,revisar,True,False,True
+colagem-025,samu_ampliado,4B-1R5-T5-9_jpg.rf.a9eEP90ivumZCB1Nuofm.jpg,4B-1R5-T5,1.5,5.0,,,,,,não detectado,False,False,False
+colagem-025,samu_ampliado,4B-120K-T5-7_jpg.rf.991MtpVVIWOUlCUlD7K5.jpg,4B-120K-T5,120000.0,5.0,,,,,,não detectado,False,False,False
+colagem-025,samu_ampliado,4B-120K-T5-3_jpg.rf.d7ONKwv56yjT8wYCRj71.jpg,4B-120K-T5,120000.0,5.0,,,,,,não detectado,False,False,False
+colagem-025,samu_ampliado,4B-1R5-T5-2_jpg.rf.hVVNpwrbJodwi3hadrxB.jpg,4B-1R5-T5,1.5,5.0,,,,,,não detectado,False,False,False
+colagem-025,pipeline_anterior,4B-1R5-T5-9_jpg.rf.a9eEP90ivumZCB1Nuofm.jpg,4B-1R5-T5,1.5,5.0,R1,orange|orange|green|gold,3300000.0,5.0,,revisar,False,False,True
+colagem-025,pipeline_anterior,4B-120K-T5-7_jpg.rf.991MtpVVIWOUlCUlD7K5.jpg,4B-120K-T5,120000.0,5.0,R2,brown|red|yellow|gold,120000.0,5.0,,revisar,True,False,True
+colagem-025,pipeline_anterior,4B-120K-T5-3_jpg.rf.d7ONKwv56yjT8wYCRj71.jpg,4B-120K-T5,120000.0,5.0,R3,brown|red|yellow|gold,120000.0,5.0,,revisar,True,False,True
+colagem-025,pipeline_anterior,4B-1R5-T5-2_jpg.rf.hVVNpwrbJodwi3hadrxB.jpg,4B-1R5-T5,1.5,5.0,,,,,,não detectado,False,False,False
+colagem-026,selecionado,4B-390K-T5-9_jpg.rf.AAQDr5JBwluw4YhsBPUd.jpg,4B-390K-T5,390000.0,5.0,R2,orange|grey|yellow|gold,380000.0,5.0,,revisar,False,False,True
+colagem-026,selecionado,4B-2M2-T5-1_jpg.rf.JbAZeNpjjrdzJohuKfL1.jpg,4B-2M2-T5,2200000.0,5.0,R1,red|red|green|gold,2200000.0,5.0,,revisar,True,False,True
+colagem-026,selecionado,4B-100R-T5-4_jpg.rf.UYy3BJBiKG3kG99wjmuz.jpg,4B-100R-T5,100.0,5.0,R4,brown|black|brown|gold,100.0,5.0,,revisar,True,False,True
+colagem-026,selecionado,4B-2M2-T5-8_jpg.rf.pT6BfcgS6rw35iGSKvVT.jpg,4B-2M2-T5,2200000.0,5.0,R3,red|red|green|gold,2200000.0,5.0,,revisar,True,False,True
+colagem-026,samu_ampliado,4B-390K-T5-9_jpg.rf.AAQDr5JBwluw4YhsBPUd.jpg,4B-390K-T5,390000.0,5.0,,,,,,não detectado,False,False,False
+colagem-026,samu_ampliado,4B-2M2-T5-1_jpg.rf.JbAZeNpjjrdzJohuKfL1.jpg,4B-2M2-T5,2200000.0,5.0,,,,,,não detectado,False,False,False
+colagem-026,samu_ampliado,4B-100R-T5-4_jpg.rf.UYy3BJBiKG3kG99wjmuz.jpg,4B-100R-T5,100.0,5.0,,,,,,não detectado,False,False,False
+colagem-026,samu_ampliado,4B-2M2-T5-8_jpg.rf.pT6BfcgS6rw35iGSKvVT.jpg,4B-2M2-T5,2200000.0,5.0,,,,,,não detectado,False,False,False
+colagem-026,pipeline_anterior,4B-390K-T5-9_jpg.rf.AAQDr5JBwluw4YhsBPUd.jpg,4B-390K-T5,390000.0,5.0,R2,orange|white|yellow|gold,390000.0,5.0,,revisar,True,False,True
+colagem-026,pipeline_anterior,4B-2M2-T5-1_jpg.rf.JbAZeNpjjrdzJohuKfL1.jpg,4B-2M2-T5,2200000.0,5.0,R1,red|red|green|gold,2200000.0,5.0,,revisar,True,False,True
+colagem-026,pipeline_anterior,4B-100R-T5-4_jpg.rf.UYy3BJBiKG3kG99wjmuz.jpg,4B-100R-T5,100.0,5.0,R4,brown|black|brown|gold,100.0,5.0,,revisar,True,False,True
+colagem-026,pipeline_anterior,4B-2M2-T5-8_jpg.rf.pT6BfcgS6rw35iGSKvVT.jpg,4B-2M2-T5,2200000.0,5.0,R3,red|red|green|gold,2200000.0,5.0,,revisar,True,False,True
+colagem-027,selecionado,4B-100R-T5-7_jpg.rf.GfMduHRGLbmNfmhWh5rd.jpg,4B-100R-T5,100.0,5.0,R1,brown|black|brown|gold,100.0,5.0,,revisar,True,False,True
+colagem-027,selecionado,4B-100R-T5-5_jpg.rf.lHtkc2FvU0Cgx5Lx2LhS.jpg,4B-100R-T5,100.0,5.0,R2,brown|black|brown|gold,100.0,5.0,,revisar,True,False,True
+colagem-027,selecionado,4B-390R-T5-1_jpg.rf.2rOtCE4h7dzbpfQKbMIg.jpg,4B-390R-T5,390.0,5.0,R4,orange|black|brown|gold,300.0,5.0,,revisar,False,False,True
+colagem-027,selecionado,4B-1R5-T5-3_jpg.rf.TAFgwisqkMzYEAYzpQ9S.jpg,4B-1R5-T5,1.5,5.0,R3,brown|green|gold|gold,1.5,5.0,,revisar,True,False,True
+colagem-027,samu_ampliado,4B-100R-T5-7_jpg.rf.GfMduHRGLbmNfmhWh5rd.jpg,4B-100R-T5,100.0,5.0,,,,,,não detectado,False,False,False
+colagem-027,samu_ampliado,4B-100R-T5-5_jpg.rf.lHtkc2FvU0Cgx5Lx2LhS.jpg,4B-100R-T5,100.0,5.0,,,,,,não detectado,False,False,False
+colagem-027,samu_ampliado,4B-390R-T5-1_jpg.rf.2rOtCE4h7dzbpfQKbMIg.jpg,4B-390R-T5,390.0,5.0,,,,,,não detectado,False,False,False
+colagem-027,samu_ampliado,4B-1R5-T5-3_jpg.rf.TAFgwisqkMzYEAYzpQ9S.jpg,4B-1R5-T5,1.5,5.0,,,,,,não detectado,False,False,False
+colagem-027,pipeline_anterior,4B-100R-T5-7_jpg.rf.GfMduHRGLbmNfmhWh5rd.jpg,4B-100R-T5,100.0,5.0,R2,brown|black|brown|gold,100.0,5.0,,revisar,True,False,True
+colagem-027,pipeline_anterior,4B-100R-T5-5_jpg.rf.lHtkc2FvU0Cgx5Lx2LhS.jpg,4B-100R-T5,100.0,5.0,R1,brown|black|brown|gold,100.0,5.0,,revisar,True,False,True
+colagem-027,pipeline_anterior,4B-390R-T5-1_jpg.rf.2rOtCE4h7dzbpfQKbMIg.jpg,4B-390R-T5,390.0,5.0,R4,orange|white|brown|gold,390.0,5.0,,revisar,True,False,True
+colagem-027,pipeline_anterior,4B-1R5-T5-3_jpg.rf.TAFgwisqkMzYEAYzpQ9S.jpg,4B-1R5-T5,1.5,5.0,R3,,,,,revisar,False,False,False
+colagem-028,selecionado,5B-200K-T1-6_jpg.rf.coOoFjjQgYA2QOr9uZIZ.jpg,5B-200K-T1,200000.0,1.0,R1,red|black|black|orange|brown,200000.0,1.0,,revisar,True,False,True
+colagem-028,selecionado,4B-390R-T5-10_jpg.rf.PzoGlz1XitEvMVh3dlmy.jpg,4B-390R-T5,390.0,5.0,,,,,,não detectado,False,False,False
+colagem-028,selecionado,4B-39R-T5-3_jpg.rf.mA3UZCzHy6BqDTnC9GZL.jpg,4B-39R-T5,39.0,5.0,R2,orange|black|gold,3.0,20.0,,revisar,False,False,False
+colagem-028,selecionado,4B-100K-T5-8_jpg.rf.NF0EqcznlpZ8NSnN3yi4.jpg,4B-100K-T5,100000.0,5.0,R3,brown|black|yellow|gold,100000.0,5.0,,revisar,True,False,True
+colagem-028,samu_ampliado,5B-200K-T1-6_jpg.rf.coOoFjjQgYA2QOr9uZIZ.jpg,5B-200K-T1,200000.0,1.0,R1,red|black|black|orange|brown,200000.0,1.0,,revisar,True,False,True
+colagem-028,samu_ampliado,4B-390R-T5-10_jpg.rf.PzoGlz1XitEvMVh3dlmy.jpg,4B-390R-T5,390.0,5.0,,,,,,não detectado,False,False,False
+colagem-028,samu_ampliado,4B-39R-T5-3_jpg.rf.mA3UZCzHy6BqDTnC9GZL.jpg,4B-39R-T5,39.0,5.0,,,,,,não detectado,False,False,False
+colagem-028,samu_ampliado,4B-100K-T5-8_jpg.rf.NF0EqcznlpZ8NSnN3yi4.jpg,4B-100K-T5,100000.0,5.0,,,,,,não detectado,False,False,False
+colagem-028,pipeline_anterior,5B-200K-T1-6_jpg.rf.coOoFjjQgYA2QOr9uZIZ.jpg,5B-200K-T1,200000.0,1.0,R1,red|black|black|orange|brown,200000.0,1.0,,revisar,True,False,True
+colagem-028,pipeline_anterior,4B-390R-T5-10_jpg.rf.PzoGlz1XitEvMVh3dlmy.jpg,4B-390R-T5,390.0,5.0,,,,,,não detectado,False,False,False
+colagem-028,pipeline_anterior,4B-39R-T5-3_jpg.rf.mA3UZCzHy6BqDTnC9GZL.jpg,4B-39R-T5,39.0,5.0,R3,orange|white|black|gold,39.0,5.0,,revisar,True,False,True
+colagem-028,pipeline_anterior,4B-100K-T5-8_jpg.rf.NF0EqcznlpZ8NSnN3yi4.jpg,4B-100K-T5,100000.0,5.0,,,,,,não detectado,False,False,False

@@ -1,0 +1,5 @@
+metodo,imagens,resistores,contagens_exatas,associados,candidatos_corretos,tolerancias_conhecidas,tolerancias_candidatas_corretas,valores_exibidos,valores_exibidos_corretos,precisao_exibidos,exibidos_sem_associacao,falsas_deteccoes
+geral_complementar,6,15,6,15,5,4,3,0,0,,0,0
+pipeline_anterior,6,15,6,15,13,4,2,0,0,,0,0
+samu_ampliado,6,15,0,0,0,4,0,0,0,,0,1
+selecionado,6,15,6,15,4,4,4,0,0,,0,0

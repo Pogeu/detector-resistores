@@ -1,0 +1,28 @@
+{
+  "description": "Referências exploratórias para imagens MathWorks com resistores separados. As peças e cenas se repetem; não são um teste independente.",
+  "annotation_method": "Contagens e valores inferidos visualmente a partir das imagens; não foram conferidos com as peças ou multímetro. Caixas são propostas do detector geral e foram inspecionadas nos recortes; a associação por caixa favorece potencialmente esse detector. Tolerâncias não foram verificadas e são nulas, exceto na referência anterior res13clc.",
+  "source_root": "sources/mathworks/extracted/ResistorColorCode/Resistor Images",
+  "images": [
+    {"id":"res1clc","image":"res1clc.JPG","image_size":[2919,2105],"scene_group":"mathworks-series","objects":[
+      {"id":"R1","bbox":[2014,544,2198,672],"ohms":220,"tolerance_percent":null},
+      {"id":"R2","bbox":[959,1452,1150,1535],"ohms":1000,"tolerance_percent":null}]},
+    {"id":"res2clc","image":"res2clc.jpg","image_size":[2793,2577],"scene_group":"mathworks-series","objects":[
+      {"id":"R1","bbox":[1319,298,1504,389],"ohms":10000,"tolerance_percent":null},
+      {"id":"R2","bbox":[1353,1166,1536,1250],"ohms":220,"tolerance_percent":null},
+      {"id":"R3","bbox":[1420,2108,1615,2190],"ohms":1000,"tolerance_percent":null}]},
+    {"id":"res5clc","image":"res5clc.jpg","image_size":[1385,1649],"scene_group":"mathworks-series","objects":[
+      {"id":"R1","bbox":[207,658,292,849],"ohms":1000,"tolerance_percent":null},
+      {"id":"R2","bbox":[1148,732,1231,919],"ohms":220,"tolerance_percent":null}]},
+    {"id":"res9clc","image":"res9clc.JPG","image_size":[3015,2513],"scene_group":"mathworks-series","objects":[
+      {"id":"R1","bbox":[1525,794,1598,979],"ohms":220,"tolerance_percent":null},
+      {"id":"R2","bbox":[1495,1792,1672,1866],"ohms":10000,"tolerance_percent":null}]},
+    {"id":"res11clc","image":"res11clc.jpg","image_size":[757,605],"scene_group":"mathworks-series","objects":[
+      {"id":"R1","bbox":[289,171,380,206],"ohms":4700,"tolerance_percent":null},
+      {"id":"R2","bbox":[307,396,370,421],"ohms":2200,"tolerance_percent":null}]},
+    {"id":"res13clc","image":"res13clc.jpg","image_size":[2689,3217],"scene_group":"mathworks-series","objects":[
+      {"id":"R1","bbox":[1288,228,1464,310],"ohms":10000,"tolerance_percent":5},
+      {"id":"R2","bbox":[1316,1095,1499,1171],"ohms":220,"tolerance_percent":5},
+      {"id":"R3","bbox":[812,2272,885,2470],"ohms":1000,"tolerance_percent":5},
+      {"id":"R4","bbox":[1684,2341,1757,2543],"ohms":220,"tolerance_percent":5}]}
+  ]
+}

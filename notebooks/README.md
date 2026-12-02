@@ -11,6 +11,8 @@ As prioridades para melhorar o trabalho, sem ampliar o escopo, estão em
 A [pesquisa complementar](PESQUISA_COMPLEMENTAR.md) e os
 [resultados dos novos benchmarks](RESULTADOS_COMPLEMENTARES.md) descrevem as
 fontes, condições e limitações das comparações recentes.
+O [diagnóstico de leitura e testes com múltiplas peças](RESULTADOS_LEITURA.md)
+registra o treino de faixas complementar, candidatos e casos para revisão.
 
 1. `01_dados_e_deteccao.ipynb`: inventário, divisão, pré-processamento,
    treinamento YOLO e avaliação de contagem e localização.
@@ -47,6 +49,17 @@ fontes, condições e limitações das comparações recentes.
     detectores com o mesmo leitor em 106 imagens com um resistor cada.
 15. `15_comparacao_leitura_pos_treino.ipynb`: compara os modelos Samu original
     e ampliado com o mesmo leitor nessas 106 imagens e em limiares diferentes.
+16. `16_diagnostico_leitura.ipynb`: leitura com entrada, caixa do detector e
+    região derivada da máscara de referência; compara iluminação e abstenção.
+17. `17_treino_faixas_complementares.ipynb`: adiciona máscaras complementares
+    ao treino de segmentação, mantendo validação e teste dos recortes.
+18. `18_comparacao_deteccao_leitura.ipynb`: escolhe detector e tratamento na
+    validação e avalia o pipeline e a regra empírica de revisão.
+19. `19_multiplos_resistores.ipynb`: processa uma imagem por componente e
+    avalia fotos reais de múltiplas peças com referências exploratórias.
+20. `20_multiplos_sintetico.ipynb`: cria colagens em memória e avalia contagem,
+    associação por máscara e leitura por peça.
+21. `21_analise_cores.ipynb`: matriz de confusão, métricas por cor e tolerância.
 
 ## Ambiente
 
@@ -107,6 +120,13 @@ apresentado na sessão remota. O processamento e os dados permanecem na pedrogpu
 Para a demonstração integrada do notebook 2 defina `RESISTOR_IMAGE` com o
 caminho de uma imagem após concluir o notebook 1. O notebook 4 aceita a mesma
 variável e pode receber um peso de detector em `RESISTOR_YOLO_WEIGHTS`.
+No notebook 19, `RESISTOR_IMAGE` analisa a fotografia sem gravá-la e apresenta
+cores, valores e tolerâncias candidatos por detecção. `RESISTOR_PIPELINE`
+aceita `selecionado` ou `pipeline_anterior`; o benchmark de fotos é pulado por
+padrão quando há uma imagem informada. Execute 17 e 18 antes de 19 para gerar
+os pesos, a configuração e a regra de revisão na pasta `RESISTOR_OUTPUT`.
+A regra atual não alcançou o critério mínimo na validação: todos os valores
+aparecem com status `revisar`. Candidatos não são confirmações de resistência.
 Para experimentar o segmentador treinado no notebook 7, aponte
 `RESISTOR_HIRES_WEIGHTS` para `segmentacao-faixas-best.pt` na pasta de saída e
 use `RESISTOR_SEG_SIZE=256` (ou o tamanho usado no treinamento).

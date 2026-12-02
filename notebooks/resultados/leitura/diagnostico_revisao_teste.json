@@ -1,0 +1,10 @@
+{
+  "imagens": 112,
+  "emitidas": 0,
+  "corretas": 0,
+  "recusadas": 112,
+  "cobertura": 0.0,
+  "precisao_emitidas": null,
+  "acerto_total": 0.0,
+  "observacao": "avaliação exploratória em dados previamente consultados; filtro não calibrado probabilisticamente"
+}

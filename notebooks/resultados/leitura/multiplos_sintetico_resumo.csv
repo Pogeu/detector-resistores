@@ -1,0 +1,4 @@
+metodo,cenas,resistores,contagens_exatas,associados_por_mascara,candidatos_corretos,tolerancias_conhecidas,tolerancias_candidatas_corretas,exibidos,exibidos_corretos,precisao_exibidos,exibidos_sem_associacao,falsas_deteccoes
+pipeline_anterior,28,112,11,92,84,112,89,0,0,,0,16
+samu_ampliado,28,112,0,10,5,112,9,0,0,,0,0
+selecionado,28,112,19,102,63,112,86,0,0,,0,0

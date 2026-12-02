@@ -1,0 +1,61 @@
+imagem,metodo,referencia,valor_real,tolerancia_real,detectado,faixas_candidatas,tolerancia_candidata,candidato,valor_apresentado,tolerancia_apresentada,status,candidato_correto,valor_correto,tolerancia_candidata_correta,tolerancia_correta
+res1clc,selecionado,R1,220.0,,R1,red|red|black|gold,5.0,22.0,,,revisar,False,False,False,False
+res1clc,selecionado,R2,1000.0,,R2,brown|black|red|gold,5.0,1000.0,,,revisar,True,False,False,False
+res1clc,samu_ampliado,R1,220.0,,,,,,,,não detectado,False,False,False,False
+res1clc,samu_ampliado,R2,1000.0,,,,,,,,não detectado,False,False,False,False
+res1clc,geral_complementar,R1,220.0,,R1,red|red|black|gold,5.0,22.0,,,revisar,False,False,False,False
+res1clc,geral_complementar,R2,1000.0,,R2,brown|black|red|gold,5.0,1000.0,,,revisar,True,False,False,False
+res1clc,pipeline_anterior,R1,220.0,,R1,red|red|gold|gold,,,,,revisar,False,False,False,False
+res1clc,pipeline_anterior,R2,1000.0,,R2,brown|black|red,,1000.0,,,revisar,True,False,False,False
+res2clc,selecionado,R1,10000.0,,R1,brown|black|orange|gold,5.0,10000.0,,,revisar,True,False,False,False
+res2clc,selecionado,R2,220.0,,R2,red|red|black|gold,5.0,22.0,,,revisar,False,False,False,False
+res2clc,selecionado,R3,1000.0,,R3,,,,,,revisar,False,False,False,False
+res2clc,samu_ampliado,R1,10000.0,,,,,,,,não detectado,False,False,False,False
+res2clc,samu_ampliado,R2,220.0,,,,,,,,não detectado,False,False,False,False
+res2clc,samu_ampliado,R3,1000.0,,,,,,,,não detectado,False,False,False,False
+res2clc,geral_complementar,R1,10000.0,,R1,,,,,,revisar,False,False,False,False
+res2clc,geral_complementar,R2,220.0,,R2,red|red|brown|gold,5.0,220.0,,,revisar,True,False,False,False
+res2clc,geral_complementar,R3,1000.0,,R3,,,,,,revisar,False,False,False,False
+res2clc,pipeline_anterior,R1,10000.0,,R1,brown|black|orange,,10000.0,,,revisar,True,False,False,False
+res2clc,pipeline_anterior,R2,220.0,,R2,red|red|brown|gold,5.0,220.0,,,revisar,True,False,False,False
+res2clc,pipeline_anterior,R3,1000.0,,R3,brown|black|red,,1000.0,,,revisar,True,False,False,False
+res5clc,selecionado,R1,1000.0,,R1,,,,,,revisar,False,False,False,False
+res5clc,selecionado,R2,220.0,,R2,red|red|black|gold,5.0,22.0,,,revisar,False,False,False,False
+res5clc,samu_ampliado,R1,1000.0,,,,,,,,não detectado,False,False,False,False
+res5clc,samu_ampliado,R2,220.0,,,,,,,,não detectado,False,False,False,False
+res5clc,geral_complementar,R1,1000.0,,R1,,,,,,revisar,False,False,False,False
+res5clc,geral_complementar,R2,220.0,,R2,red|red|black|gold,5.0,22.0,,,revisar,False,False,False,False
+res5clc,pipeline_anterior,R1,1000.0,,R1,brown|black|red,,1000.0,,,revisar,True,False,False,False
+res5clc,pipeline_anterior,R2,220.0,,R2,red|red|brown|gold,5.0,220.0,,,revisar,True,False,False,False
+res9clc,selecionado,R1,220.0,,R1,red|red|black|gold,5.0,22.0,,,revisar,False,False,False,False
+res9clc,selecionado,R2,10000.0,,R2,brown|black|orange|gold,5.0,10000.0,,,revisar,True,False,False,False
+res9clc,samu_ampliado,R1,220.0,,,,,,,,não detectado,False,False,False,False
+res9clc,samu_ampliado,R2,10000.0,,,,,,,,não detectado,False,False,False,False
+res9clc,geral_complementar,R1,220.0,,R1,red|red|black|gold,5.0,22.0,,,revisar,False,False,False,False
+res9clc,geral_complementar,R2,10000.0,,R2,brown|black|orange|gold,5.0,10000.0,,,revisar,True,False,False,False
+res9clc,pipeline_anterior,R1,220.0,,R1,red|red|brown|gold,5.0,220.0,,,revisar,True,False,False,False
+res9clc,pipeline_anterior,R2,10000.0,,R2,brown|black|orange|gold,5.0,10000.0,,,revisar,True,False,False,False
+res11clc,selecionado,R1,4700.0,,R1,yellow|black|red|gold,5.0,4000.0,,,revisar,False,False,False,False
+res11clc,selecionado,R2,2200.0,,R2,,,,,,revisar,False,False,False,False
+res11clc,samu_ampliado,R1,4700.0,,,,,,,,não detectado,False,False,False,False
+res11clc,samu_ampliado,R2,2200.0,,,,,,,,não detectado,False,False,False,False
+res11clc,geral_complementar,R1,4700.0,,R1,yellow|black|red|gold,5.0,4000.0,,,revisar,False,False,False,False
+res11clc,geral_complementar,R2,2200.0,,R2,,,,,,revisar,False,False,False,False
+res11clc,pipeline_anterior,R1,4700.0,,R1,yellow|black|red|gold,,,,,revisar,False,False,False,False
+res11clc,pipeline_anterior,R2,2200.0,,R2,red|red|red,,2200.0,,,revisar,True,False,False,False
+res13clc,selecionado,R1,10000.0,5.0,R1,brown|black|orange|gold,5.0,10000.0,,,revisar,True,False,True,False
+res13clc,selecionado,R2,220.0,5.0,R2,red|red|black|brown|gold,5.0,2200.0,,,revisar,False,False,True,False
+res13clc,selecionado,R3,1000.0,5.0,R3,yellow|red|black|gold,5.0,42.0,,,revisar,False,False,True,False
+res13clc,selecionado,R4,220.0,5.0,R4,red|red|black|gold,5.0,22.0,,,revisar,False,False,True,False
+res13clc,samu_ampliado,R1,10000.0,5.0,,,,,,,não detectado,False,False,False,False
+res13clc,samu_ampliado,R2,220.0,5.0,,,,,,,não detectado,False,False,False,False
+res13clc,samu_ampliado,R3,1000.0,5.0,,,,,,,não detectado,False,False,False,False
+res13clc,samu_ampliado,R4,220.0,5.0,,,,,,,não detectado,False,False,False,False
+res13clc,geral_complementar,R1,10000.0,5.0,R1,brown|black|orange|gold,5.0,10000.0,,,revisar,True,False,True,False
+res13clc,geral_complementar,R2,220.0,5.0,R2,red|red|brown|gold,5.0,220.0,,,revisar,True,False,True,False
+res13clc,geral_complementar,R3,1000.0,5.0,R3,,,,,,revisar,False,False,False,False
+res13clc,geral_complementar,R4,220.0,5.0,R4,red|red|black|gold,5.0,22.0,,,revisar,False,False,True,False
+res13clc,pipeline_anterior,R1,10000.0,5.0,R1,brown|black|orange,,10000.0,,,revisar,True,False,False,False
+res13clc,pipeline_anterior,R2,220.0,5.0,R2,red|red|brown|gold,5.0,220.0,,,revisar,True,False,True,False
+res13clc,pipeline_anterior,R3,1000.0,5.0,R3,brown|black|red,,1000.0,,,revisar,True,False,False,False
+res13clc,pipeline_anterior,R4,220.0,5.0,R4,red|red|brown|gold,5.0,220.0,,,revisar,True,False,True,False
