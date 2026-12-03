@@ -61,6 +61,25 @@ registra o treino de faixas complementar, candidatos e casos para revisão.
     associação por máscara e leitura por peça.
 21. `21_analise_cores.ipynb`: matriz de confusão, métricas por cor e tolerância.
 
+## Saídas registradas nos notebooks
+
+Os arquivos `.ipynb` incluem as saídas reais das execuções disponíveis; elas são
+registros dessas execuções e podem depender de dados, pesos e caminhos locais que
+não estão no repositório. Os notebooks 01 e 07 mostram reavaliações de pesos
+existentes; o 07 usa o segmentador de 40 épocas. O 04 mostra uma demonstração
+com esse segmentador, e o 12 registra o treino executado na GPU local RTX 3060.
+Os notebooks 19 a 21 registram os experimentos de múltiplas peças e a análise
+de cores; consulte suas ressalvas em [RESULTADOS_LEITURA.md](RESULTADOS_LEITURA.md).
+
+O notebook 06 foi executado sem anotações próprias e informa essa ausência.
+O **09 foi executado com erro** porque não havia `ROBOFLOW_API_KEY` configurada;
+o download não foi realizado. Uma tentativa anterior com a credencial disponível
+retornou HTTP 401. Não há resultados desse dataset a considerar no benchmark.
+
+Mensagens consecutivas de treinamento foram agrupadas para reduzir o tamanho
+dos arquivos, preservando seu conteúdo. Caminhos do perfil Windows nas saídas
+foram substituídos por `<PERFIL_USUARIO>`.
+
 ## Ambiente
 
 Em Windows ou Linux, crie um ambiente Python 3.10 ou superior na raiz e instale
