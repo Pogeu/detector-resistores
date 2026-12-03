@@ -13,6 +13,8 @@ A [pesquisa complementar](PESQUISA_COMPLEMENTAR.md) e os
 fontes, condições e limitações das comparações recentes.
 O [diagnóstico de leitura e testes com múltiplas peças](RESULTADOS_LEITURA.md)
 registra o treino de faixas complementar, candidatos e casos para revisão.
+A [pesquisa de implementações no GitHub](PESQUISA_GITHUB.md) compara projetos,
+limitações e possibilidades de experimentos dentro da proposta.
 
 1. `01_dados_e_deteccao.ipynb`: inventário, divisão, pré-processamento,
    treinamento YOLO e avaliação de contagem e localização.
