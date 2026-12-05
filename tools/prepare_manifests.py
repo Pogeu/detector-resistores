@@ -81,7 +81,7 @@ def build_crop_value_manifest(
             value = parse_resistance(parts[1])
             tolerance_match = re.search(r"T([0-9]+(?:\.[0-9]+)?)", class_dir.upper())
             tolerance = float(tolerance_match.group(1)) if tolerance_match else None
-            bands = color_maps[str(band_count)].get(str(int(value)), [])
+            bands = color_maps[str(band_count)].get(str(value), [])
             source = "barrettotte"
         else:
             class_dir = relative.parts[0]

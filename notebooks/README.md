@@ -17,6 +17,9 @@ A [pesquisa de implementações no GitHub](PESQUISA_GITHUB.md) compara projetos,
 limitações e possibilidades de experimentos dentro da proposta.
 Os [testes dessas ideias](RESULTADOS_GITHUB.md) comparam iluminação e leitura
 por sequência ou valor direto, com suas limitações de dados e divisão.
+A [auditoria e avaliação integrada](RESULTADOS_INTEGRADOS.md) reúne os testes
+mais recentes; o [protocolo independente](VALIDACAO_INDEPENDENTE.md) e os
+[entregáveis finais previstos](ENTREGAVEIS.md) registram o que ainda falta.
 
 1. `01_dados_e_deteccao.ipynb`: inventário, divisão, pré-processamento,
    treinamento YOLO e avaliação de contagem e localização.
@@ -66,6 +69,16 @@ por sequência ou valor direto, com suas limitações de dados e divisão.
 21. `21_analise_cores.ipynb`: matriz de confusão, métricas por cor e tolerância.
 22. `22_benchmark_github.ipynb`: compara correção de iluminação, sequência de
     faixas e valor direto em recortes com rótulos consistentes.
+23. `23_auditoria_rotulos.ipynb`: verifica os rótulos com as tabelas da fonte e
+    atualiza o manifesto sem inventar sequências.
+24. `24_avaliacao_integrada.ipynb`: contagem, caixas e leitura por detecção no
+    Samu e em recortes com valor nominal de referência.
+25. `25_melhoria_segmentacao.ipynb`: compara variantes de inferência, com
+    seleção na validação e análise de cores no teste exploratório.
+26. `26_avaliacao_externa_exploratoria.ipynb`: aplica o fluxo a uma amostra
+    adicional de Eralp, sem afirmar independência física.
+27. `27_validacao_independente.ipynb`: verifica o protocolo e calcula métricas
+    quando houver referências próprias e previsões confirmadas.
 
 ## Saídas registradas nos notebooks
 

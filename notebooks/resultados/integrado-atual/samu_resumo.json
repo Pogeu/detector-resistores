@@ -1,0 +1,17 @@
+{
+  "imagens": 1478,
+  "positivas": 489,
+  "referencias": 604,
+  "detectados": 473,
+  "tp_iou50": 469,
+  "fp": 4,
+  "fn": 135,
+  "precisao": 0.9915433403805497,
+  "recall": 0.7764900662251656,
+  "contagem_exata": 0.9682002706359946,
+  "contagem_exata_positivas": 0.9079754601226994,
+  "candidatos_nas_associadas": 252,
+  "candidatos_segunda_passagem": 259,
+  "associadas": 469,
+  "acuracia_leitura": null
+}
