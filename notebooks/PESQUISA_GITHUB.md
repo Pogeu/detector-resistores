@@ -3,7 +3,7 @@
 Pesquisa realizada em 3 de dezembro de 2026 para o trabalho de contagem e leitura
 de resistores axiais separados em imagens. Foram consultados README, arquivos de
 código e, quando disponíveis, notebooks e descrições de dados. Esta é uma análise
-das implementações: **não foram executados novos benchmarks nesta pesquisa**.
+das implementações; os testes posteriores estão em [RESULTADOS_GITHUB.md](RESULTADOS_GITHUB.md).
 O Samu continua sendo o conjunto principal de detecção da proposta; bases de
 faixas e valores são complementares.
 

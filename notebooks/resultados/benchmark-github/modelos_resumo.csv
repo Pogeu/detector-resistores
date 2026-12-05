@@ -1,0 +1,9 @@
+protocolo,modelo,split,n,corretos,acerto,conhecidos,sequencia_exata,tolerancia_exata
+fotos,sequencia,test,73,40,0.547945205479452,73,0.547945205479452,1.0
+fotos,sequencia,val,73,44,0.6027397260273972,73,0.6027397260273972,1.0
+fotos,valor_direto,test,73,28,0.3835616438356164,73,,
+fotos,valor_direto,val,73,29,0.3972602739726027,73,,
+grupos,sequencia,test,104,9,0.08653846153846154,16,0.08653846153846154,1.0
+grupos,sequencia,val,75,9,0.12,15,0.12,1.0
+grupos,valor_direto,test,104,0,0.0,16,,
+grupos,valor_direto,val,75,0,0.0,15,,
