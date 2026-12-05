@@ -21,6 +21,9 @@ por peça. Não há dados próprios confirmados disponíveis neste momento.
    calcula contagem e associação por IoU e só conta como valores confirmados
    referências com evidência. Os campos de candidatos vindos do notebook 19
    usam `caixa`; convertê-los para `bbox` ao preparar o arquivo de avaliação.
+   Alternativamente, o notebook 28 executa o detector e gera as previsões a
+   partir do arquivo de anotações, sem salvar as fotos. A configuração e os
+   hashes dos pesos e da divisão de validação são conferidos antes da análise.
 5. Fixar modelo e limiares antes do teste. Medir contagem, precisão/recall de
    caixas, acerto de valor, tolerância, cobertura e recusas; incluir falhas de
    detecção no denominador de valores conhecidos. Não escolher modelo com base
@@ -35,3 +38,13 @@ Exemplo **de formato, com dados fictícios** para `anotacoes.jsonl` do notebook
 
 Sem esse conjunto, os resultados existentes permanecem exploratórios. Testes
 de código com dados sintéticos comprovam apenas a lógica da avaliação.
+
+O notebook 28 procura por padrão `data/inputs/proprias/anotacoes.jsonl` em
+`RESISTOR_DATA_ROOT`. Também aceita `RESISTOR_INDEPENDENT_ANNOTATIONS` com o
+caminho de outro JSONL; suas imagens devem estar na mesma pasta ou em uma
+subpasta, e o campo `image` deve conter um caminho relativo. Adicione
+`bbox_source: "manual_independente"` quando a caixa tiver sido feita sem olhar
+as previsões. O resultado em `outputs/validacao-propria` inclui somente
+metadados e candidatos, não as fotografias, e não deve ser enviado ao Git sem
+revisão de privacidade. A detecção de cópias por hash não prova que cenas ou
+peças diferentes sejam independentes.

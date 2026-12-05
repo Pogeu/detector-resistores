@@ -79,6 +79,9 @@ mais recentes; o [protocolo independente](VALIDACAO_INDEPENDENTE.md) e os
     adicional de Eralp, sem afirmar independência física.
 27. `27_validacao_independente.ipynb`: verifica o protocolo e calcula métricas
     quando houver referências próprias e previsões confirmadas.
+28. `28_validacao_fotos_proprias.ipynb`: executa a configuração congelada nas
+    fotos anotadas e calcula as métricas; fica aguardando enquanto não houver
+    arquivo de referências.
 
 ## Saídas registradas nos notebooks
 
