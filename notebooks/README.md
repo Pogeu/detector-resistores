@@ -20,6 +20,8 @@ por sequência ou valor direto, com suas limitações de dados e divisão.
 A [auditoria e avaliação integrada](RESULTADOS_INTEGRADOS.md) reúne os testes
 mais recentes; o [protocolo independente](VALIDACAO_INDEPENDENTE.md) e os
 [entregáveis finais previstos](ENTREGAVEIS.md) registram o que ainda falta.
+A [validação com os datasets existentes](RESULTADOS_VALIDACAO.md) compara a
+configuração congelada com o detector treinado no Samu nas mesmas imagens.
 
 1. `01_dados_e_deteccao.ipynb`: inventário, divisão, pré-processamento,
    treinamento YOLO e avaliação de contagem e localização.
@@ -82,6 +84,11 @@ mais recentes; o [protocolo independente](VALIDACAO_INDEPENDENTE.md) e os
 28. `28_validacao_fotos_proprias.ipynb`: executa a configuração congelada nas
     fotos anotadas e calcula as métricas; fica aguardando enquanto não houver
     arquivo de referências.
+29. `29_validacao_datasets.ipynb`: valida a configuração congelada nas bases
+    já disponíveis, com as referências apropriadas a cada uma.
+30. `30_comparacao_validacao.ipynb`: compara resultados pareados por grupo.
+31. `31_calibracao_samu.ipynb`: calibra experimentalmente a confiança do
+    detector geral na validação Samu e verifica o efeito nas demais bases.
 
 ## Saídas registradas nos notebooks
 

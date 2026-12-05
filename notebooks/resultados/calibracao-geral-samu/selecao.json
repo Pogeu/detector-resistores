@@ -1,0 +1,6 @@
+{
+  "limiar": 0.9,
+  "criterio": "F1 IoU50 na validação Samu; desempate por precisão, contagem total e menor limiar",
+  "sha256_detector": "6179e76bea5e56f836b8eef27f9824ca6fdd46806f1e7a652cb61b517602855f",
+  "aviso": "teste Samu já consultado e histórico do detector não auditado"
+}

@@ -3,6 +3,8 @@
 Objetivo: testar o fluxo completo em **imagens estáticas de resistores axiais
 separados**, com caixas e, quando houver evidência, valor nominal e tolerância
 por peça. Não há dados próprios confirmados disponíveis neste momento.
+O trabalho atual segue com os datasets existentes; esta coleta fica como
+possibilidade futura, sem ser necessária para executar a validação disponível.
 
 1. Reunir fotos novas de cenas e peças que não tenham participado do treino ou
    das escolhas de validação. Registrar o mesmo `component_id` para uma mesma

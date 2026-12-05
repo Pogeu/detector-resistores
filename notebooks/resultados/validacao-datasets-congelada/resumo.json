@@ -1,0 +1,53 @@
+{
+  "configuracao": {
+    "detector": "geral_antigo",
+    "imgsz": 640,
+    "preprocessamento": "clahe",
+    "confianca_deteccao": 0.25,
+    "sha256_detector": "6179e76bea5e56f836b8eef27f9824ca6fdd46806f1e7a652cb61b517602855f",
+    "segmentador": "complementar",
+    "segmentador_sha256": "376b62c76e8698c4ea01b5826535a686e39fd76f2ed6ff316b2ebd45c65cca25",
+    "manifesto_validacao_sha256": "7317aa653ed2f0237695efd659c5a3fff355e32fd84b3ca75a84a556cb554dcd",
+    "resolucao_segmentacao": 256,
+    "selecionado_por": "acerto de valor, cobertura de faixas e contagem na validação"
+  },
+  "regra_de_revisao": null,
+  "samu": {
+    "imagens": 1478,
+    "positivas": 489,
+    "referencias": 604,
+    "deteccoes": 1670,
+    "tp_iou50": 591,
+    "fp": 1079,
+    "fn": 13,
+    "precisao": 0.3538922155688623,
+    "recall": 0.9784768211920529,
+    "contagem_exata": 0.476319350473613,
+    "contagem_exata_positivas": 0.9631901840490797,
+    "candidatos_nas_associadas": 308,
+    "associadas": 591,
+    "valores_aceitos": 0,
+    "acuracia_valor": null
+  },
+  "barrettotte": {
+    "imagens": 112,
+    "contagens_exatas": 46,
+    "associados_mascara": 26,
+    "candidatos": 37,
+    "valores_associados_corretos": 19,
+    "tolerancias_associadas_corretas": 21,
+    "contagem_associacao_e_valor": 16,
+    "valores_aceitos": 0
+  },
+  "eralp": {
+    "imagens": 185,
+    "classes": 37,
+    "valores_distintos": 32,
+    "contagens_exatas": 182,
+    "candidatos": 117,
+    "valores_candidatos_corretos": 32,
+    "contagem_e_valor": 32,
+    "valores_aceitos": 0
+  },
+  "ressalva": "Avaliação exploratória; identidade física, caixas Eralp e histórico de pesos gerais não verificados."
+}

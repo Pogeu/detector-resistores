@@ -8,6 +8,9 @@ e [27](27_validacao_independente.ipynb). Os CSVs e resumos estão em
 `resultados/melhoria-segmentacao` e `resultados/eralp-externo-exploratorio`.
 As imagens e os pesos permanecem fora do Git.
 
+A avaliação posterior da configuração congelada com as bases existentes está
+em [RESULTADOS_VALIDACAO.md](RESULTADOS_VALIDACAO.md).
+
 ## Auditoria dos rótulos
 
 O conversor consultava `str(int(valor))` na tabela de cores Barrettotte:

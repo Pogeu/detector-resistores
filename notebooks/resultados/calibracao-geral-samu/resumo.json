@@ -1,0 +1,52 @@
+{
+  "selecao": {
+    "limiar": 0.9,
+    "criterio": "F1 IoU50 na validação Samu; desempate por precisão, contagem total e menor limiar",
+    "sha256_detector": "6179e76bea5e56f836b8eef27f9824ca6fdd46806f1e7a652cb61b517602855f",
+    "aviso": "teste Samu já consultado e histórico do detector não auditado"
+  },
+  "samu_anterior": {
+    "limiar": 0.25,
+    "imagens": 1478,
+    "tp": 591,
+    "fp": 1079,
+    "fn": 13,
+    "precisao": 0.3538922155688623,
+    "recall": 0.9784768211920529,
+    "f1": 0.5197889182058049,
+    "contagem_exata": 0.476319350473613,
+    "contagem_positivas": 0.9631901840490797,
+    "contagem_negativas": 0.23559150657229525
+  },
+  "samu_calibrado": {
+    "limiar": 0.9,
+    "imagens": 1478,
+    "tp": 425,
+    "fp": 147,
+    "fn": 179,
+    "precisao": 0.743006993006993,
+    "recall": 0.7036423841059603,
+    "f1": 0.7227891156462586,
+    "contagem_exata": 0.8572395128552097,
+    "contagem_positivas": 0.869120654396728,
+    "contagem_negativas": 0.8513650151668352
+  },
+  "barrettotte": {
+    "imagens": 112,
+    "contagens_exatas": 0,
+    "associados_mascara": 0,
+    "candidatos": 0,
+    "valores_associados_corretos": 0,
+    "contagem_associacao_e_valor": 0,
+    "valores_aceitos": 0
+  },
+  "eralp": {
+    "imagens": 185,
+    "contagens_exatas": 14,
+    "candidatos": 8,
+    "valores_candidatos_corretos": 2,
+    "contagem_e_valor": 2,
+    "valores_aceitos": 0
+  },
+  "imagens_contagem_diferente_025": 0
+}
