@@ -179,3 +179,13 @@ Execução feita na RTX 5060 de `pedrogpu`:
 ```
 
 Resultado nas quatro fotos: `14 + 14 + 15 + 14 = 57` resistores; `57/57` decodificados como `470 Ω`; taxa de decodificação `100%`. As imagens anotadas e `summary.json` estão em `data/results/combined-user-images-strip-v2/`.
+
+### Fontes candidatas para comparação de métodos
+
+A pesquisa de datasets com anotações de corpo, faixas e valor, incluindo
+limites de uso como teste independente, está em
+[notebooks/PESQUISA_DATASETS_COMPARACAO.md](notebooks/PESQUISA_DATASETS_COMPARACAO.md).
+O candidato prioritário é o ResistorV1, mas o artigo HiRes informa que usou
+parte de suas imagens; é necessário auditar sobreposição com os pesos antes de
+tratar qualquer resultado como avaliação independente. A pesquisa ainda não
+auditou os exports nem confirmou todos os rótulos por imagem.
