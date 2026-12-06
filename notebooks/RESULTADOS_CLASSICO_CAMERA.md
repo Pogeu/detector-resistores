@@ -36,3 +36,25 @@ comparar a leitura com e sem normalização; retificar o corpo pelo eixo;
 identificar faixas pela posição e área antes de classificar as cores; e marcar
 resultados como revisão quando os métodos discordarem. Avaliar isso em imagens
 novas com valores anotados separadamente, sem calibrar no conjunto de teste.
+
+## Comparação em um quadro da câmera USB
+
+No [notebook 35](35_comparacao_camera_usb.ipynb), as duas abordagens receberam
+o mesmo quadro de 640 × 480 da câmera USB, que estava no índice 1. A cena
+continha um resistor. O usuário confirmou anteriormente marrom, preto e
+vermelho, correspondentes a 1 kΩ; uma faixa dourada também está visível, mas
+nenhuma medição elétrica foi informada.
+
+O método clássico contou uma peça e retornou 1 kΩ a partir de **preto, marrom,
+laranja**. O resultado numérico decorre de `01 × 1000`: a primeira faixa preta
+e as outras cores não correspondem à referência. Não é uma leitura correta.
+O detector geral em 640 contou uma peça; a leitura com CLAHE falhou, a imagem
+original produziu 10 kΩ e o segmentador HiRes produziu 100 Ω. A 960, o detector
+geral gerou três caixas para a mesma peça; duas leituras na imagem original
+produziram 1 kΩ, mas a contagem ficou incorreta. O detector Samu em 640 contou
+uma peça, sem leitura decodificada. Essas saídas foram marcadas para revisão.
+
+Trata-se de um único quadro, sem medição elétrica nem teste independente.
+A fotografia não foi incluída no repositório. O teste evidencia a necessidade
+de tratar caixas duplicadas e validar a sequência de cores, além de examinar a
+influência do recorte e da correção de iluminação antes de alterar o método.
