@@ -58,3 +58,34 @@ Trata-se de um único quadro, sem medição elétrica nem teste independente.
 A fotografia não foi incluída no repositório. O teste evidencia a necessidade
 de tratar caixas duplicadas e validar a sequência de cores, além de examinar a
 influência do recorte e da correção de iluminação antes de alterar o método.
+
+## Desenvolvimento de leitura clássica
+
+Os notebooks [36](36_classico_alinhamento.ipynb) e
+[37](37_classico_comparacao.ipynb) documentam duas iterações sem redes neurais,
+inspiradas no [Automatic Component Analyzer](https://github.com/bytesizedengineering/automatic-component-analyzer).
+O código original usa máscaras HSV e contornos de faixas; os experimentos
+acrescentam isolamento por distância ao fundo em CIELAB, Otsu ou textura,
+alinhamento do corpo, perfis de cor e recusa de sequências ambíguas. O código
+original permanece como referência de comparação.
+
+Na câmera USB, o usuário confirmou o resistor de **460 Ω**. A variante CIELAB
+retornou amarelo, azul, marrom e dourado em cinco quadros sucessivos; a faixa
+dourada sugere ±5%, sem confirmação por medição. O mesmo quadro também retornou
+460 Ω após rotações de 90° e 180° e duas alterações simples de brilho. Esses
+quadros não são amostras independentes: o primeiro foi usado para ajustar os
+limiares e os demais mostram a mesma peça e cena.
+
+Em 142 recortes de 29 grupos Barrettotte, avaliados apenas para leitura de
+quatro faixas, o ACA original teve 0 valores únicos corretos, a variante de
+distância ao fundo teve 0, Otsu teve 0 e textura teve **3/142**. A variante
+por textura colocou o valor correto entre candidatos em 21/142 casos, incluindo
+leituras ambíguas de três faixas; isso não significa 21 leituras corretas. Os
+datasets já foram utilizados no projeto e não são uma avaliação independente.
+O OpenCV avisou que um JPEG estava truncado durante a execução; o resultado foi
+registrado sem corrigir ou excluir silenciosamente o arquivo.
+
+O protótipo seleciona um corpo dominante e não conta múltiplos resistores.
+As leituras ficam em estado `revisar`. Ele ainda não é confiável para fundos
+texturizados, iluminação e peças variadas; isolar o corpo e tratar faixas
+metálicas e escuras continuam sendo os principais problemas a resolver.
