@@ -1,5 +1,10 @@
 # Trabalho da proposta — notebooks
 
+**Para começar e apresentar o trabalho**, use o [notebook principal executado](62_trabalho_proposta.ipynb)
+e o [resumo dos resultados e limitações](TRABALHO_PROPOSTA.md). Os notebooks
+abaixo documentam os experimentos anteriores e não precisam ser executados para
+acompanhar a demonstração principal.
+
 O objetivo é contar resistores axiais separados em imagens estáticas e estimar
 individualmente as faixas, a resistência e a tolerância. Vídeo e fitas densas
 ficam fora desta implementação. Leia a [proposta aprovada](../Proposta_Processamento_de_Sinais_2_Deteccao_de_Resistores_Pedro_Bastos.pdf);

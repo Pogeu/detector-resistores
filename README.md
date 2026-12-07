@@ -1,19 +1,19 @@
 # Detector de resistores
 
-> **Trabalho conforme a proposta atual:** consulte a [proposta aprovada](Proposta_Processamento_de_Sinais_2_Deteccao_de_Resistores_Pedro_Bastos.pdf),
-> [os notebooks](notebooks/README.md), a [análise de melhorias](notebooks/MELHORIAS.md)
-> e o [diagnóstico de leitura e múltiplas peças](notebooks/RESULTADOS_LEITURA.md).
-> O escopo dessa implementação são imagens estáticas com resistores separados;
-> os scripts e relatórios históricos abaixo permanecem como referência.
+> **Trabalho conforme a proposta:** comece pelo [notebook principal executado](notebooks/62_trabalho_proposta.ipynb),
+> pela [proposta aprovada](Proposta_Processamento_de_Sinais_2_Deteccao_de_Resistores_Pedro_Bastos.pdf)
+> e pelo [resumo dos resultados e limitações](notebooks/TRABALHO_PROPOSTA.md).
+> O escopo principal são imagens estáticas com resistores separados; os demais
+> notebooks, scripts e relatórios permanecem como histórico e referência.
 
-> **Detector atual da linha em notebooks:** YOLO26. O [notebook de uso](notebooks/46_usar_yolo26.ipynb)
+> **Detector atual da linha em notebooks:** YOLO26. O [notebook principal](notebooks/62_trabalho_proposta.ipynb)
 > testa o modelo ajustado para corpos e Cist, com supressão de duplicatas e o
 > YOLO26 Samu como reserva quando não encontra nenhuma caixa. A regra é exploratória e ainda falha em imagens com
 > vários resistores; veja os [resultados e limitações](notebooks/RESULTADOS_YOLO26_CORPO.md).
 > Os ensaios mais recentes de contagem e leitura de múltiplas peças estão em
 > [RESULTADOS_MULTIPLOS.md](notebooks/RESULTADOS_MULTIPLOS.md).
 
-Projeto para contar resistores e estimar seus valores a partir das faixas de cores em imagens e vídeos.
+Projeto para contar resistores e estimar seus valores a partir das faixas de cores em imagens estáticas. Vídeos e fitas densas são extensões futuras.
 
 ## Documentação completa
 
