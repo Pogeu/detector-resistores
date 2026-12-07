@@ -6,6 +6,11 @@ nesta pesquisa; quantidades e categorias são as divulgadas pelas fontes.
 Listas de classes no projeto não demonstram que todas elas aparecem juntas ou
 que as anotações são completas em uma imagem específica.
 
+**Atualização posterior:** os sete exports foram baixados e auditados; veja
+[RESULTADOS_DATASETS_EXTRAS.md](RESULTADOS_DATASETS_EXTRAS.md). Em particular,
+o export ResistorV1 v7 tem apenas classes de faixas, apesar da lista geral do
+projeto. As limitações e sobreposições encontradas estão no relatório atualizado.
+
 ## Candidato prioritário: ResistorV1
 
 [Resistor value training, projeto](https://universe.roboflow.com/resistorv1/resistor-value-training)

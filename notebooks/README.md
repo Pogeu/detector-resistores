@@ -197,6 +197,9 @@ por inspeção visual e contém apenas uma imagem: não é um teste estatístico
 
 ## Protocolo e limites
 
+- Para a auditoria dos sete datasets adicionais e a comparação pareada entre
+  métodos clássicos e YOLO11, veja [o notebook 38](38_datasets_comparacao.ipynb)
+  e [os resultados e suas limitações](RESULTADOS_DATASETS_EXTRAS.md).
 - O export Samu possui 9.850 imagens. O manifesto anterior contém 2.794 imagens
   com resistores e 3.947 caixas; não confundir imagens com objetos. O export
   não informa valor ou tolerância.
