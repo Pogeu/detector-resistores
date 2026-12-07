@@ -1,0 +1,211 @@
+dataset,id,crop_width,crop_height,treatment,reference_ohms,predicted_ohms,value_correct,reference_colors,predicted_colors,reason
+jbhepner_v5_barrettotte,4B-18K-T5-9,583,451,original,18000.0,18000.0,True,brown grey orange gold,brown grey orange gold,
+jbhepner_v5_barrettotte,4B-18K-T5-9,583,451,clahe,18000.0,18000.0,True,brown grey orange gold,brown grey orange gold,
+jbhepner_v5_barrettotte,4B-4R7-T5-2,547,313,original,4.7,4.7,True,yellow violet gold gold,yellow violet gold gold,
+jbhepner_v5_barrettotte,4B-4R7-T5-2,547,313,clahe,4.7,4.7,True,yellow violet gold gold,yellow violet gold gold,
+jbhepner_v5_barrettotte,4B-4R7-T5-3,283,552,original,4.7,4.7,True,yellow violet gold gold,yellow violet gold gold,
+jbhepner_v5_barrettotte,4B-4R7-T5-3,283,552,clahe,4.7,4.7,True,yellow violet gold gold,yellow violet gold gold,
+jbhepner_v5_barrettotte,4B-560K-T5-1,531,230,original,560000.0,560000.0,True,green blue yellow gold,green blue yellow gold,
+jbhepner_v5_barrettotte,4B-560K-T5-1,531,230,clahe,560000.0,560000.0,True,green blue yellow gold,green blue yellow gold,
+jbhepner_v5_barrettotte,4B-560R-T5-2,559,235,original,560.0,560.0,True,green blue brown gold,green blue brown gold,
+jbhepner_v5_barrettotte,4B-560R-T5-2,559,235,clahe,560.0,560.0,True,green blue brown gold,green blue brown gold,
+jbhepner_v5_barrettotte,4B-56K-T5-7,545,217,original,56000.0,56000.0,True,green blue orange gold,green blue orange gold,
+jbhepner_v5_barrettotte,4B-56K-T5-7,545,217,clahe,56000.0,56000.0,True,green blue orange gold,green blue orange gold,
+jbhepner_v5_barrettotte,4B-5K6-T5-1,546,267,original,5600.0,56000.0,False,green blue red gold,green blue orange gold,
+jbhepner_v5_barrettotte,4B-5K6-T5-1,546,267,clahe,5600.0,5600.0,True,green blue red gold,green blue red gold,
+jbhepner_v5_barrettotte,4B-5R1-T5-5,453,545,original,5.1,5.1000000000000005,True,green brown gold gold,green brown gold gold,
+jbhepner_v5_barrettotte,4B-5R1-T5-5,453,545,clahe,5.1,5.1000000000000005,True,green brown gold gold,green brown gold gold,
+jbhepner_v5_barrettotte,4B-680R-T5-7,271,552,original,680.0,680.0,True,blue grey brown gold,blue grey brown gold,
+jbhepner_v5_barrettotte,4B-680R-T5-7,271,552,clahe,680.0,680.0,True,blue grey brown gold,blue grey brown gold,
+jbhepner_v5_barrettotte,4B-68K-T5-1,531,302,original,68000.0,68000.0,True,blue grey orange gold,blue grey orange gold,
+jbhepner_v5_barrettotte,4B-68K-T5-1,531,302,clahe,68000.0,68000.0,True,blue grey orange gold,blue grey orange gold,
+jbhepner_v5_barrettotte,4B-68K-T5-6,534,253,original,68000.0,68000.0,True,blue grey orange gold,blue grey orange gold,
+jbhepner_v5_barrettotte,4B-68K-T5-6,534,253,clahe,68000.0,68000.0,True,blue grey orange gold,blue grey orange gold,
+jbhepner_v5_barrettotte,4B-68R-T5-2,581,318,original,68.0,60.0,False,blue grey black gold,blue black black gold,
+jbhepner_v5_barrettotte,4B-68R-T5-2,581,318,clahe,68.0,680.0,False,blue grey black gold,blue grey black black gold,
+jbhepner_v5_barrettotte,4B-820K-T5-10,536,197,original,820000.0,820000.0,True,grey red yellow gold,grey red yellow gold,
+jbhepner_v5_barrettotte,4B-820K-T5-10,536,197,clahe,820000.0,820000.0,True,grey red yellow gold,grey red yellow gold,
+jbhepner_v5_barrettotte,4B-820K-T5-2,228,545,original,820000.0,820000.0,True,grey red yellow gold,grey red yellow gold,
+jbhepner_v5_barrettotte,4B-820K-T5-2,228,545,clahe,820000.0,820000.0,True,grey red yellow gold,grey red yellow gold,
+jbhepner_v5_barrettotte,4B-820R-T5-3,498,493,original,820.0,820.0,True,grey red brown gold,grey red brown gold,
+jbhepner_v5_barrettotte,4B-820R-T5-3,498,493,clahe,820.0,820.0,True,grey red brown gold,grey red brown gold,
+jbhepner_v5_barrettotte,4B-82R-T5-5,302,520,original,82.0,82.0,True,grey red black gold,grey red black gold,
+jbhepner_v5_barrettotte,4B-82R-T5-5,302,520,clahe,82.0,82.0,True,grey red black gold,grey red black gold,
+jbhepner_v5_barrettotte,4B-8K2-T5-10,568,306,original,8200.0,8200.0,True,grey red red gold,grey red red gold,
+jbhepner_v5_barrettotte,4B-8K2-T5-10,568,306,clahe,8200.0,8200.0,True,grey red red gold,grey red red gold,
+jbhepner_v5_barrettotte,4B-8K2-T5-1,549,205,original,8200.0,8200.0,True,grey red red gold,grey red red gold,
+jbhepner_v5_barrettotte,4B-8K2-T5-1,549,205,clahe,8200.0,8200.0,True,grey red red gold,grey red red gold,
+jbhepner_v5_barrettotte,4B-8K2-T5-8,391,534,original,8200.0,8200.0,True,grey red red gold,grey red red gold,
+jbhepner_v5_barrettotte,4B-8K2-T5-8,391,534,clahe,8200.0,8200.0,True,grey red red gold,grey red red gold,
+jbhepner_v5_barrettotte,4B-8R2-T5-2,546,364,original,8.2,8.200000000000001,True,grey red gold gold,grey red gold gold,
+jbhepner_v5_barrettotte,4B-8R2-T5-2,546,364,clahe,8.2,8.200000000000001,True,grey red gold gold,grey red gold gold,
+jbhepner_v5_barrettotte,5B-300R-T1-4,448,483,original,300.0,300.0,True,orange black black black brown,orange black black black brown,
+jbhepner_v5_barrettotte,5B-300R-T1-4,448,483,clahe,300.0,300.0,True,orange black black black brown,orange black black black brown,
+jbhepner_v5_barrettotte,5B-300R-T1-5,547,245,original,300.0,300.0,True,orange black black black brown,orange black black black brown,
+jbhepner_v5_barrettotte,5B-300R-T1-5,547,245,clahe,300.0,300.0,True,orange black black black brown,orange black black black brown,
+jbhepner_v5_barrettotte,5B-330R-T1-7,523,313,original,330.0,330.0,True,orange orange black black brown,orange orange black black brown,
+jbhepner_v5_barrettotte,5B-330R-T1-7,523,313,clahe,330.0,330.0,True,orange orange black black brown,orange orange black black brown,
+jbhepner_v5_barrettotte,5B-33K-T1-1,498,207,original,33000.0,33000.0,True,orange orange black red brown,orange orange black red brown,
+jbhepner_v5_barrettotte,5B-33K-T1-1,498,207,clahe,33000.0,33000.0,True,orange orange black red brown,orange orange black red brown,
+jbhepner_v5_barrettotte,5B-33K-T1-4,559,345,original,33000.0,33000.0,True,orange orange black red brown,orange orange black red brown,
+jbhepner_v5_barrettotte,5B-33K-T1-4,559,345,clahe,33000.0,33000.0,True,orange orange black red brown,orange orange black red brown,
+jbhepner_v5_barrettotte,5B-33R-T1-3,536,458,original,33.0,33.0,True,orange orange black gold brown,orange orange black gold brown,
+jbhepner_v5_barrettotte,5B-33R-T1-3,536,458,clahe,33.0,33.0,True,orange orange black gold brown,orange orange black gold brown,
+jbhepner_v5_barrettotte,5B-390K-T1-5,519,303,original,390000.0,,False,orange white black orange brown,,sequência não decodificada
+jbhepner_v5_barrettotte,5B-390K-T1-5,519,303,clahe,390000.0,,False,orange white black orange brown,,sequência não decodificada
+jbhepner_v5_barrettotte,5B-3K3-T1-9,493,450,original,3300.0,3300.0,True,orange orange black brown brown,orange orange black brown brown,
+jbhepner_v5_barrettotte,5B-3K3-T1-9,493,450,clahe,3300.0,3300.0,True,orange orange black brown brown,orange orange black brown brown,
+jbhepner_v5_barrettotte,5B-3R3-T1-5,277,569,original,3.3,,False,orange orange black silver brown,,sequência não decodificada
+jbhepner_v5_barrettotte,5B-3R3-T1-5,277,569,clahe,3.3,,False,orange orange black silver brown,,sequência não decodificada
+jbhepner_v5_barrettotte,5B-3R3-T1-8,564,294,original,3.3,,False,orange orange black silver brown,,sequência não decodificada
+jbhepner_v5_barrettotte,5B-3R3-T1-8,564,294,clahe,3.3,,False,orange orange black silver brown,,sequência não decodificada
+jbhepner_v5_barrettotte,5B-470K-T1-5,554,356,original,470000.0,470000.0,True,yellow violet black orange brown,yellow violet black orange brown,
+jbhepner_v5_barrettotte,5B-470K-T1-5,554,356,clahe,470000.0,470000.0,True,yellow violet black orange brown,yellow violet black orange brown,
+jbhepner_v5_barrettotte,5B-470R-T1-5,524,233,original,470.0,470.0,True,yellow violet black black brown,yellow violet black black brown,
+jbhepner_v5_barrettotte,5B-470R-T1-5,524,233,clahe,470.0,470.0,True,yellow violet black black brown,yellow violet black black brown,
+jbhepner_v5_barrettotte,5B-47K-T1-6,528,280,original,47000.0,47000.0,True,yellow violet black red brown,yellow violet black red brown,
+jbhepner_v5_barrettotte,5B-47K-T1-6,528,280,clahe,47000.0,47000.0,True,yellow violet black red brown,yellow violet black red brown,
+jbhepner_v5_barrettotte,5B-4K7-T1-5,518,265,original,4700.0,4700.0,True,yellow violet black brown brown,yellow violet black brown brown,
+jbhepner_v5_barrettotte,5B-4K7-T1-5,518,265,clahe,4700.0,4700.0,True,yellow violet black brown brown,yellow violet black brown brown,
+jbhepner_v5_barrettotte,5B-4M7-T1-10,497,463,original,4700000.0,4700000.0,True,yellow violet black yellow brown,yellow violet black yellow brown,
+jbhepner_v5_barrettotte,5B-4M7-T1-10,497,463,clahe,4700000.0,4700000.0,True,yellow violet black yellow brown,yellow violet black yellow brown,
+jbhepner_v5_barrettotte,5B-4M7-T1-9,530,273,original,4700000.0,4700000.0,True,yellow violet black yellow brown,yellow violet black yellow brown,
+jbhepner_v5_barrettotte,5B-4M7-T1-9,530,273,clahe,4700000.0,4700000.0,True,yellow violet black yellow brown,yellow violet black yellow brown,
+jbhepner_v5_barrettotte,5B-4R7-T1-4,588,331,original,4.7,,False,yellow violet black silver brown,,sequência não decodificada
+jbhepner_v5_barrettotte,5B-4R7-T1-4,588,331,clahe,4.7,,False,yellow violet black silver brown,,sequência não decodificada
+jbhepner_v5_barrettotte,5B-510R-T1-2,579,364,original,510.0,10.0,False,green brown black black brown,brown black black green,
+jbhepner_v5_barrettotte,5B-510R-T1-2,579,364,clahe,510.0,10.0,False,green brown black black brown,brown black black green,
+jbhepner_v5_barrettotte,5B-510R-T1-7,567,268,original,510.0,510.0,True,green brown black black brown,green brown black black brown,
+jbhepner_v5_barrettotte,5B-510R-T1-7,567,268,clahe,510.0,10.0,False,green brown black black brown,brown black black green,
+jbhepner_v5_barrettotte,5B-560R-T1-4,557,257,original,560.0,560.0,True,green blue black black brown,green blue black black brown,
+jbhepner_v5_barrettotte,5B-560R-T1-4,557,257,clahe,560.0,560.0,True,green blue black black brown,green blue black black brown,
+jbhepner_v5_barrettotte,5B-5K1-T1-2,464,510,original,5100.0,5100.0,True,green brown black brown brown,green brown black brown brown,
+jbhepner_v5_barrettotte,5B-5K1-T1-2,464,510,clahe,5100.0,5100.0,True,green brown black brown brown,green brown black brown brown,
+jbhepner_v5_barrettotte,5B-680R-T1-4,500,590,original,680.0,100.0,False,blue grey black black brown,brown black black black silver,
+jbhepner_v5_barrettotte,5B-680R-T1-4,500,590,clahe,680.0,100.0,False,blue grey black black brown,brown black black black silver,
+jbhepner_v5_barrettotte,5B-68K-T1-10,633,355,original,68000.0,,False,blue grey black red brown,,sequência não decodificada
+jbhepner_v5_barrettotte,5B-68K-T1-10,633,355,clahe,68000.0,68000.0,True,blue grey black red brown,blue grey black red brown,
+jbhepner_v5_barrettotte,5B-68K-T1-2,542,399,original,68000.0,68000.0,True,blue grey black red brown,blue grey black red brown,
+jbhepner_v5_barrettotte,5B-68K-T1-2,542,399,clahe,68000.0,68000.0,True,blue grey black red brown,blue grey black red brown,
+jbhepner_v5_barrettotte,5B-68K-T1-9,584,423,original,68000.0,,False,blue grey black red brown,,sequência não decodificada
+jbhepner_v5_barrettotte,5B-68K-T1-9,584,423,clahe,68000.0,8020.0,False,blue grey black red brown,grey black red brown blue,
+jbhepner_v5_barrettotte,5B-820R-T1-3,366,536,original,820.0,120.0,False,grey red black black brown,brown red black black brown,
+jbhepner_v5_barrettotte,5B-820R-T1-3,366,536,clahe,820.0,120.0,False,grey red black black brown,brown red black black brown,
+jbhepner_v5_barrettotte,5B-820R-T1-7,330,498,original,820.0,120.0,False,grey red black black brown,brown red black black brown,
+jbhepner_v5_barrettotte,5B-820R-T1-7,330,498,clahe,820.0,120.0,False,grey red black black brown,brown red black black brown,
+jbhepner_v5_barrettotte,5B-9K1-T1-6,519,232,original,9100.0,1100.0,False,white brown black brown brown,brown brown black brown silver,
+jbhepner_v5_barrettotte,5B-9K1-T1-6,519,232,clahe,9100.0,1100.0,False,white brown black brown brown,brown brown black brown silver,
+jbhepner_v5_barrettotte,5B-9K1-T1-8,577,328,original,9100.0,100.0,False,white brown black brown brown,brown black brown brown,
+jbhepner_v5_barrettotte,5B-9K1-T1-8,577,328,clahe,9100.0,1100.0,False,white brown black brown brown,brown brown black brown silver,
+cist_v1_1label,100R_1-4W_-107-,32,45,original,100.0,,False,,,sequência não decodificada
+cist_v1_1label,100R_1-4W_-107-,32,45,clahe,100.0,,False,,,sequência não decodificada
+cist_v1_1label,100R_1-4W_-15-,17,41,original,100.0,,False,,,recorte insuficiente
+cist_v1_1label,100R_1-4W_-15-,17,41,clahe,100.0,,False,,,recorte insuficiente
+cist_v1_1label,100R_1-4W_-2-,43,18,original,100.0,,False,,,recorte insuficiente
+cist_v1_1label,100R_1-4W_-2-,43,18,clahe,100.0,,False,,,recorte insuficiente
+cist_v1_1label,100R_1-4W_-39-,45,27,original,100.0,,False,,,sequência não decodificada
+cist_v1_1label,100R_1-4W_-39-,45,27,clahe,100.0,,False,,,sequência não decodificada
+cist_v1_1label,100R_1-4W_-6-,43,28,original,100.0,,False,,,sequência não decodificada
+cist_v1_1label,100R_1-4W_-6-,43,28,clahe,100.0,,False,,,sequência não decodificada
+cist_v1_1label,100R_1-4W_-77-,27,43,original,100.0,,False,,,sequência não decodificada
+cist_v1_1label,100R_1-4W_-77-,27,43,clahe,100.0,,False,,,sequência não decodificada
+cist_v1_1label,100R_1-4W_-9-,40,29,original,100.0,,False,,,sequência não decodificada
+cist_v1_1label,100R_1-4W_-9-,40,29,clahe,100.0,,False,,,sequência não decodificada
+cist_v1_1label,150R_1-4W_-13-,44,19,original,150.0,,False,,,recorte insuficiente
+cist_v1_1label,150R_1-4W_-13-,44,19,clahe,150.0,,False,,,recorte insuficiente
+cist_v1_1label,150R_1-4W_-20-,32,13,original,150.0,,False,,,recorte insuficiente
+cist_v1_1label,150R_1-4W_-20-,32,13,clahe,150.0,,False,,,recorte insuficiente
+cist_v1_1label,150R_1-4W_-30-,19,32,original,150.0,,False,,,recorte insuficiente
+cist_v1_1label,150R_1-4W_-30-,19,32,clahe,150.0,,False,,,recorte insuficiente
+cist_v1_1label,150R_1-4W_-36-,40,19,original,150.0,,False,,,recorte insuficiente
+cist_v1_1label,150R_1-4W_-36-,40,19,clahe,150.0,,False,,,recorte insuficiente
+cist_v1_1label,150R_1-4W_-38-,42,17,original,150.0,,False,,,recorte insuficiente
+cist_v1_1label,150R_1-4W_-38-,42,17,clahe,150.0,,False,,,recorte insuficiente
+cist_v1_1label,150R_1-4W_-46-,33,29,original,150.0,,False,,,sequência não decodificada
+cist_v1_1label,150R_1-4W_-46-,33,29,clahe,150.0,,False,,,sequência não decodificada
+cist_v1_1label,150R_1-4W_-49-,31,28,original,150.0,,False,,,sequência não decodificada
+cist_v1_1label,150R_1-4W_-49-,31,28,clahe,150.0,,False,,,sequência não decodificada
+cist_v1_1label,150R_1-4W_-59-,42,19,original,150.0,,False,,,recorte insuficiente
+cist_v1_1label,150R_1-4W_-59-,42,19,clahe,150.0,,False,,,recorte insuficiente
+cist_v1_1label,150R_1-4W_-6-,31,31,original,150.0,,False,,,sequência não decodificada
+cist_v1_1label,150R_1-4W_-6-,31,31,clahe,150.0,,False,,,sequência não decodificada
+cist_v1_1label,150R_1-4W_-62-,25,41,original,150.0,,False,,,sequência não decodificada
+cist_v1_1label,150R_1-4W_-62-,25,41,clahe,150.0,,False,,,sequência não decodificada
+cist_v1_1label,330R_1-4W_-45-,50,19,original,330.0,,False,,,recorte insuficiente
+cist_v1_1label,330R_1-4W_-45-,50,19,clahe,330.0,,False,,,recorte insuficiente
+cist_v1_1label,330R_1-4W_-52-,31,40,original,330.0,,False,,,sequência não decodificada
+cist_v1_1label,330R_1-4W_-52-,31,40,clahe,330.0,,False,,,sequência não decodificada
+cist_v1_1label,330R_1-4W_-59-,110,72,original,330.0,330.0,True,,orange orange brown gold,
+cist_v1_1label,330R_1-4W_-59-,110,72,clahe,330.0,33.0,False,,orange orange black gold,
+cist_v1_1label,470R_1-4W_-1-,38,24,original,470.0,,False,,,sequência não decodificada
+cist_v1_1label,470R_1-4W_-1-,38,24,clahe,470.0,,False,,,sequência não decodificada
+cist_v1_1label,470R_1-4W_-102-,41,19,original,470.0,,False,,,recorte insuficiente
+cist_v1_1label,470R_1-4W_-102-,41,19,clahe,470.0,,False,,,recorte insuficiente
+cist_v1_1label,470R_1-4W_-108-,39,39,original,470.0,570000.0,False,,green violet yellow,
+cist_v1_1label,470R_1-4W_-108-,39,39,clahe,470.0,,False,,,sequência não decodificada
+cist_v1_1label,470R_1-4W_-133-,26,39,original,470.0,,False,,,sequência não decodificada
+cist_v1_1label,470R_1-4W_-133-,26,39,clahe,470.0,,False,,,sequência não decodificada
+cist_v1_1label,470R_1-4W_-135-,39,20,original,470.0,,False,,,sequência não decodificada
+cist_v1_1label,470R_1-4W_-135-,39,20,clahe,470.0,,False,,,sequência não decodificada
+cist_v1_1label,470R_1-4W_-148-,32,25,original,470.0,,False,,,sequência não decodificada
+cist_v1_1label,470R_1-4W_-148-,32,25,clahe,470.0,,False,,,sequência não decodificada
+cist_v1_1label,470R_1-4W_-154-,19,33,original,470.0,,False,,,recorte insuficiente
+cist_v1_1label,470R_1-4W_-154-,19,33,clahe,470.0,,False,,,recorte insuficiente
+cist_v1_1label,470R_1-4W_-158-,32,29,original,470.0,,False,,,sequência não decodificada
+cist_v1_1label,470R_1-4W_-158-,32,29,clahe,470.0,,False,,,sequência não decodificada
+cist_v1_1label,470R_1-4W_-163-,42,20,original,470.0,,False,,,sequência não decodificada
+cist_v1_1label,470R_1-4W_-163-,42,20,clahe,470.0,,False,,,sequência não decodificada
+cist_v1_1label,470R_1-4W_-23-,49,20,original,470.0,,False,,,sequência não decodificada
+cist_v1_1label,470R_1-4W_-23-,49,20,clahe,470.0,,False,,,sequência não decodificada
+cist_v1_1label,470R_1-4W_-36-,55,19,original,470.0,,False,,,recorte insuficiente
+cist_v1_1label,470R_1-4W_-36-,55,19,clahe,470.0,,False,,,recorte insuficiente
+cist_v1_1label,470R_1-4W_-42-,50,21,original,470.0,,False,,,sequência não decodificada
+cist_v1_1label,470R_1-4W_-42-,50,21,clahe,470.0,,False,,,sequência não decodificada
+cist_v1_1label,470R_1-4W_-44-,49,19,original,470.0,,False,,,recorte insuficiente
+cist_v1_1label,470R_1-4W_-44-,49,19,clahe,470.0,,False,,,recorte insuficiente
+cist_v1_1label,470R_1-4W_-76-,39,37,original,470.0,,False,,,sequência não decodificada
+cist_v1_1label,470R_1-4W_-76-,39,37,clahe,470.0,,False,,,sequência não decodificada
+cist_v1_1label,470R_1-4W_-84-,41,28,original,470.0,,False,,,sequência não decodificada
+cist_v1_1label,470R_1-4W_-84-,41,28,clahe,470.0,,False,,,sequência não decodificada
+cist_v1_1label,470R_1-4W_-85-,45,24,original,470.0,,False,,,sequência não decodificada
+cist_v1_1label,470R_1-4W_-85-,45,24,clahe,470.0,,False,,,sequência não decodificada
+cist_v1_1label,470R_1-4W_-94-,43,26,original,470.0,,False,,,sequência não decodificada
+cist_v1_1label,470R_1-4W_-94-,43,26,clahe,470.0,,False,,,sequência não decodificada
+cist_v1_1label,620R_1-4W_-16-,36,24,original,620.0,,False,,,sequência não decodificada
+cist_v1_1label,620R_1-4W_-16-,36,24,clahe,620.0,,False,,,sequência não decodificada
+cist_v1_1label,620R_1-4W_-21-,27,30,original,620.0,,False,,,sequência não decodificada
+cist_v1_1label,620R_1-4W_-21-,27,30,clahe,620.0,,False,,,sequência não decodificada
+cist_v1_1label,620R_1-4W_-36-,36,38,original,620.0,,False,,,sequência não decodificada
+cist_v1_1label,620R_1-4W_-36-,36,38,clahe,620.0,,False,,,sequência não decodificada
+cist_v1_1label,620R_1-4W_-39-,49,26,original,620.0,,False,,,sequência não decodificada
+cist_v1_1label,620R_1-4W_-39-,49,26,clahe,620.0,,False,,,sequência não decodificada
+cist_v1_1label,620R_1-4W_-49-,39,33,original,620.0,,False,,,sequência não decodificada
+cist_v1_1label,620R_1-4W_-49-,39,33,clahe,620.0,,False,,,sequência não decodificada
+cist_v1_1label,620R_1-4W_-57-,43,25,original,620.0,,False,,,sequência não decodificada
+cist_v1_1label,620R_1-4W_-57-,43,25,clahe,620.0,,False,,,sequência não decodificada
+cist_v1_1label,620R_1-4W_-61-,25,39,original,620.0,,False,,,sequência não decodificada
+cist_v1_1label,620R_1-4W_-61-,25,39,clahe,620.0,,False,,,sequência não decodificada
+cist_v1_1label,620R_1-4W_-65-,39,16,original,620.0,,False,,,recorte insuficiente
+cist_v1_1label,620R_1-4W_-65-,39,16,clahe,620.0,,False,,,recorte insuficiente
+cist_v1_1label,620R_1-4W_-8-,36,49,original,620.0,,False,,,sequência não decodificada
+cist_v1_1label,620R_1-4W_-8-,36,49,clahe,620.0,,False,,,sequência não decodificada
+cist_v1_1label,620R_1-4W_-80-,43,28,original,620.0,,False,,,sequência não decodificada
+cist_v1_1label,620R_1-4W_-80-,43,28,clahe,620.0,,False,,,sequência não decodificada
+cist_v1_1label,820R_1-4W_-31-,28,48,original,820.0,,False,,,sequência não decodificada
+cist_v1_1label,820R_1-4W_-31-,28,48,clahe,820.0,,False,,,sequência não decodificada
+cist_v1_1label,820R_1-4W_-42-,25,57,original,820.0,,False,,,sequência não decodificada
+cist_v1_1label,820R_1-4W_-42-,25,57,clahe,820.0,3.0,False,,orange black gold,
+cist_v1_1label,820R_1-4W_-66-,60,32,original,820.0,,False,,,sequência não decodificada
+cist_v1_1label,820R_1-4W_-66-,60,32,clahe,820.0,,False,,,sequência não decodificada
+cist_v1_1label,820R_1-4W_-7-,28,52,original,820.0,,False,,,sequência não decodificada
+cist_v1_1label,820R_1-4W_-7-,28,52,clahe,820.0,,False,,,sequência não decodificada
+cist_v1_1label,820R_1-4W_-74-,68,32,original,820.0,8.200000000000001,False,,grey red gold,
+cist_v1_1label,820R_1-4W_-74-,68,32,clahe,820.0,,False,,,sequência não decodificada
+cist_v1_1label,820R_1-4W_-8-,44,19,original,820.0,,False,,,recorte insuficiente
+cist_v1_1label,820R_1-4W_-8-,44,19,clahe,820.0,,False,,,recorte insuficiente
+cist_v1_1label,820R_1-4W_-80-,32,63,original,820.0,,False,,,sequência não decodificada
+cist_v1_1label,820R_1-4W_-80-,32,63,clahe,820.0,,False,,,sequência não decodificada
+cist_v1_1label,820R_1-4W_-90-,64,28,original,820.0,3.7,False,,orange violet gold,
+cist_v1_1label,820R_1-4W_-90-,64,28,clahe,820.0,3.1,False,,orange brown gold,
+cist_v1_1label,820R_1-4W_-97-,77,42,original,820.0,8.200000000000001,False,,grey red gold,
+cist_v1_1label,820R_1-4W_-97-,77,42,clahe,820.0,62.0,False,,blue red black gold,

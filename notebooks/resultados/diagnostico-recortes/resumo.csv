@@ -1,0 +1,5 @@
+dataset,treatment,imagens,valor_lido,valor_correto,recortes_menores_20px
+cist_v1_1label,clahe,56,4,0,15
+cist_v1_1label,original,56,5,1,15
+jbhepner_v5_barrettotte,clahe,49,45,36,0
+jbhepner_v5_barrettotte,original,49,43,35,0
