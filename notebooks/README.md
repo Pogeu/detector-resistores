@@ -195,6 +195,22 @@ MathWorks e `RESISTOR_REFERENCE` para
 `data/manifests/mathworks-res13clc-referencia.json`. Essa referência foi anotada
 por inspeção visual e contém apenas uma imagem: não é um teste estatístico.
 
+## YOLO26: ajuste, avaliação e uso
+
+O YOLO26 é a família padrão dos novos experimentos. O [notebook 43](43_yolo26_corpo.ipynb)
+ajusta o detector treinado no Samu para localizar corpos; os notebooks
+[44](44_yolo26_corpo_leitura.ipynb) e [45](45_yolo26_corpo_contagem.ipynb)
+avaliam leitura, localização e contagem. Os notebooks [48](48_yolo26_corpo_cist.ipynb)
+a [54](54_yolo26_nms_samu.ipynb) registram o ajuste adicional Cist e os ensaios
+de leitura, resolução e supressão de duplicatas.
+
+Para analisar uma imagem sem gravá-la, abra o [notebook 46](46_usar_yolo26.ipynb)
+e defina `RESISTOR_IMAGE` com o caminho do arquivo. Os modelos e as dependências
+ficam fora do Git; os caminhos no Windows e na pedrogpu estão no
+[relatório do ajuste](RESULTADOS_YOLO26_CORPO.md). Essa regra é exploratória e
+obteve apenas 3 contagens corretas nas 27 imagens Samu com mais de um resistor;
+leitura de valores individuais nessas cenas ainda não foi validada.
+
 ## Protocolo e limites
 
 - Para a auditoria dos sete datasets adicionais e a comparação pareada entre

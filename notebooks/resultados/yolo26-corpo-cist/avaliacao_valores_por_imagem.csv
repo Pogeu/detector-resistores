@@ -1,0 +1,1313 @@
+dataset,id,band_count,reference_ohms,method,predicted_count,predicted_ohms,bbox_iou,value_correct,reference_colors,predicted_colors,sequence_correct,reference_tolerance,predicted_tolerance,tolerance_correct
+resistorcolor_v3_1label,IMG20250129132631_11,,1000,YOLO11_Geral_original,1,1000.0,,True,,brown black red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129132631_11,,1000,YOLO11_Geral_clahe,1,1000.0,,True,,brown black red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129132631_11,,1000,YOLO26_Corpo_original,1,1000.0,,True,,brown black red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129132631_11,,1000,YOLO26_Corpo_clahe,1,1000.0,,True,,brown black red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129132631_11,,1000,YOLO26_Corpo_Cist_original,1,1000.0,,True,,brown black red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129132631_11,,1000,YOLO26_Corpo_Cist_clahe,1,1000.0,,True,,brown black red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129132631_11,,1000,YOLO26_Samu_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129132631_11,,1000,YOLO26_Samu_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129132956_06,,10000,YOLO11_Geral_original,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129132956_06,,10000,YOLO11_Geral_clahe,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129132956_06,,10000,YOLO26_Corpo_original,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129132956_06,,10000,YOLO26_Corpo_clahe,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129132956_06,,10000,YOLO26_Corpo_Cist_original,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129132956_06,,10000,YOLO26_Corpo_Cist_clahe,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129132956_06,,10000,YOLO26_Samu_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129132956_06,,10000,YOLO26_Samu_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129132956_07,,10000,YOLO11_Geral_original,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129132956_07,,10000,YOLO11_Geral_clahe,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129132956_07,,10000,YOLO26_Corpo_original,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129132956_07,,10000,YOLO26_Corpo_clahe,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129132956_07,,10000,YOLO26_Corpo_Cist_original,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129132956_07,,10000,YOLO26_Corpo_Cist_clahe,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129132956_07,,10000,YOLO26_Samu_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129132956_07,,10000,YOLO26_Samu_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129132956_14,,10000,YOLO11_Geral_original,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129132956_14,,10000,YOLO11_Geral_clahe,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129132956_14,,10000,YOLO26_Corpo_original,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129132956_14,,10000,YOLO26_Corpo_clahe,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129132956_14,,10000,YOLO26_Corpo_Cist_original,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129132956_14,,10000,YOLO26_Corpo_Cist_clahe,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129132956_14,,10000,YOLO26_Samu_original,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129132956_14,,10000,YOLO26_Samu_clahe,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129132957,,10000,YOLO11_Geral_original,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129132957,,10000,YOLO11_Geral_clahe,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129132957,,10000,YOLO26_Corpo_original,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129132957,,10000,YOLO26_Corpo_clahe,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129132957,,10000,YOLO26_Corpo_Cist_original,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129132957,,10000,YOLO26_Corpo_Cist_clahe,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129132957,,10000,YOLO26_Samu_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129132957,,10000,YOLO26_Samu_clahe,1,4470000.0,,False,,yellow yellow violet yellow grey,,,0.05,
+resistorcolor_v3_1label,IMG20250129133008_02,,10000,YOLO11_Geral_original,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133008_02,,10000,YOLO11_Geral_clahe,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133008_02,,10000,YOLO26_Corpo_original,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133008_02,,10000,YOLO26_Corpo_clahe,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133008_02,,10000,YOLO26_Corpo_Cist_original,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133008_02,,10000,YOLO26_Corpo_Cist_clahe,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133008_02,,10000,YOLO26_Samu_original,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129133008_02,,10000,YOLO26_Samu_clahe,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129133008,,10000,YOLO11_Geral_original,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129133008,,10000,YOLO11_Geral_clahe,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129133008,,10000,YOLO26_Corpo_original,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133008,,10000,YOLO26_Corpo_clahe,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133008,,10000,YOLO26_Corpo_Cist_original,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133008,,10000,YOLO26_Corpo_Cist_clahe,1,10000.0,,True,,brown black orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133008,,10000,YOLO26_Samu_original,3,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129133008,,10000,YOLO26_Samu_clahe,3,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129133917_12,,4700,YOLO11_Geral_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133917_12,,4700,YOLO11_Geral_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133917_12,,4700,YOLO26_Corpo_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133917_12,,4700,YOLO26_Corpo_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133917_12,,4700,YOLO26_Corpo_Cist_original,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129133917_12,,4700,YOLO26_Corpo_Cist_clahe,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129133917_12,,4700,YOLO26_Samu_original,4,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129133917_12,,4700,YOLO26_Samu_clahe,4,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129133917_14,,4700,YOLO11_Geral_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133917_14,,4700,YOLO11_Geral_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133917_14,,4700,YOLO26_Corpo_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133917_14,,4700,YOLO26_Corpo_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133917_14,,4700,YOLO26_Corpo_Cist_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133917_14,,4700,YOLO26_Corpo_Cist_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133917_14,,4700,YOLO26_Samu_original,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129133917_14,,4700,YOLO26_Samu_clahe,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129133936_06,,4700,YOLO11_Geral_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133936_06,,4700,YOLO11_Geral_clahe,1,240000.0,,False,,red yellow yellow gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133936_06,,4700,YOLO26_Corpo_original,1,47000.0,,False,,yellow violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133936_06,,4700,YOLO26_Corpo_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133936_06,,4700,YOLO26_Corpo_Cist_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129133936_06,,4700,YOLO26_Corpo_Cist_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133936_06,,4700,YOLO26_Samu_original,4,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129133936_06,,4700,YOLO26_Samu_clahe,4,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129133937_05,,4700,YOLO11_Geral_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133937_05,,4700,YOLO11_Geral_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133937_05,,4700,YOLO26_Corpo_original,1,472000.0,,False,,yellow violet red orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133937_05,,4700,YOLO26_Corpo_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129133937_05,,4700,YOLO26_Corpo_Cist_original,1,47000.0,,False,,yellow violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133937_05,,4700,YOLO26_Corpo_Cist_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129133937_05,,4700,YOLO26_Samu_original,3,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129133937_05,,4700,YOLO26_Samu_clahe,3,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129133945_11,,4700,YOLO11_Geral_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129133945_11,,4700,YOLO11_Geral_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129133945_11,,4700,YOLO26_Corpo_original,1,472000.0,,False,,yellow violet red orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133945_11,,4700,YOLO26_Corpo_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129133945_11,,4700,YOLO26_Corpo_Cist_original,1,42.7,,False,,yellow red violet gold violet,,,0.1,
+resistorcolor_v3_1label,IMG20250129133945_11,,4700,YOLO26_Corpo_Cist_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133945_11,,4700,YOLO26_Samu_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129133945_11,,4700,YOLO26_Samu_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129133945,,4700,YOLO11_Geral_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133945,,4700,YOLO11_Geral_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133945,,4700,YOLO26_Corpo_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133945,,4700,YOLO26_Corpo_clahe,1,44.7,,False,,yellow yellow violet gold red,,,2.0,
+resistorcolor_v3_1label,IMG20250129133945,,4700,YOLO26_Corpo_Cist_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250129133945,,4700,YOLO26_Corpo_Cist_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129133945,,4700,YOLO26_Samu_original,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250129133945,,4700,YOLO26_Samu_clahe,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205224249_07,,100,YOLO11_Geral_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205224249_07,,100,YOLO11_Geral_clahe,1,1800000000.0,,False,,brown grey grey gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205224249_07,,100,YOLO26_Corpo_original,0,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205224249_07,,100,YOLO26_Corpo_clahe,0,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205224249_07,,100,YOLO26_Corpo_Cist_original,1,180.0,,False,,brown grey brown gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205224249_07,,100,YOLO26_Corpo_Cist_clahe,1,100.0,,True,,brown black brown gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205224249_07,,100,YOLO26_Samu_original,0,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205224249_07,,100,YOLO26_Samu_clahe,0,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205224249_08,,100,YOLO11_Geral_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205224249_08,,100,YOLO11_Geral_clahe,1,180.0,,False,,brown grey brown gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205224249_08,,100,YOLO26_Corpo_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205224249_08,,100,YOLO26_Corpo_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205224249_08,,100,YOLO26_Corpo_Cist_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205224249_08,,100,YOLO26_Corpo_Cist_clahe,1,180.0,,False,,brown grey brown gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205224249_08,,100,YOLO26_Samu_original,6,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205224249_08,,100,YOLO26_Samu_clahe,6,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205224250_01,,100,YOLO11_Geral_original,1,100.0,,True,,brown black brown gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205224250_01,,100,YOLO11_Geral_clahe,1,180.0,,False,,brown grey brown gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205224250_01,,100,YOLO26_Corpo_original,1,1100.0,,False,,brown brown black brown gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205224250_01,,100,YOLO26_Corpo_clahe,1,1100.0,,False,,brown brown black brown gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205224250_01,,100,YOLO26_Corpo_Cist_original,1,100.0,,True,,brown black brown gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205224250_01,,100,YOLO26_Corpo_Cist_clahe,1,100.0,,True,,brown black brown gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205224250_01,,100,YOLO26_Samu_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205224250_01,,100,YOLO26_Samu_clahe,1,43000.0,,False,,yellow orange orange,,,,
+resistorcolor_v3_1label,IMG20250205225514_03,,100,YOLO11_Geral_original,1,100.0,,True,,brown black brown gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205225514_03,,100,YOLO11_Geral_clahe,1,100.0,,True,,brown black brown gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205225514_03,,100,YOLO26_Corpo_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205225514_03,,100,YOLO26_Corpo_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205225514_03,,100,YOLO26_Corpo_Cist_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205225514_03,,100,YOLO26_Corpo_Cist_clahe,1,100.0,,True,,brown black brown gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205225514_03,,100,YOLO26_Samu_original,3,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205225514_03,,100,YOLO26_Samu_clahe,3,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205225514_10,,100,YOLO11_Geral_original,1,100.0,,True,,brown black brown gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205225514_10,,100,YOLO11_Geral_clahe,1,100.0,,True,,brown black brown gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205225514_10,,100,YOLO26_Corpo_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205225514_10,,100,YOLO26_Corpo_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205225514_10,,100,YOLO26_Corpo_Cist_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205225514_10,,100,YOLO26_Corpo_Cist_clahe,1,100.0,,True,,brown black brown gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205225514_10,,100,YOLO26_Samu_original,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205225514_10,,100,YOLO26_Samu_clahe,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205225515_01,,100,YOLO11_Geral_original,1,100.0,,True,,brown black brown gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205225515_01,,100,YOLO11_Geral_clahe,1,1000.0,,False,,brown black black brown gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205225515_01,,100,YOLO26_Corpo_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205225515_01,,100,YOLO26_Corpo_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205225515_01,,100,YOLO26_Corpo_Cist_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205225515_01,,100,YOLO26_Corpo_Cist_clahe,1,100.0,,True,,brown black brown gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205225515_01,,100,YOLO26_Samu_original,3,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205225515_01,,100,YOLO26_Samu_clahe,3,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205225542_03,,100,YOLO11_Geral_original,1,100.0,,True,,brown black brown gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205225542_03,,100,YOLO11_Geral_clahe,1,1.0,,False,,brown black gold gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205225542_03,,100,YOLO26_Corpo_original,1,1.0,,False,,brown black gold gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205225542_03,,100,YOLO26_Corpo_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205225542_03,,100,YOLO26_Corpo_Cist_original,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205225542_03,,100,YOLO26_Corpo_Cist_clahe,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205225542_03,,100,YOLO26_Samu_original,1,350000.0,,False,,orange green yellow green,,,0.5,
+resistorcolor_v3_1label,IMG20250205225542_03,,100,YOLO26_Samu_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205225542_05,,100,YOLO11_Geral_original,1,1.8,,False,,brown grey gold gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205225542_05,,100,YOLO11_Geral_clahe,1,1.0,,False,,brown black gold gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205225542_05,,100,YOLO26_Corpo_original,1,1.0,,False,,brown black gold gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205225542_05,,100,YOLO26_Corpo_clahe,1,100.0,,True,,brown black brown gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205225542_05,,100,YOLO26_Corpo_Cist_original,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205225542_05,,100,YOLO26_Corpo_Cist_clahe,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205225542_05,,100,YOLO26_Samu_original,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205225542_05,,100,YOLO26_Samu_clahe,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205225553_09,,100,YOLO11_Geral_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205225553_09,,100,YOLO11_Geral_clahe,1,100.0,,True,,brown black brown gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205225553_09,,100,YOLO26_Corpo_original,0,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205225553_09,,100,YOLO26_Corpo_clahe,0,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205225553_09,,100,YOLO26_Corpo_Cist_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205225553_09,,100,YOLO26_Corpo_Cist_clahe,1,100.0,,True,,brown black brown gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205225553_09,,100,YOLO26_Samu_original,0,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205225553_09,,100,YOLO26_Samu_clahe,0,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205225600_09,,100,YOLO11_Geral_original,1,180.0,,False,,brown grey brown gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205225600_09,,100,YOLO11_Geral_clahe,1,180.0,,False,,brown grey brown gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205225600_09,,100,YOLO26_Corpo_original,1,100.0,,True,,brown black brown gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205225600_09,,100,YOLO26_Corpo_clahe,1,100.0,,True,,brown black brown gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205225600_09,,100,YOLO26_Corpo_Cist_original,1,100.0,,True,,brown black brown gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205225600_09,,100,YOLO26_Corpo_Cist_clahe,1,100.0,,True,,brown black brown gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205225600_09,,100,YOLO26_Samu_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205225600_09,,100,YOLO26_Samu_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230346_04,,4700,YOLO11_Geral_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230346_04,,4700,YOLO11_Geral_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230346_04,,4700,YOLO26_Corpo_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230346_04,,4700,YOLO26_Corpo_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230346_04,,4700,YOLO26_Corpo_Cist_original,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230346_04,,4700,YOLO26_Corpo_Cist_clahe,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230346_04,,4700,YOLO26_Samu_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230346_04,,4700,YOLO26_Samu_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230347_05,,4700,YOLO11_Geral_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230347_05,,4700,YOLO11_Geral_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205230347_05,,4700,YOLO26_Corpo_original,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230347_05,,4700,YOLO26_Corpo_clahe,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230347_05,,4700,YOLO26_Corpo_Cist_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230347_05,,4700,YOLO26_Corpo_Cist_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205230347_05,,4700,YOLO26_Samu_original,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230347_05,,4700,YOLO26_Samu_clahe,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230558_02,,4700,YOLO11_Geral_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205230558_02,,4700,YOLO11_Geral_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205230558_02,,4700,YOLO26_Corpo_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205230558_02,,4700,YOLO26_Corpo_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205230558_02,,4700,YOLO26_Corpo_Cist_original,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230558_02,,4700,YOLO26_Corpo_Cist_clahe,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230558_02,,4700,YOLO26_Samu_original,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230558_02,,4700,YOLO26_Samu_clahe,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230558_04,,4700,YOLO11_Geral_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205230558_04,,4700,YOLO11_Geral_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205230558_04,,4700,YOLO26_Corpo_original,1,472000.0,,False,,yellow violet red orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205230558_04,,4700,YOLO26_Corpo_clahe,1,473000.0,,False,,yellow violet orange orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205230558_04,,4700,YOLO26_Corpo_Cist_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205230558_04,,4700,YOLO26_Corpo_Cist_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205230558_04,,4700,YOLO26_Samu_original,4,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230558_04,,4700,YOLO26_Samu_clahe,4,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230637_09,,4700,YOLO11_Geral_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230637_09,,4700,YOLO11_Geral_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230637_09,,4700,YOLO26_Corpo_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230637_09,,4700,YOLO26_Corpo_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230637_09,,4700,YOLO26_Corpo_Cist_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205230637_09,,4700,YOLO26_Corpo_Cist_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230637_09,,4700,YOLO26_Samu_original,4,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230637_09,,4700,YOLO26_Samu_clahe,4,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230637,,4700,YOLO11_Geral_original,1,4.2,,False,,yellow red gold,,,,
+resistorcolor_v3_1label,IMG20250205230637,,4700,YOLO11_Geral_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205230637,,4700,YOLO26_Corpo_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230637,,4700,YOLO26_Corpo_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230637,,4700,YOLO26_Corpo_Cist_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230637,,4700,YOLO26_Corpo_Cist_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230637,,4700,YOLO26_Samu_original,3,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230637,,4700,YOLO26_Samu_clahe,3,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230725_12,,4700,YOLO11_Geral_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205230725_12,,4700,YOLO11_Geral_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205230725_12,,4700,YOLO26_Corpo_original,0,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230725_12,,4700,YOLO26_Corpo_clahe,0,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230725_12,,4700,YOLO26_Corpo_Cist_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205230725_12,,4700,YOLO26_Corpo_Cist_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205230725_12,,4700,YOLO26_Samu_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230725_12,,4700,YOLO26_Samu_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230735_04,,4700,YOLO11_Geral_original,1,472000.0,,False,,yellow violet red orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205230735_04,,4700,YOLO11_Geral_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205230735_04,,4700,YOLO26_Corpo_original,1,47000.0,,False,,yellow violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205230735_04,,4700,YOLO26_Corpo_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205230735_04,,4700,YOLO26_Corpo_Cist_original,1,47000.0,,False,,yellow violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205230735_04,,4700,YOLO26_Corpo_Cist_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205230735_04,,4700,YOLO26_Samu_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230735_04,,4700,YOLO26_Samu_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230754_14,,4700,YOLO11_Geral_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205230754_14,,4700,YOLO11_Geral_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205230754_14,,4700,YOLO26_Corpo_original,0,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230754_14,,4700,YOLO26_Corpo_clahe,0,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230754_14,,4700,YOLO26_Corpo_Cist_original,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230754_14,,4700,YOLO26_Corpo_Cist_clahe,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230754_14,,4700,YOLO26_Samu_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230754_14,,4700,YOLO26_Samu_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230754_17,,4700,YOLO11_Geral_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205230754_17,,4700,YOLO11_Geral_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205230754_17,,4700,YOLO26_Corpo_original,0,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230754_17,,4700,YOLO26_Corpo_clahe,0,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230754_17,,4700,YOLO26_Corpo_Cist_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205230754_17,,4700,YOLO26_Corpo_Cist_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205230754_17,,4700,YOLO26_Samu_original,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205230754_17,,4700,YOLO26_Samu_clahe,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205231117_01,,4700,YOLO11_Geral_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231117_01,,4700,YOLO11_Geral_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231117_01,,4700,YOLO26_Corpo_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231117_01,,4700,YOLO26_Corpo_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231117_01,,4700,YOLO26_Corpo_Cist_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231117_01,,4700,YOLO26_Corpo_Cist_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231117_01,,4700,YOLO26_Samu_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205231117_01,,4700,YOLO26_Samu_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205231117_03,,4700,YOLO11_Geral_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231117_03,,4700,YOLO11_Geral_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231117_03,,4700,YOLO26_Corpo_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205231117_03,,4700,YOLO26_Corpo_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231117_03,,4700,YOLO26_Corpo_Cist_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231117_03,,4700,YOLO26_Corpo_Cist_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231117_03,,4700,YOLO26_Samu_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205231117_03,,4700,YOLO26_Samu_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205231118_04,,4700,YOLO11_Geral_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231118_04,,4700,YOLO11_Geral_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231118_04,,4700,YOLO26_Corpo_original,1,472000.0,,False,,yellow violet red orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231118_04,,4700,YOLO26_Corpo_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231118_04,,4700,YOLO26_Corpo_Cist_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231118_04,,4700,YOLO26_Corpo_Cist_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231118_04,,4700,YOLO26_Samu_original,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205231118_04,,4700,YOLO26_Samu_clahe,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205231118_06,,4700,YOLO11_Geral_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231118_06,,4700,YOLO11_Geral_clahe,1,44700.0,,False,,yellow yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231118_06,,4700,YOLO26_Corpo_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205231118_06,,4700,YOLO26_Corpo_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231118_06,,4700,YOLO26_Corpo_Cist_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231118_06,,4700,YOLO26_Corpo_Cist_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231118_06,,4700,YOLO26_Samu_original,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205231118_06,,4700,YOLO26_Samu_clahe,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205231135_03,,4700,YOLO11_Geral_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231135_03,,4700,YOLO11_Geral_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231135_03,,4700,YOLO26_Corpo_original,1,47200.0,,False,,yellow violet red red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231135_03,,4700,YOLO26_Corpo_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231135_03,,4700,YOLO26_Corpo_Cist_original,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205231135_03,,4700,YOLO26_Corpo_Cist_clahe,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205231135_03,,4700,YOLO26_Samu_original,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205231135_03,,4700,YOLO26_Samu_clahe,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205231135_04,,4700,YOLO11_Geral_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231135_04,,4700,YOLO11_Geral_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231135_04,,4700,YOLO26_Corpo_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231135_04,,4700,YOLO26_Corpo_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231135_04,,4700,YOLO26_Corpo_Cist_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231135_04,,4700,YOLO26_Corpo_Cist_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231135_04,,4700,YOLO26_Samu_original,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205231135_04,,4700,YOLO26_Samu_clahe,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205231136_06,,4700,YOLO11_Geral_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231136_06,,4700,YOLO11_Geral_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231136_06,,4700,YOLO26_Corpo_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231136_06,,4700,YOLO26_Corpo_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231136_06,,4700,YOLO26_Corpo_Cist_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231136_06,,4700,YOLO26_Corpo_Cist_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231136_06,,4700,YOLO26_Samu_original,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205231136_06,,4700,YOLO26_Samu_clahe,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205231136,,4700,YOLO11_Geral_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231136,,4700,YOLO11_Geral_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231136,,4700,YOLO26_Corpo_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231136,,4700,YOLO26_Corpo_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231136,,4700,YOLO26_Corpo_Cist_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231136,,4700,YOLO26_Corpo_Cist_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231136,,4700,YOLO26_Samu_original,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205231136,,4700,YOLO26_Samu_clahe,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205231148_02,,4700,YOLO11_Geral_original,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231148_02,,4700,YOLO11_Geral_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231148_02,,4700,YOLO26_Corpo_original,1,47000.0,,False,,yellow violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231148_02,,4700,YOLO26_Corpo_clahe,1,4700.0,,True,,yellow violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205231148_02,,4700,YOLO26_Corpo_Cist_original,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205231148_02,,4700,YOLO26_Corpo_Cist_clahe,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205231148_02,,4700,YOLO26_Samu_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205231148_02,,4700,YOLO26_Samu_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232016_03,,2700,YOLO11_Geral_original,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232016_03,,2700,YOLO11_Geral_clahe,1,2700.0,,True,,red violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232016_03,,2700,YOLO26_Corpo_original,1,37000.0,,False,,orange violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232016_03,,2700,YOLO26_Corpo_clahe,1,37000.0,,False,,orange violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232016_03,,2700,YOLO26_Corpo_Cist_original,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232016_03,,2700,YOLO26_Corpo_Cist_clahe,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232016_03,,2700,YOLO26_Samu_original,6,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232016_03,,2700,YOLO26_Samu_clahe,6,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232016_10,,2700,YOLO11_Geral_original,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232016_10,,2700,YOLO11_Geral_clahe,1,282000.0,,False,,red grey red orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232016_10,,2700,YOLO26_Corpo_original,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232016_10,,2700,YOLO26_Corpo_clahe,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232016_10,,2700,YOLO26_Corpo_Cist_original,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232016_10,,2700,YOLO26_Corpo_Cist_clahe,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232016_10,,2700,YOLO26_Samu_original,4,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232016_10,,2700,YOLO26_Samu_clahe,4,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232016_16,,2700,YOLO11_Geral_original,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232016_16,,2700,YOLO11_Geral_clahe,1,2700.0,,True,,red violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232016_16,,2700,YOLO26_Corpo_original,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232016_16,,2700,YOLO26_Corpo_clahe,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232016_16,,2700,YOLO26_Corpo_Cist_original,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232016_16,,2700,YOLO26_Corpo_Cist_clahe,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232016_16,,2700,YOLO26_Samu_original,4,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232016_16,,2700,YOLO26_Samu_clahe,4,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232059_02,,2700,YOLO11_Geral_original,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232059_02,,2700,YOLO11_Geral_clahe,1,282000.0,,False,,red grey red orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232059_02,,2700,YOLO26_Corpo_original,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232059_02,,2700,YOLO26_Corpo_clahe,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232059_02,,2700,YOLO26_Corpo_Cist_original,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232059_02,,2700,YOLO26_Corpo_Cist_clahe,1,2700.0,,True,,red violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232059_02,,2700,YOLO26_Samu_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232059_02,,2700,YOLO26_Samu_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232059_06,,2700,YOLO11_Geral_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232059_06,,2700,YOLO11_Geral_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232059_06,,2700,YOLO26_Corpo_original,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232059_06,,2700,YOLO26_Corpo_clahe,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232059_06,,2700,YOLO26_Corpo_Cist_original,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232059_06,,2700,YOLO26_Corpo_Cist_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232059_06,,2700,YOLO26_Samu_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232059_06,,2700,YOLO26_Samu_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232100_01,,2700,YOLO11_Geral_original,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232100_01,,2700,YOLO11_Geral_clahe,1,2800.0,,False,,red grey red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232100_01,,2700,YOLO26_Corpo_original,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232100_01,,2700,YOLO26_Corpo_clahe,1,272000.0,,False,,red violet red orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232100_01,,2700,YOLO26_Corpo_Cist_original,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232100_01,,2700,YOLO26_Corpo_Cist_clahe,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232100_01,,2700,YOLO26_Samu_original,4,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232100_01,,2700,YOLO26_Samu_clahe,4,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232108_02,,2700,YOLO11_Geral_original,1,2700.0,,True,,red violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232108_02,,2700,YOLO11_Geral_clahe,1,2700.0,,True,,red violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232108_02,,2700,YOLO26_Corpo_original,1,2700.0,,True,,red violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232108_02,,2700,YOLO26_Corpo_clahe,1,2700.0,,True,,red violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232108_02,,2700,YOLO26_Corpo_Cist_original,1,2700.0,,True,,red violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232108_02,,2700,YOLO26_Corpo_Cist_clahe,1,2700.0,,True,,red violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232108_02,,2700,YOLO26_Samu_original,3,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232108_02,,2700,YOLO26_Samu_clahe,3,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232108_06,,2700,YOLO11_Geral_original,1,2700.0,,True,,red violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232108_06,,2700,YOLO11_Geral_clahe,1,2700.0,,True,,red violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232108_06,,2700,YOLO26_Corpo_original,1,2700.0,,True,,red violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232108_06,,2700,YOLO26_Corpo_clahe,1,2700.0,,True,,red violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232108_06,,2700,YOLO26_Corpo_Cist_original,1,2700.0,,True,,red violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232108_06,,2700,YOLO26_Corpo_Cist_clahe,1,2700.0,,True,,red violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232108_06,,2700,YOLO26_Samu_original,3,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232108_06,,2700,YOLO26_Samu_clahe,3,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232125_11,,2700,YOLO11_Geral_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232125_11,,2700,YOLO11_Geral_clahe,1,2800.0,,False,,red grey red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232125_11,,2700,YOLO26_Corpo_original,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232125_11,,2700,YOLO26_Corpo_clahe,1,272000.0,,False,,red violet red orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232125_11,,2700,YOLO26_Corpo_Cist_original,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232125_11,,2700,YOLO26_Corpo_Cist_clahe,1,2700.0,,True,,red violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232125_11,,2700,YOLO26_Samu_original,1,350000.0,,False,,orange green yellow green,,,0.5,
+resistorcolor_v3_1label,IMG20250205232125_11,,2700,YOLO26_Samu_clahe,1,350000.0,,False,,orange green yellow,,,,
+resistorcolor_v3_1label,IMG20250205232136_03,,2700,YOLO11_Geral_original,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232136_03,,2700,YOLO11_Geral_clahe,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232136_03,,2700,YOLO26_Corpo_original,1,37000.0,,False,,orange violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232136_03,,2700,YOLO26_Corpo_clahe,1,387000.0,,False,,orange grey violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232136_03,,2700,YOLO26_Corpo_Cist_original,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232136_03,,2700,YOLO26_Corpo_Cist_clahe,1,272000.0,,False,,red violet red orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232136_03,,2700,YOLO26_Samu_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232136_03,,2700,YOLO26_Samu_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232136_18,,2700,YOLO11_Geral_original,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232136_18,,2700,YOLO11_Geral_clahe,1,2700.0,,True,,red violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232136_18,,2700,YOLO26_Corpo_original,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232136_18,,2700,YOLO26_Corpo_clahe,1,327000.0,,False,,orange red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232136_18,,2700,YOLO26_Corpo_Cist_original,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232136_18,,2700,YOLO26_Corpo_Cist_clahe,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232136_18,,2700,YOLO26_Samu_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232136_18,,2700,YOLO26_Samu_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232142_07,,2700,YOLO11_Geral_original,1,28000.0,,False,,red grey orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232142_07,,2700,YOLO11_Geral_clahe,1,2800.0,,False,,red grey red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232142_07,,2700,YOLO26_Corpo_original,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232142_07,,2700,YOLO26_Corpo_clahe,1,272000.0,,False,,red violet red orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232142_07,,2700,YOLO26_Corpo_Cist_original,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232142_07,,2700,YOLO26_Corpo_Cist_clahe,1,2700.0,,True,,red violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG20250205232142_07,,2700,YOLO26_Samu_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG20250205232142_07,,2700,YOLO26_Samu_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG_20250129_132804_004,,2700,YOLO11_Geral_original,1,2800.0,,False,,red grey red gold,,,5.0,
+resistorcolor_v3_1label,IMG_20250129_132804_004,,2700,YOLO11_Geral_clahe,1,2800.0,,False,,red grey red gold,,,5.0,
+resistorcolor_v3_1label,IMG_20250129_132804_004,,2700,YOLO26_Corpo_original,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG_20250129_132804_004,,2700,YOLO26_Corpo_clahe,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG_20250129_132804_004,,2700,YOLO26_Corpo_Cist_original,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG_20250129_132804_004,,2700,YOLO26_Corpo_Cist_clahe,1,272000.0,,False,,red violet red orange gold,,,5.0,
+resistorcolor_v3_1label,IMG_20250129_132804_004,,2700,YOLO26_Samu_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG_20250129_132804_004,,2700,YOLO26_Samu_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG_20250129_132832_005,,2700,YOLO11_Geral_original,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG_20250129_132832_005,,2700,YOLO11_Geral_clahe,1,27800.0,,False,,red violet grey red gold,,,5.0,
+resistorcolor_v3_1label,IMG_20250129_132832_005,,2700,YOLO26_Corpo_original,1,3700.0,,False,,orange violet red,,,,
+resistorcolor_v3_1label,IMG_20250129_132832_005,,2700,YOLO26_Corpo_clahe,1,220000000.0,,False,,red red violet gold,,,5.0,
+resistorcolor_v3_1label,IMG_20250129_132832_005,,2700,YOLO26_Corpo_Cist_original,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG_20250129_132832_005,,2700,YOLO26_Corpo_Cist_clahe,1,2700.0,,True,,red violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG_20250129_132832_005,,2700,YOLO26_Samu_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG_20250129_132832_005,,2700,YOLO26_Samu_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG_20250129_132832_013,,2700,YOLO11_Geral_original,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG_20250129_132832_013,,2700,YOLO11_Geral_clahe,1,2800.0,,False,,red grey red gold,,,5.0,
+resistorcolor_v3_1label,IMG_20250129_132832_013,,2700,YOLO26_Corpo_original,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG_20250129_132832_013,,2700,YOLO26_Corpo_clahe,1,2700.0,,True,,red violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG_20250129_132832_013,,2700,YOLO26_Corpo_Cist_original,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG_20250129_132832_013,,2700,YOLO26_Corpo_Cist_clahe,1,2700.0,,True,,red violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG_20250129_132832_013,,2700,YOLO26_Samu_original,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG_20250129_132832_013,,2700,YOLO26_Samu_clahe,1,,,False,,,,,,
+resistorcolor_v3_1label,IMG_20250129_132849_001_COVER,,2700,YOLO11_Geral_original,1,27000.0,,False,,red violet orange gold,,,5.0,
+resistorcolor_v3_1label,IMG_20250129_132849_001_COVER,,2700,YOLO11_Geral_clahe,1,2700.0,,True,,red violet red gold,,,5.0,
+resistorcolor_v3_1label,IMG_20250129_132849_001_COVER,,2700,YOLO26_Corpo_original,0,,,False,,,,,,
+resistorcolor_v3_1label,IMG_20250129_132849_001_COVER,,2700,YOLO26_Corpo_clahe,0,,,False,,,,,,
+resistorcolor_v3_1label,IMG_20250129_132849_001_COVER,,2700,YOLO26_Corpo_Cist_original,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG_20250129_132849_001_COVER,,2700,YOLO26_Corpo_Cist_clahe,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG_20250129_132849_001_COVER,,2700,YOLO26_Samu_original,7,,,False,,,,,,
+resistorcolor_v3_1label,IMG_20250129_132849_001_COVER,,2700,YOLO26_Samu_clahe,7,,,False,,,,,,
+resistorcolor_v3_1label,IMG_20250129_133213_002,,2700,YOLO11_Geral_original,1,282000.0,,False,,red grey red orange gold,,,5.0,
+resistorcolor_v3_1label,IMG_20250129_133213_002,,2700,YOLO11_Geral_clahe,1,2800.0,,False,,red grey red gold,,,5.0,
+resistorcolor_v3_1label,IMG_20250129_133213_002,,2700,YOLO26_Corpo_original,0,,,False,,,,,,
+resistorcolor_v3_1label,IMG_20250129_133213_002,,2700,YOLO26_Corpo_clahe,0,,,False,,,,,,
+resistorcolor_v3_1label,IMG_20250129_133213_002,,2700,YOLO26_Corpo_Cist_original,1,28000.0,,False,,red grey orange gold,,,5.0,
+resistorcolor_v3_1label,IMG_20250129_133213_002,,2700,YOLO26_Corpo_Cist_clahe,1,2800.0,,False,,red grey red gold,,,5.0,
+resistorcolor_v3_1label,IMG_20250129_133213_002,,2700,YOLO26_Samu_original,2,,,False,,,,,,
+resistorcolor_v3_1label,IMG_20250129_133213_002,,2700,YOLO26_Samu_clahe,2,,,False,,,,,,
+jbhepner_v5_barrettotte,4B-18K-T5-9,4,18000,YOLO11_Geral_original,0,,,False,brown grey orange gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-18K-T5-9,4,18000,YOLO11_Geral_clahe,0,,,False,brown grey orange gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-18K-T5-9,4,18000,YOLO26_Corpo_original,1,18000.0,0.9279,True,brown grey orange gold,brown grey orange gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-18K-T5-9,4,18000,YOLO26_Corpo_clahe,1,18000.0,0.9279,True,brown grey orange gold,brown grey orange gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-18K-T5-9,4,18000,YOLO26_Corpo_Cist_original,1,18000.0,0.8794,True,brown grey orange gold,brown grey orange gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-18K-T5-9,4,18000,YOLO26_Corpo_Cist_clahe,1,18000.0,0.8794,True,brown grey orange gold,brown grey orange gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-18K-T5-9,4,18000,YOLO26_Samu_original,0,,,False,brown grey orange gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-18K-T5-9,4,18000,YOLO26_Samu_clahe,0,,,False,brown grey orange gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-4R7-T5-2,4,4.7,YOLO11_Geral_original,1,4.7,0.876,True,yellow violet gold gold,yellow violet gold gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-4R7-T5-2,4,4.7,YOLO11_Geral_clahe,1,4.7,0.876,True,yellow violet gold gold,yellow violet gold gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-4R7-T5-2,4,4.7,YOLO26_Corpo_original,1,4.7,0.835,True,yellow violet gold gold,yellow violet gold gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-4R7-T5-2,4,4.7,YOLO26_Corpo_clahe,1,4.7,0.835,True,yellow violet gold gold,yellow violet gold gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-4R7-T5-2,4,4.7,YOLO26_Corpo_Cist_original,1,4.7,0.7954,True,yellow violet gold gold,yellow violet gold gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-4R7-T5-2,4,4.7,YOLO26_Corpo_Cist_clahe,1,4.7,0.7954,True,yellow violet gold gold,yellow violet gold gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-4R7-T5-2,4,4.7,YOLO26_Samu_original,0,,,False,yellow violet gold gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-4R7-T5-2,4,4.7,YOLO26_Samu_clahe,0,,,False,yellow violet gold gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-4R7-T5-3,4,4.7,YOLO11_Geral_original,2,,,False,yellow violet gold gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-4R7-T5-3,4,4.7,YOLO11_Geral_clahe,2,,,False,yellow violet gold gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-4R7-T5-3,4,4.7,YOLO26_Corpo_original,1,4.7,0.8371,True,yellow violet gold gold,yellow violet gold gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-4R7-T5-3,4,4.7,YOLO26_Corpo_clahe,1,4.7,0.8371,True,yellow violet gold gold,yellow violet gold gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-4R7-T5-3,4,4.7,YOLO26_Corpo_Cist_original,1,4.7,0.7847,True,yellow violet gold gold,yellow violet gold gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-4R7-T5-3,4,4.7,YOLO26_Corpo_Cist_clahe,1,4.7,0.7847,True,yellow violet gold gold,yellow violet gold gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-4R7-T5-3,4,4.7,YOLO26_Samu_original,0,,,False,yellow violet gold gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-4R7-T5-3,4,4.7,YOLO26_Samu_clahe,0,,,False,yellow violet gold gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-560K-T5-1,4,560000,YOLO11_Geral_original,2,,,False,green blue yellow gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-560K-T5-1,4,560000,YOLO11_Geral_clahe,2,,,False,green blue yellow gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-560K-T5-1,4,560000,YOLO26_Corpo_original,1,560000.0,0.7338,True,green blue yellow gold,green blue yellow gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-560K-T5-1,4,560000,YOLO26_Corpo_clahe,1,560000.0,0.7338,True,green blue yellow gold,green blue yellow gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-560K-T5-1,4,560000,YOLO26_Corpo_Cist_original,1,560000.0,0.6956,True,green blue yellow gold,green blue yellow gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-560K-T5-1,4,560000,YOLO26_Corpo_Cist_clahe,1,560000.0,0.6956,True,green blue yellow gold,green blue yellow gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-560K-T5-1,4,560000,YOLO26_Samu_original,0,,,False,green blue yellow gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-560K-T5-1,4,560000,YOLO26_Samu_clahe,0,,,False,green blue yellow gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-560R-T5-2,4,560,YOLO11_Geral_original,2,,,False,green blue brown gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-560R-T5-2,4,560,YOLO11_Geral_clahe,2,,,False,green blue brown gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-560R-T5-2,4,560,YOLO26_Corpo_original,1,560.0,0.6451,True,green blue brown gold,green blue brown gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-560R-T5-2,4,560,YOLO26_Corpo_clahe,1,560.0,0.6451,True,green blue brown gold,green blue brown gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-560R-T5-2,4,560,YOLO26_Corpo_Cist_original,1,560.0,0.6021,True,green blue brown gold,green blue brown gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-560R-T5-2,4,560,YOLO26_Corpo_Cist_clahe,1,560.0,0.6021,True,green blue brown gold,green blue brown gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-560R-T5-2,4,560,YOLO26_Samu_original,3,,,False,green blue brown gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-560R-T5-2,4,560,YOLO26_Samu_clahe,3,,,False,green blue brown gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-56K-T5-7,4,56000,YOLO11_Geral_original,1,56000.0,0.904,True,green blue orange gold,green blue orange gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-56K-T5-7,4,56000,YOLO11_Geral_clahe,1,56000.0,0.904,True,green blue orange gold,green blue orange gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-56K-T5-7,4,56000,YOLO26_Corpo_original,1,56000.0,0.668,True,green blue orange gold,green blue orange gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-56K-T5-7,4,56000,YOLO26_Corpo_clahe,1,56000.0,0.668,True,green blue orange gold,green blue orange gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-56K-T5-7,4,56000,YOLO26_Corpo_Cist_original,1,56000.0,0.6522,True,green blue orange gold,green blue orange gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-56K-T5-7,4,56000,YOLO26_Corpo_Cist_clahe,1,56000.0,0.6522,True,green blue orange gold,green blue orange gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-56K-T5-7,4,56000,YOLO26_Samu_original,0,,,False,green blue orange gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-56K-T5-7,4,56000,YOLO26_Samu_clahe,0,,,False,green blue orange gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-5K6-T5-1,4,5600,YOLO11_Geral_original,2,,,False,green blue red gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-5K6-T5-1,4,5600,YOLO11_Geral_clahe,2,,,False,green blue red gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-5K6-T5-1,4,5600,YOLO26_Corpo_original,1,56000.0,0.7984,False,green blue red gold,green blue orange gold,False,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-5K6-T5-1,4,5600,YOLO26_Corpo_clahe,1,56000.0,0.7984,False,green blue red gold,green blue orange gold,False,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-5K6-T5-1,4,5600,YOLO26_Corpo_Cist_original,1,56000.0,0.8404,False,green blue red gold,green blue orange gold,False,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-5K6-T5-1,4,5600,YOLO26_Corpo_Cist_clahe,1,562000.0,0.8404,False,green blue red gold,green blue red orange gold,False,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-5K6-T5-1,4,5600,YOLO26_Samu_original,0,,,False,green blue red gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-5K6-T5-1,4,5600,YOLO26_Samu_clahe,0,,,False,green blue red gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-5R1-T5-5,4,5.1,YOLO11_Geral_original,2,,,False,green brown gold gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-5R1-T5-5,4,5.1,YOLO11_Geral_clahe,2,,,False,green brown gold gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-5R1-T5-5,4,5.1,YOLO26_Corpo_original,1,5.1000000000000005,0.8009,True,green brown gold gold,green brown gold gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-5R1-T5-5,4,5.1,YOLO26_Corpo_clahe,1,5.1000000000000005,0.8009,True,green brown gold gold,green brown gold gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-5R1-T5-5,4,5.1,YOLO26_Corpo_Cist_original,1,5.1000000000000005,0.7771,True,green brown gold gold,green brown gold gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-5R1-T5-5,4,5.1,YOLO26_Corpo_Cist_clahe,1,5.1000000000000005,0.7771,True,green brown gold gold,green brown gold gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-5R1-T5-5,4,5.1,YOLO26_Samu_original,2,,,False,green brown gold gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-5R1-T5-5,4,5.1,YOLO26_Samu_clahe,2,,,False,green brown gold gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-680R-T5-7,4,680,YOLO11_Geral_original,1,680.0,0.785,True,blue grey brown gold,blue grey brown gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-680R-T5-7,4,680,YOLO11_Geral_clahe,1,680.0,0.785,True,blue grey brown gold,blue grey brown gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-680R-T5-7,4,680,YOLO26_Corpo_original,1,680.0,0.878,True,blue grey brown gold,blue grey brown gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-680R-T5-7,4,680,YOLO26_Corpo_clahe,1,680.0,0.878,True,blue grey brown gold,blue grey brown gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-680R-T5-7,4,680,YOLO26_Corpo_Cist_original,1,680.0,0.7604,True,blue grey brown gold,blue grey brown gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-680R-T5-7,4,680,YOLO26_Corpo_Cist_clahe,1,680.0,0.7604,True,blue grey brown gold,blue grey brown gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-680R-T5-7,4,680,YOLO26_Samu_original,0,,,False,blue grey brown gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-680R-T5-7,4,680,YOLO26_Samu_clahe,0,,,False,blue grey brown gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-68K-T5-1,4,68000,YOLO11_Geral_original,2,,,False,blue grey orange gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-68K-T5-1,4,68000,YOLO11_Geral_clahe,2,,,False,blue grey orange gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-68K-T5-1,4,68000,YOLO26_Corpo_original,1,68000.0,0.7703,True,blue grey orange gold,blue grey orange gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-68K-T5-1,4,68000,YOLO26_Corpo_clahe,1,68000.0,0.7703,True,blue grey orange gold,blue grey orange gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-68K-T5-1,4,68000,YOLO26_Corpo_Cist_original,1,68000.0,0.6689,True,blue grey orange gold,blue grey orange gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-68K-T5-1,4,68000,YOLO26_Corpo_Cist_clahe,1,68000.0,0.6689,True,blue grey orange gold,blue grey orange gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-68K-T5-1,4,68000,YOLO26_Samu_original,1,66000.0,0.126,False,blue grey orange gold,blue blue orange,False,5.0,,False
+jbhepner_v5_barrettotte,4B-68K-T5-1,4,68000,YOLO26_Samu_clahe,1,63000000.0,0.126,False,blue grey orange gold,blue orange blue,False,5.0,,False
+jbhepner_v5_barrettotte,4B-68K-T5-6,4,68000,YOLO11_Geral_original,1,68000.0,0.7997,True,blue grey orange gold,blue grey orange gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-68K-T5-6,4,68000,YOLO11_Geral_clahe,1,68000.0,0.7997,True,blue grey orange gold,blue grey orange gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-68K-T5-6,4,68000,YOLO26_Corpo_original,1,68000.0,0.8245,True,blue grey orange gold,blue grey orange gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-68K-T5-6,4,68000,YOLO26_Corpo_clahe,1,68000.0,0.8245,True,blue grey orange gold,blue grey orange gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-68K-T5-6,4,68000,YOLO26_Corpo_Cist_original,1,68000.0,0.7859,True,blue grey orange gold,blue grey orange gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-68K-T5-6,4,68000,YOLO26_Corpo_Cist_clahe,1,68000.0,0.7859,True,blue grey orange gold,blue grey orange gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-68K-T5-6,4,68000,YOLO26_Samu_original,2,,,False,blue grey orange gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-68K-T5-6,4,68000,YOLO26_Samu_clahe,2,,,False,blue grey orange gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-68R-T5-2,4,68,YOLO11_Geral_original,2,,,False,blue grey black gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-68R-T5-2,4,68,YOLO11_Geral_clahe,2,,,False,blue grey black gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-68R-T5-2,4,68,YOLO26_Corpo_original,1,6000.0,0.88,False,blue grey black gold,blue black black brown gold,False,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-68R-T5-2,4,68,YOLO26_Corpo_clahe,1,60.0,0.88,False,blue grey black gold,blue black black gold,False,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-68R-T5-2,4,68,YOLO26_Corpo_Cist_original,1,60.0,0.9515,False,blue grey black gold,blue black black gold,False,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-68R-T5-2,4,68,YOLO26_Corpo_Cist_clahe,1,680.0,0.9515,False,blue grey black gold,blue grey black black gold,False,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-68R-T5-2,4,68,YOLO26_Samu_original,0,,,False,blue grey black gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-68R-T5-2,4,68,YOLO26_Samu_clahe,0,,,False,blue grey black gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-820K-T5-10,4,820000,YOLO11_Geral_original,1,820000.0,0.8286,True,grey red yellow gold,grey red yellow gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-820K-T5-10,4,820000,YOLO11_Geral_clahe,1,820000.0,0.8286,True,grey red yellow gold,grey red yellow gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-820K-T5-10,4,820000,YOLO26_Corpo_original,1,820000.0,0.5885,True,grey red yellow gold,grey red yellow gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-820K-T5-10,4,820000,YOLO26_Corpo_clahe,1,820000.0,0.5885,True,grey red yellow gold,grey red yellow gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-820K-T5-10,4,820000,YOLO26_Corpo_Cist_original,1,820000.0,0.6028,True,grey red yellow gold,grey red yellow gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-820K-T5-10,4,820000,YOLO26_Corpo_Cist_clahe,1,820000.0,0.6028,True,grey red yellow gold,grey red yellow gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-820K-T5-10,4,820000,YOLO26_Samu_original,0,,,False,grey red yellow gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-820K-T5-10,4,820000,YOLO26_Samu_clahe,0,,,False,grey red yellow gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-820K-T5-2,4,820000,YOLO11_Geral_original,1,820000.0,0.8804,True,grey red yellow gold,grey red yellow gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-820K-T5-2,4,820000,YOLO11_Geral_clahe,1,820000.0,0.8804,True,grey red yellow gold,grey red yellow gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-820K-T5-2,4,820000,YOLO26_Corpo_original,1,820000.0,0.706,True,grey red yellow gold,grey red yellow gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-820K-T5-2,4,820000,YOLO26_Corpo_clahe,1,820000.0,0.706,True,grey red yellow gold,grey red yellow gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-820K-T5-2,4,820000,YOLO26_Corpo_Cist_original,1,120000.0,0.6366,False,grey red yellow gold,brown red yellow gold,False,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-820K-T5-2,4,820000,YOLO26_Corpo_Cist_clahe,1,820000.0,0.6366,True,grey red yellow gold,grey red yellow gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-820K-T5-2,4,820000,YOLO26_Samu_original,0,,,False,grey red yellow gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-820K-T5-2,4,820000,YOLO26_Samu_clahe,0,,,False,grey red yellow gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-820R-T5-3,4,820,YOLO11_Geral_original,1,88000.0,0.3184,False,grey red brown gold,grey grey black red gold,False,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-820R-T5-3,4,820,YOLO11_Geral_clahe,1,8.200000000000001,0.3184,False,grey red brown gold,grey red gold,False,5.0,,False
+jbhepner_v5_barrettotte,4B-820R-T5-3,4,820,YOLO26_Corpo_original,1,820.0,0.6768,True,grey red brown gold,grey red brown gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-820R-T5-3,4,820,YOLO26_Corpo_clahe,1,820.0,0.6768,True,grey red brown gold,grey red brown gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-820R-T5-3,4,820,YOLO26_Corpo_Cist_original,1,820.0,0.6779,True,grey red brown gold,grey red brown gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-820R-T5-3,4,820,YOLO26_Corpo_Cist_clahe,1,820.0,0.6779,True,grey red brown gold,grey red brown gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-820R-T5-3,4,820,YOLO26_Samu_original,1,,0.2899,False,grey red brown gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-820R-T5-3,4,820,YOLO26_Samu_clahe,1,,0.2899,False,grey red brown gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-82R-T5-5,4,82,YOLO11_Geral_original,1,82.0,0.7416,True,grey red black gold,grey red black gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-82R-T5-5,4,82,YOLO11_Geral_clahe,1,82.0,0.7416,True,grey red black gold,grey red black gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-82R-T5-5,4,82,YOLO26_Corpo_original,1,82.0,0.7659,True,grey red black gold,grey red black gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-82R-T5-5,4,82,YOLO26_Corpo_clahe,1,82.0,0.7659,True,grey red black gold,grey red black gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-82R-T5-5,4,82,YOLO26_Corpo_Cist_original,1,82.0,0.6938,True,grey red black gold,grey red black gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-82R-T5-5,4,82,YOLO26_Corpo_Cist_clahe,1,82.0,0.6938,True,grey red black gold,grey red black gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-82R-T5-5,4,82,YOLO26_Samu_original,1,12.0,0.4212,False,grey red black gold,brown red black gold,False,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-82R-T5-5,4,82,YOLO26_Samu_clahe,1,82.0,0.4212,True,grey red black gold,grey red black gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-8K2-T5-10,4,8200,YOLO11_Geral_original,1,8200.0,0.5252,True,grey red red gold,grey red red gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-8K2-T5-10,4,8200,YOLO11_Geral_clahe,1,8200.0,0.5252,True,grey red red gold,grey red red gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-8K2-T5-10,4,8200,YOLO26_Corpo_original,1,8200.0,0.7358,True,grey red red gold,grey red red gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-8K2-T5-10,4,8200,YOLO26_Corpo_clahe,1,8200.0,0.7358,True,grey red red gold,grey red red gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-8K2-T5-10,4,8200,YOLO26_Corpo_Cist_original,1,8200.0,0.6598,True,grey red red gold,grey red red gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-8K2-T5-10,4,8200,YOLO26_Corpo_Cist_clahe,1,8200.0,0.6598,True,grey red red gold,grey red red gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-8K2-T5-10,4,8200,YOLO26_Samu_original,4,,,False,grey red red gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-8K2-T5-10,4,8200,YOLO26_Samu_clahe,4,,,False,grey red red gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-8K2-T5-1,4,8200,YOLO11_Geral_original,3,,,False,grey red red gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-8K2-T5-1,4,8200,YOLO11_Geral_clahe,3,,,False,grey red red gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-8K2-T5-1,4,8200,YOLO26_Corpo_original,1,8200.0,0.6269,True,grey red red gold,grey red red gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-8K2-T5-1,4,8200,YOLO26_Corpo_clahe,1,8200.0,0.6269,True,grey red red gold,grey red red gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-8K2-T5-1,4,8200,YOLO26_Corpo_Cist_original,1,8200.0,0.6138,True,grey red red gold,grey red red gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-8K2-T5-1,4,8200,YOLO26_Corpo_Cist_clahe,1,8200.0,0.6138,True,grey red red gold,grey red red gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-8K2-T5-1,4,8200,YOLO26_Samu_original,0,,,False,grey red red gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-8K2-T5-1,4,8200,YOLO26_Samu_clahe,0,,,False,grey red red gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-8K2-T5-8,4,8200,YOLO11_Geral_original,0,,,False,grey red red gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-8K2-T5-8,4,8200,YOLO11_Geral_clahe,0,,,False,grey red red gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-8K2-T5-8,4,8200,YOLO26_Corpo_original,1,8200.0,0.7496,True,grey red red gold,grey red red gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-8K2-T5-8,4,8200,YOLO26_Corpo_clahe,1,8200.0,0.7496,True,grey red red gold,grey red red gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-8K2-T5-8,4,8200,YOLO26_Corpo_Cist_original,1,8200.0,0.6901,True,grey red red gold,grey red red gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-8K2-T5-8,4,8200,YOLO26_Corpo_Cist_clahe,1,8200.0,0.6901,True,grey red red gold,grey red red gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-8K2-T5-8,4,8200,YOLO26_Samu_original,0,,,False,grey red red gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-8K2-T5-8,4,8200,YOLO26_Samu_clahe,0,,,False,grey red red gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-8R2-T5-2,4,8.2,YOLO11_Geral_original,4,,,False,grey red gold gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-8R2-T5-2,4,8.2,YOLO11_Geral_clahe,4,,,False,grey red gold gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-8R2-T5-2,4,8.2,YOLO26_Corpo_original,1,8.200000000000001,0.7151,True,grey red gold gold,grey red gold gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-8R2-T5-2,4,8.2,YOLO26_Corpo_clahe,1,8.200000000000001,0.7151,True,grey red gold gold,grey red gold gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-8R2-T5-2,4,8.2,YOLO26_Corpo_Cist_original,1,8.200000000000001,0.67,True,grey red gold gold,grey red gold gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-8R2-T5-2,4,8.2,YOLO26_Corpo_Cist_clahe,1,8.200000000000001,0.67,True,grey red gold gold,grey red gold gold,True,5.0,5.0,True
+jbhepner_v5_barrettotte,4B-8R2-T5-2,4,8.2,YOLO26_Samu_original,1,,0.1534,False,grey red gold gold,,False,5.0,,False
+jbhepner_v5_barrettotte,4B-8R2-T5-2,4,8.2,YOLO26_Samu_clahe,1,,0.1534,False,grey red gold gold,,False,5.0,,False
+jbhepner_v5_barrettotte,5B-300R-T1-4,5,300,YOLO11_Geral_original,1,30.0,0.3108,False,orange black black black brown,orange black black brown,False,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-300R-T1-4,5,300,YOLO11_Geral_clahe,1,300.0,0.3108,True,orange black black black brown,orange black black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-300R-T1-4,5,300,YOLO26_Corpo_original,1,300.0,0.8657,True,orange black black black brown,orange black black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-300R-T1-4,5,300,YOLO26_Corpo_clahe,1,300.0,0.8657,True,orange black black black brown,orange black black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-300R-T1-4,5,300,YOLO26_Corpo_Cist_original,1,300.0,0.8115,True,orange black black black brown,orange black black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-300R-T1-4,5,300,YOLO26_Corpo_Cist_clahe,1,300.0,0.8115,True,orange black black black brown,orange black black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-300R-T1-4,5,300,YOLO26_Samu_original,1,30.0,0.2857,False,orange black black black brown,orange black black brown,False,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-300R-T1-4,5,300,YOLO26_Samu_clahe,1,300.0,0.2857,True,orange black black black brown,orange black black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-300R-T1-5,5,300,YOLO11_Geral_original,4,,,False,orange black black black brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-300R-T1-5,5,300,YOLO11_Geral_clahe,4,,,False,orange black black black brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-300R-T1-5,5,300,YOLO26_Corpo_original,1,300.0,0.8062,True,orange black black black brown,orange black black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-300R-T1-5,5,300,YOLO26_Corpo_clahe,1,300.0,0.8062,True,orange black black black brown,orange black black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-300R-T1-5,5,300,YOLO26_Corpo_Cist_original,1,300.0,0.9349,True,orange black black black brown,orange black black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-300R-T1-5,5,300,YOLO26_Corpo_Cist_clahe,1,300.0,0.9349,True,orange black black black brown,orange black black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-300R-T1-5,5,300,YOLO26_Samu_original,2,,,False,orange black black black brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-300R-T1-5,5,300,YOLO26_Samu_clahe,2,,,False,orange black black black brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-330R-T1-7,5,330,YOLO11_Geral_original,1,330.0,0.782,True,orange orange black black brown,orange orange black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-330R-T1-7,5,330,YOLO11_Geral_clahe,1,330.0,0.782,True,orange orange black black brown,orange orange black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-330R-T1-7,5,330,YOLO26_Corpo_original,1,330.0,0.8963,True,orange orange black black brown,orange orange black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-330R-T1-7,5,330,YOLO26_Corpo_clahe,1,330.0,0.8963,True,orange orange black black brown,orange orange black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-330R-T1-7,5,330,YOLO26_Corpo_Cist_original,1,330.0,0.9128,True,orange orange black black brown,orange orange black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-330R-T1-7,5,330,YOLO26_Corpo_Cist_clahe,1,330.0,0.9128,True,orange orange black black brown,orange orange black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-330R-T1-7,5,330,YOLO26_Samu_original,0,,,False,orange orange black black brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-330R-T1-7,5,330,YOLO26_Samu_clahe,0,,,False,orange orange black black brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-33K-T1-1,5,33000,YOLO11_Geral_original,1,2000.0,0.8535,False,orange orange black red brown,red black red brown,False,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-33K-T1-1,5,33000,YOLO11_Geral_clahe,1,12.0,0.8535,False,orange orange black red brown,brown red black red,False,1.0,2.0,False
+jbhepner_v5_barrettotte,5B-33K-T1-1,5,33000,YOLO26_Corpo_original,1,2000.0,0.6995,False,orange orange black red brown,red black red brown,False,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-33K-T1-1,5,33000,YOLO26_Corpo_clahe,1,33000.0,0.6995,True,orange orange black red brown,orange orange black red brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-33K-T1-1,5,33000,YOLO26_Corpo_Cist_original,1,2000.0,0.7674,False,orange orange black red brown,red black red brown,False,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-33K-T1-1,5,33000,YOLO26_Corpo_Cist_clahe,1,2000.0,0.7674,False,orange orange black red brown,red black red brown,False,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-33K-T1-1,5,33000,YOLO26_Samu_original,3,,,False,orange orange black red brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-33K-T1-1,5,33000,YOLO26_Samu_clahe,3,,,False,orange orange black red brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-33K-T1-4,5,33000,YOLO11_Geral_original,1,33000.0,0.7902,True,orange orange black red brown,orange orange black red brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-33K-T1-4,5,33000,YOLO11_Geral_clahe,1,33000.0,0.7902,True,orange orange black red brown,orange orange black red brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-33K-T1-4,5,33000,YOLO26_Corpo_original,1,33000.0,0.9684,True,orange orange black red brown,orange orange black red brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-33K-T1-4,5,33000,YOLO26_Corpo_clahe,1,33000.0,0.9684,True,orange orange black red brown,orange orange black red brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-33K-T1-4,5,33000,YOLO26_Corpo_Cist_original,1,33000.0,0.9302,True,orange orange black red brown,orange orange black red brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-33K-T1-4,5,33000,YOLO26_Corpo_Cist_clahe,1,33000.0,0.9302,True,orange orange black red brown,orange orange black red brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-33K-T1-4,5,33000,YOLO26_Samu_original,3,,,False,orange orange black red brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-33K-T1-4,5,33000,YOLO26_Samu_clahe,3,,,False,orange orange black red brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-33R-T1-3,5,33,YOLO11_Geral_original,1,110.0,0.2544,False,orange orange black gold brown,brown brown brown brown,False,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-33R-T1-3,5,33,YOLO11_Geral_clahe,1,,0.2544,False,orange orange black gold brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-33R-T1-3,5,33,YOLO26_Corpo_original,1,33.0,0.8503,True,orange orange black gold brown,orange orange black gold brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-33R-T1-3,5,33,YOLO26_Corpo_clahe,1,33.0,0.8503,True,orange orange black gold brown,orange orange black gold brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-33R-T1-3,5,33,YOLO26_Corpo_Cist_original,1,33.0,0.7936,True,orange orange black gold brown,orange orange black gold brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-33R-T1-3,5,33,YOLO26_Corpo_Cist_clahe,1,33.0,0.7936,True,orange orange black gold brown,orange orange black gold brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-33R-T1-3,5,33,YOLO26_Samu_original,1,11.0,0.2173,False,orange orange black gold brown,brown brown black brown,False,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-33R-T1-3,5,33,YOLO26_Samu_clahe,1,110.0,0.2173,False,orange orange black gold brown,brown brown black black brown,False,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-390K-T1-5,5,390000,YOLO11_Geral_original,2,,,False,orange white black orange brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-390K-T1-5,5,390000,YOLO11_Geral_clahe,2,,,False,orange white black orange brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-390K-T1-5,5,390000,YOLO26_Corpo_original,1,,0.8764,False,orange white black orange brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-390K-T1-5,5,390000,YOLO26_Corpo_clahe,1,350000.0,0.8764,False,orange white black orange brown,orange green black orange brown,False,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-390K-T1-5,5,390000,YOLO26_Corpo_Cist_original,1,,0.9089,False,orange white black orange brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-390K-T1-5,5,390000,YOLO26_Corpo_Cist_clahe,1,,0.9089,False,orange white black orange brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-390K-T1-5,5,390000,YOLO26_Samu_original,1,,0.15,False,orange white black orange brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-390K-T1-5,5,390000,YOLO26_Samu_clahe,1,38500000000.0,0.15,False,orange white black orange brown,orange grey green grey grey,False,1.0,0.05,False
+jbhepner_v5_barrettotte,5B-3K3-T1-9,5,3300,YOLO11_Geral_original,0,,,False,orange orange black brown brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-3K3-T1-9,5,3300,YOLO11_Geral_clahe,0,,,False,orange orange black brown brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-3K3-T1-9,5,3300,YOLO26_Corpo_original,1,3300.0,0.8725,True,orange orange black brown brown,orange orange black brown brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-3K3-T1-9,5,3300,YOLO26_Corpo_clahe,1,3300.0,0.8725,True,orange orange black brown brown,orange orange black brown brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-3K3-T1-9,5,3300,YOLO26_Corpo_Cist_original,1,3300.0,0.824,True,orange orange black brown brown,orange orange black brown brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-3K3-T1-9,5,3300,YOLO26_Corpo_Cist_clahe,1,3300.0,0.824,True,orange orange black brown brown,orange orange black brown brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-3K3-T1-9,5,3300,YOLO26_Samu_original,1,33.0,0.2342,False,orange orange black brown brown,orange orange black brown,False,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-3K3-T1-9,5,3300,YOLO26_Samu_clahe,1,330.0,0.2342,False,orange orange black brown brown,orange orange black black brown,False,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-3R3-T1-5,5,3.3,YOLO11_Geral_original,0,,,False,orange orange black silver brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-3R3-T1-5,5,3.3,YOLO11_Geral_clahe,0,,,False,orange orange black silver brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-3R3-T1-5,5,3.3,YOLO26_Corpo_original,1,,0.8887,False,orange orange black silver brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-3R3-T1-5,5,3.3,YOLO26_Corpo_clahe,1,,0.8887,False,orange orange black silver brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-3R3-T1-5,5,3.3,YOLO26_Corpo_Cist_original,1,,0.7263,False,orange orange black silver brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-3R3-T1-5,5,3.3,YOLO26_Corpo_Cist_clahe,1,,0.7263,False,orange orange black silver brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-3R3-T1-5,5,3.3,YOLO26_Samu_original,1,,0.5717,False,orange orange black silver brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-3R3-T1-5,5,3.3,YOLO26_Samu_clahe,1,,0.5717,False,orange orange black silver brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-3R3-T1-8,5,3.3,YOLO11_Geral_original,1,,0.7671,False,orange orange black silver brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-3R3-T1-8,5,3.3,YOLO11_Geral_clahe,1,,0.7671,False,orange orange black silver brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-3R3-T1-8,5,3.3,YOLO26_Corpo_original,1,,0.8838,False,orange orange black silver brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-3R3-T1-8,5,3.3,YOLO26_Corpo_clahe,1,,0.8838,False,orange orange black silver brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-3R3-T1-8,5,3.3,YOLO26_Corpo_Cist_original,1,,0.8557,False,orange orange black silver brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-3R3-T1-8,5,3.3,YOLO26_Corpo_Cist_clahe,1,,0.8557,False,orange orange black silver brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-3R3-T1-8,5,3.3,YOLO26_Samu_original,0,,,False,orange orange black silver brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-3R3-T1-8,5,3.3,YOLO26_Samu_clahe,0,,,False,orange orange black silver brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-470K-T1-5,5,470000,YOLO11_Geral_original,2,,,False,yellow violet black orange brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-470K-T1-5,5,470000,YOLO11_Geral_clahe,2,,,False,yellow violet black orange brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-470K-T1-5,5,470000,YOLO26_Corpo_original,1,470000.0,0.9147,True,yellow violet black orange brown,yellow violet black orange brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-470K-T1-5,5,470000,YOLO26_Corpo_clahe,1,470000.0,0.9147,True,yellow violet black orange brown,yellow violet black orange brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-470K-T1-5,5,470000,YOLO26_Corpo_Cist_original,1,470000.0,0.9361,True,yellow violet black orange brown,yellow violet black orange brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-470K-T1-5,5,470000,YOLO26_Corpo_Cist_clahe,1,470000.0,0.9361,True,yellow violet black orange brown,yellow violet black orange brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-470K-T1-5,5,470000,YOLO26_Samu_original,1,6850000.0,0.1846,False,yellow violet black orange brown,blue grey green yellow blue,False,1.0,0.25,False
+jbhepner_v5_barrettotte,5B-470K-T1-5,5,470000,YOLO26_Samu_clahe,1,,0.1846,False,yellow violet black orange brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-470R-T1-5,5,470,YOLO11_Geral_original,1,470.0,0.6849,True,yellow violet black black brown,yellow violet black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-470R-T1-5,5,470,YOLO11_Geral_clahe,1,470.0,0.6849,True,yellow violet black black brown,yellow violet black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-470R-T1-5,5,470,YOLO26_Corpo_original,1,470.0,0.7771,True,yellow violet black black brown,yellow violet black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-470R-T1-5,5,470,YOLO26_Corpo_clahe,1,470.0,0.7771,True,yellow violet black black brown,yellow violet black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-470R-T1-5,5,470,YOLO26_Corpo_Cist_original,1,470.0,0.7687,True,yellow violet black black brown,yellow violet black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-470R-T1-5,5,470,YOLO26_Corpo_Cist_clahe,1,470.0,0.7687,True,yellow violet black black brown,yellow violet black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-470R-T1-5,5,470,YOLO26_Samu_original,0,,,False,yellow violet black black brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-470R-T1-5,5,470,YOLO26_Samu_clahe,0,,,False,yellow violet black black brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-47K-T1-6,5,47000,YOLO11_Geral_original,1,47000.0,0.7612,True,yellow violet black red brown,yellow violet black red brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-47K-T1-6,5,47000,YOLO11_Geral_clahe,1,47000.0,0.7612,True,yellow violet black red brown,yellow violet black red brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-47K-T1-6,5,47000,YOLO26_Corpo_original,1,47000.0,0.9135,True,yellow violet black red brown,yellow violet black red brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-47K-T1-6,5,47000,YOLO26_Corpo_clahe,1,47000.0,0.9135,True,yellow violet black red brown,yellow violet black red brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-47K-T1-6,5,47000,YOLO26_Corpo_Cist_original,1,47000.0,0.8355,True,yellow violet black red brown,yellow violet black red brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-47K-T1-6,5,47000,YOLO26_Corpo_Cist_clahe,1,47000.0,0.8355,True,yellow violet black red brown,yellow violet black red brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-47K-T1-6,5,47000,YOLO26_Samu_original,1,1600000.0,0.295,False,yellow violet black red brown,brown blue green blue,False,1.0,0.25,False
+jbhepner_v5_barrettotte,5B-47K-T1-6,5,47000,YOLO26_Samu_clahe,1,1600000.0,0.295,False,yellow violet black red brown,brown blue green blue,False,1.0,0.25,False
+jbhepner_v5_barrettotte,5B-4K7-T1-5,5,4700,YOLO11_Geral_original,2,,,False,yellow violet black brown brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-4K7-T1-5,5,4700,YOLO11_Geral_clahe,2,,,False,yellow violet black brown brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-4K7-T1-5,5,4700,YOLO26_Corpo_original,1,4700.0,0.836,True,yellow violet black brown brown,yellow violet black brown brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-4K7-T1-5,5,4700,YOLO26_Corpo_clahe,1,4700.0,0.836,True,yellow violet black brown brown,yellow violet black brown brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-4K7-T1-5,5,4700,YOLO26_Corpo_Cist_original,1,4700.0,0.932,True,yellow violet black brown brown,yellow violet black brown brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-4K7-T1-5,5,4700,YOLO26_Corpo_Cist_clahe,1,4700.0,0.932,True,yellow violet black brown brown,yellow violet black brown brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-4K7-T1-5,5,4700,YOLO26_Samu_original,0,,,False,yellow violet black brown brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-4K7-T1-5,5,4700,YOLO26_Samu_clahe,0,,,False,yellow violet black brown brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-4M7-T1-10,5,4700000,YOLO11_Geral_original,1,,0.0,False,yellow violet black yellow brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-4M7-T1-10,5,4700000,YOLO11_Geral_clahe,1,,0.0,False,yellow violet black yellow brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-4M7-T1-10,5,4700000,YOLO26_Corpo_original,1,4800000.0,0.8756,False,yellow violet black yellow brown,yellow grey black yellow brown,False,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-4M7-T1-10,5,4700000,YOLO26_Corpo_clahe,1,414.0,0.8756,False,yellow violet black yellow brown,yellow brown yellow black violet,False,1.0,0.1,False
+jbhepner_v5_barrettotte,5B-4M7-T1-10,5,4700000,YOLO26_Corpo_Cist_original,1,4800000.0,0.8474,False,yellow violet black yellow brown,yellow grey black yellow brown,False,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-4M7-T1-10,5,4700000,YOLO26_Corpo_Cist_clahe,1,4800000.0,0.8474,False,yellow violet black yellow brown,yellow grey black yellow brown,False,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-4M7-T1-10,5,4700000,YOLO26_Samu_original,0,,,False,yellow violet black yellow brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-4M7-T1-10,5,4700000,YOLO26_Samu_clahe,0,,,False,yellow violet black yellow brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-4M7-T1-9,5,4700000,YOLO11_Geral_original,1,4700000.0,0.7453,True,yellow violet black yellow brown,yellow violet black yellow brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-4M7-T1-9,5,4700000,YOLO11_Geral_clahe,1,415.0,0.7453,False,yellow violet black yellow brown,yellow brown green black violet,False,1.0,0.1,False
+jbhepner_v5_barrettotte,5B-4M7-T1-9,5,4700000,YOLO26_Corpo_original,1,4700000.0,0.931,True,yellow violet black yellow brown,yellow violet black yellow brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-4M7-T1-9,5,4700000,YOLO26_Corpo_clahe,1,5700000.0,0.931,False,yellow violet black yellow brown,green violet black yellow brown,False,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-4M7-T1-9,5,4700000,YOLO26_Corpo_Cist_original,1,4700000.0,0.9078,True,yellow violet black yellow brown,yellow violet black yellow brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-4M7-T1-9,5,4700000,YOLO26_Corpo_Cist_clahe,1,15.0,0.9078,False,yellow violet black yellow brown,brown green black green,False,1.0,0.5,False
+jbhepner_v5_barrettotte,5B-4M7-T1-9,5,4700000,YOLO26_Samu_original,0,,,False,yellow violet black yellow brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-4M7-T1-9,5,4700000,YOLO26_Samu_clahe,0,,,False,yellow violet black yellow brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-4R7-T1-4,5,4.7,YOLO11_Geral_original,1,,0.6967,False,yellow violet black silver brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-4R7-T1-4,5,4.7,YOLO11_Geral_clahe,1,,0.6967,False,yellow violet black silver brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-4R7-T1-4,5,4.7,YOLO26_Corpo_original,1,,0.9026,False,yellow violet black silver brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-4R7-T1-4,5,4.7,YOLO26_Corpo_clahe,1,,0.9026,False,yellow violet black silver brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-4R7-T1-4,5,4.7,YOLO26_Corpo_Cist_original,1,,0.9237,False,yellow violet black silver brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-4R7-T1-4,5,4.7,YOLO26_Corpo_Cist_clahe,1,,0.9237,False,yellow violet black silver brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-4R7-T1-4,5,4.7,YOLO26_Samu_original,0,,,False,yellow violet black silver brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-4R7-T1-4,5,4.7,YOLO26_Samu_clahe,0,,,False,yellow violet black silver brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-510R-T1-2,5,510,YOLO11_Geral_original,1,510.0,0.6199,True,green brown black black brown,green brown black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-510R-T1-2,5,510,YOLO11_Geral_clahe,1,510.0,0.6199,True,green brown black black brown,green brown black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-510R-T1-2,5,510,YOLO26_Corpo_original,1,10.0,0.8841,False,green brown black black brown,brown black black green,False,1.0,0.5,False
+jbhepner_v5_barrettotte,5B-510R-T1-2,5,510,YOLO26_Corpo_clahe,1,10.0,0.8841,False,green brown black black brown,brown black black green,False,1.0,0.5,False
+jbhepner_v5_barrettotte,5B-510R-T1-2,5,510,YOLO26_Corpo_Cist_original,1,,0.8012,False,green brown black black brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-510R-T1-2,5,510,YOLO26_Corpo_Cist_clahe,1,10.0,0.8012,False,green brown black black brown,brown black black green,False,1.0,0.5,False
+jbhepner_v5_barrettotte,5B-510R-T1-2,5,510,YOLO26_Samu_original,0,,,False,green brown black black brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-510R-T1-2,5,510,YOLO26_Samu_clahe,0,,,False,green brown black black brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-510R-T1-7,5,510,YOLO11_Geral_original,1,510.0,0.6842,True,green brown black black brown,green brown black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-510R-T1-7,5,510,YOLO11_Geral_clahe,1,510.0,0.6842,True,green brown black black brown,green brown black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-510R-T1-7,5,510,YOLO26_Corpo_original,1,510.0,0.8815,True,green brown black black brown,green brown black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-510R-T1-7,5,510,YOLO26_Corpo_clahe,1,10.0,0.8815,False,green brown black black brown,brown black black green,False,1.0,0.5,False
+jbhepner_v5_barrettotte,5B-510R-T1-7,5,510,YOLO26_Corpo_Cist_original,1,510.0,0.8592,True,green brown black black brown,green brown black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-510R-T1-7,5,510,YOLO26_Corpo_Cist_clahe,1,10.0,0.8592,False,green brown black black brown,brown black black green,False,1.0,0.5,False
+jbhepner_v5_barrettotte,5B-510R-T1-7,5,510,YOLO26_Samu_original,0,,,False,green brown black black brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-510R-T1-7,5,510,YOLO26_Samu_clahe,0,,,False,green brown black black brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-560R-T1-4,5,560,YOLO11_Geral_original,1,560.0,0.7987,True,green blue black black brown,green blue black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-560R-T1-4,5,560,YOLO11_Geral_clahe,1,560.0,0.7987,True,green blue black black brown,green blue black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-560R-T1-4,5,560,YOLO26_Corpo_original,1,560.0,0.8353,True,green blue black black brown,green blue black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-560R-T1-4,5,560,YOLO26_Corpo_clahe,1,560.0,0.8353,True,green blue black black brown,green blue black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-560R-T1-4,5,560,YOLO26_Corpo_Cist_original,1,560.0,0.7987,True,green blue black black brown,green blue black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-560R-T1-4,5,560,YOLO26_Corpo_Cist_clahe,1,560.0,0.7987,True,green blue black black brown,green blue black black brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-560R-T1-4,5,560,YOLO26_Samu_original,0,,,False,green blue black black brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-560R-T1-4,5,560,YOLO26_Samu_clahe,0,,,False,green blue black black brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-5K1-T1-2,5,5100,YOLO11_Geral_original,0,,,False,green brown black brown brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-5K1-T1-2,5,5100,YOLO11_Geral_clahe,0,,,False,green brown black brown brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-5K1-T1-2,5,5100,YOLO26_Corpo_original,1,5100.0,0.89,True,green brown black brown brown,green brown black brown brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-5K1-T1-2,5,5100,YOLO26_Corpo_clahe,1,5000.0,0.89,False,green brown black brown brown,green black black brown brown,False,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-5K1-T1-2,5,5100,YOLO26_Corpo_Cist_original,1,5100.0,0.8217,True,green brown black brown brown,green brown black brown brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-5K1-T1-2,5,5100,YOLO26_Corpo_Cist_clahe,1,5000.0,0.8217,False,green brown black brown brown,green black black brown brown,False,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-5K1-T1-2,5,5100,YOLO26_Samu_original,0,,,False,green brown black brown brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-5K1-T1-2,5,5100,YOLO26_Samu_clahe,0,,,False,green brown black brown brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-680R-T1-4,5,680,YOLO11_Geral_original,1,,0.6186,False,blue grey black black brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-680R-T1-4,5,680,YOLO11_Geral_clahe,1,100.0,0.6186,False,blue grey black black brown,brown black black black silver,False,1.0,10.0,False
+jbhepner_v5_barrettotte,5B-680R-T1-4,5,680,YOLO26_Corpo_original,1,100.0,0.8049,False,blue grey black black brown,brown black black black silver,False,1.0,10.0,False
+jbhepner_v5_barrettotte,5B-680R-T1-4,5,680,YOLO26_Corpo_clahe,1,10.0,0.8049,False,blue grey black black brown,brown black black grey,False,1.0,0.05,False
+jbhepner_v5_barrettotte,5B-680R-T1-4,5,680,YOLO26_Corpo_Cist_original,1,100.0,0.8289,False,blue grey black black brown,brown black black black silver,False,1.0,10.0,False
+jbhepner_v5_barrettotte,5B-680R-T1-4,5,680,YOLO26_Corpo_Cist_clahe,1,10.0,0.8289,False,blue grey black black brown,brown black black blue,False,1.0,0.25,False
+jbhepner_v5_barrettotte,5B-680R-T1-4,5,680,YOLO26_Samu_original,0,,,False,blue grey black black brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-680R-T1-4,5,680,YOLO26_Samu_clahe,0,,,False,blue grey black black brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-68K-T1-10,5,68000,YOLO11_Geral_original,2,,,False,blue grey black red brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-68K-T1-10,5,68000,YOLO11_Geral_clahe,2,,,False,blue grey black red brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-68K-T1-10,5,68000,YOLO26_Corpo_original,1,,0.7499,False,blue grey black red brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-68K-T1-10,5,68000,YOLO26_Corpo_clahe,1,8020.0,0.7499,False,blue grey black red brown,grey black red brown blue,False,1.0,0.25,False
+jbhepner_v5_barrettotte,5B-68K-T1-10,5,68000,YOLO26_Corpo_Cist_original,1,,0.7836,False,blue grey black red brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-68K-T1-10,5,68000,YOLO26_Corpo_Cist_clahe,1,2080.0,0.7836,False,blue grey black red brown,red black grey brown blue,False,1.0,0.25,False
+jbhepner_v5_barrettotte,5B-68K-T1-10,5,68000,YOLO26_Samu_original,0,,,False,blue grey black red brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-68K-T1-10,5,68000,YOLO26_Samu_clahe,0,,,False,blue grey black red brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-68K-T1-2,5,68000,YOLO11_Geral_original,1,68000.0,0.7184,True,blue grey black red brown,blue grey black red brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-68K-T1-2,5,68000,YOLO11_Geral_clahe,1,68000.0,0.7184,True,blue grey black red brown,blue grey black red brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-68K-T1-2,5,68000,YOLO26_Corpo_original,1,1200000000.0,0.8116,False,blue grey black red brown,brown red grey grey,False,1.0,0.05,False
+jbhepner_v5_barrettotte,5B-68K-T1-2,5,68000,YOLO26_Corpo_clahe,1,68000.0,0.8116,True,blue grey black red brown,blue grey black red brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-68K-T1-2,5,68000,YOLO26_Corpo_Cist_original,1,,0.7627,False,blue grey black red brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-68K-T1-2,5,68000,YOLO26_Corpo_Cist_clahe,1,68000.0,0.7627,True,blue grey black red brown,blue grey black red brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-68K-T1-2,5,68000,YOLO26_Samu_original,0,,,False,blue grey black red brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-68K-T1-2,5,68000,YOLO26_Samu_clahe,0,,,False,blue grey black red brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-68K-T1-9,5,68000,YOLO11_Geral_original,1,68000.0,0.6874,True,blue grey black red brown,blue grey black red brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-68K-T1-9,5,68000,YOLO11_Geral_clahe,1,,0.6874,False,blue grey black red brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-68K-T1-9,5,68000,YOLO26_Corpo_original,1,,0.9643,False,blue grey black red brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-68K-T1-9,5,68000,YOLO26_Corpo_clahe,1,8020.0,0.9643,False,blue grey black red brown,grey black red brown blue,False,1.0,0.25,False
+jbhepner_v5_barrettotte,5B-68K-T1-9,5,68000,YOLO26_Corpo_Cist_original,1,68000.0,0.8979,True,blue grey black red brown,blue grey black red brown,True,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-68K-T1-9,5,68000,YOLO26_Corpo_Cist_clahe,1,8020.0,0.8979,False,blue grey black red brown,grey black red brown blue,False,1.0,0.25,False
+jbhepner_v5_barrettotte,5B-68K-T1-9,5,68000,YOLO26_Samu_original,0,,,False,blue grey black red brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-68K-T1-9,5,68000,YOLO26_Samu_clahe,0,,,False,blue grey black red brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-820R-T1-3,5,820,YOLO11_Geral_original,3,,,False,grey red black black brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-820R-T1-3,5,820,YOLO11_Geral_clahe,3,,,False,grey red black black brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-820R-T1-3,5,820,YOLO26_Corpo_original,1,120.0,0.9012,False,grey red black black brown,brown red black black brown,False,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-820R-T1-3,5,820,YOLO26_Corpo_clahe,1,120.0,0.9012,False,grey red black black brown,brown red black black brown,False,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-820R-T1-3,5,820,YOLO26_Corpo_Cist_original,1,120.0,0.8876,False,grey red black black brown,brown red black black brown,False,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-820R-T1-3,5,820,YOLO26_Corpo_Cist_clahe,1,120.0,0.8876,False,grey red black black brown,brown red black black brown,False,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-820R-T1-3,5,820,YOLO26_Samu_original,0,,,False,grey red black black brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-820R-T1-3,5,820,YOLO26_Samu_clahe,0,,,False,grey red black black brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-820R-T1-7,5,820,YOLO11_Geral_original,1,1000.0,0.5965,False,grey red black black brown,brown black red brown,False,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-820R-T1-7,5,820,YOLO11_Geral_clahe,1,1000.0,0.5965,False,grey red black black brown,brown black red brown,False,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-820R-T1-7,5,820,YOLO26_Corpo_original,1,120.0,0.8403,False,grey red black black brown,brown red black black brown,False,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-820R-T1-7,5,820,YOLO26_Corpo_clahe,1,120.0,0.8403,False,grey red black black brown,brown red black black brown,False,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-820R-T1-7,5,820,YOLO26_Corpo_Cist_original,1,120.0,0.7074,False,grey red black black brown,brown red black black brown,False,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-820R-T1-7,5,820,YOLO26_Corpo_Cist_clahe,1,120.0,0.7074,False,grey red black black brown,brown red black black brown,False,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-820R-T1-7,5,820,YOLO26_Samu_original,0,,,False,grey red black black brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-820R-T1-7,5,820,YOLO26_Samu_clahe,0,,,False,grey red black black brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-9K1-T1-6,5,9100,YOLO11_Geral_original,3,,,False,white brown black brown brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-9K1-T1-6,5,9100,YOLO11_Geral_clahe,3,,,False,white brown black brown brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-9K1-T1-6,5,9100,YOLO26_Corpo_original,1,1100.0,0.781,False,white brown black brown brown,brown brown black brown silver,False,1.0,10.0,False
+jbhepner_v5_barrettotte,5B-9K1-T1-6,5,9100,YOLO26_Corpo_clahe,1,1100.0,0.781,False,white brown black brown brown,brown brown black brown silver,False,1.0,10.0,False
+jbhepner_v5_barrettotte,5B-9K1-T1-6,5,9100,YOLO26_Corpo_Cist_original,1,1100.0,0.8431,False,white brown black brown brown,brown brown black brown silver,False,1.0,10.0,False
+jbhepner_v5_barrettotte,5B-9K1-T1-6,5,9100,YOLO26_Corpo_Cist_clahe,1,1100.0,0.8431,False,white brown black brown brown,brown brown black brown silver,False,1.0,10.0,False
+jbhepner_v5_barrettotte,5B-9K1-T1-6,5,9100,YOLO26_Samu_original,0,,,False,white brown black brown brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-9K1-T1-6,5,9100,YOLO26_Samu_clahe,0,,,False,white brown black brown brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-9K1-T1-8,5,9100,YOLO11_Geral_original,1,,0.6436,False,white brown black brown brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-9K1-T1-8,5,9100,YOLO11_Geral_clahe,1,5100.0,0.6436,False,white brown black brown brown,green brown black brown brown,False,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-9K1-T1-8,5,9100,YOLO26_Corpo_original,1,1100.0,0.9467,False,white brown black brown brown,brown brown black brown silver,False,1.0,10.0,False
+jbhepner_v5_barrettotte,5B-9K1-T1-8,5,9100,YOLO26_Corpo_clahe,1,1100.0,0.9467,False,white brown black brown brown,brown brown black brown silver,False,1.0,10.0,False
+jbhepner_v5_barrettotte,5B-9K1-T1-8,5,9100,YOLO26_Corpo_Cist_original,1,100.0,0.9434,False,white brown black brown brown,brown black brown brown,False,1.0,1.0,True
+jbhepner_v5_barrettotte,5B-9K1-T1-8,5,9100,YOLO26_Corpo_Cist_clahe,1,1100.0,0.9434,False,white brown black brown brown,brown brown black brown silver,False,1.0,10.0,False
+jbhepner_v5_barrettotte,5B-9K1-T1-8,5,9100,YOLO26_Samu_original,0,,,False,white brown black brown brown,,False,1.0,,False
+jbhepner_v5_barrettotte,5B-9K1-T1-8,5,9100,YOLO26_Samu_clahe,0,,,False,white brown black brown brown,,False,1.0,,False
+cist_v1_1label,100R_1-4W_-107-,,100,YOLO11_Geral_original,1,,0.8165,False,,,,,,
+cist_v1_1label,100R_1-4W_-107-,,100,YOLO11_Geral_clahe,1,,0.8165,False,,,,,,
+cist_v1_1label,100R_1-4W_-107-,,100,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,100R_1-4W_-107-,,100,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,100R_1-4W_-107-,,100,YOLO26_Corpo_Cist_original,1,,0.7249,False,,,,,,
+cist_v1_1label,100R_1-4W_-107-,,100,YOLO26_Corpo_Cist_clahe,1,,0.7249,False,,,,,,
+cist_v1_1label,100R_1-4W_-107-,,100,YOLO26_Samu_original,1,,0.0066,False,,,,,,
+cist_v1_1label,100R_1-4W_-107-,,100,YOLO26_Samu_clahe,1,,0.0066,False,,,,,,
+cist_v1_1label,100R_1-4W_-15-,,100,YOLO11_Geral_original,1,,0.8391,False,,,,,,
+cist_v1_1label,100R_1-4W_-15-,,100,YOLO11_Geral_clahe,1,,0.8391,False,,,,,,
+cist_v1_1label,100R_1-4W_-15-,,100,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,100R_1-4W_-15-,,100,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,100R_1-4W_-15-,,100,YOLO26_Corpo_Cist_original,1,,0.4251,False,,,,,,
+cist_v1_1label,100R_1-4W_-15-,,100,YOLO26_Corpo_Cist_clahe,1,,0.4251,False,,,,,,
+cist_v1_1label,100R_1-4W_-15-,,100,YOLO26_Samu_original,0,,,False,,,,,,
+cist_v1_1label,100R_1-4W_-15-,,100,YOLO26_Samu_clahe,0,,,False,,,,,,
+cist_v1_1label,100R_1-4W_-2-,,100,YOLO11_Geral_original,1,,0.6988,False,,,,,,
+cist_v1_1label,100R_1-4W_-2-,,100,YOLO11_Geral_clahe,1,,0.6988,False,,,,,,
+cist_v1_1label,100R_1-4W_-2-,,100,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,100R_1-4W_-2-,,100,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,100R_1-4W_-2-,,100,YOLO26_Corpo_Cist_original,1,,0.5284,False,,,,,,
+cist_v1_1label,100R_1-4W_-2-,,100,YOLO26_Corpo_Cist_clahe,1,,0.5284,False,,,,,,
+cist_v1_1label,100R_1-4W_-2-,,100,YOLO26_Samu_original,3,,,False,,,,,,
+cist_v1_1label,100R_1-4W_-2-,,100,YOLO26_Samu_clahe,3,,,False,,,,,,
+cist_v1_1label,100R_1-4W_-39-,,100,YOLO11_Geral_original,1,,0.8149,False,,,,,,
+cist_v1_1label,100R_1-4W_-39-,,100,YOLO11_Geral_clahe,1,,0.8149,False,,,,,,
+cist_v1_1label,100R_1-4W_-39-,,100,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,100R_1-4W_-39-,,100,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,100R_1-4W_-39-,,100,YOLO26_Corpo_Cist_original,1,,0.592,False,,,,,,
+cist_v1_1label,100R_1-4W_-39-,,100,YOLO26_Corpo_Cist_clahe,1,,0.592,False,,,,,,
+cist_v1_1label,100R_1-4W_-39-,,100,YOLO26_Samu_original,0,,,False,,,,,,
+cist_v1_1label,100R_1-4W_-39-,,100,YOLO26_Samu_clahe,0,,,False,,,,,,
+cist_v1_1label,100R_1-4W_-6-,,100,YOLO11_Geral_original,1,,0.9208,False,,,,,,
+cist_v1_1label,100R_1-4W_-6-,,100,YOLO11_Geral_clahe,1,,0.9208,False,,,,,,
+cist_v1_1label,100R_1-4W_-6-,,100,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,100R_1-4W_-6-,,100,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,100R_1-4W_-6-,,100,YOLO26_Corpo_Cist_original,1,,0.588,False,,,,,,
+cist_v1_1label,100R_1-4W_-6-,,100,YOLO26_Corpo_Cist_clahe,1,,0.588,False,,,,,,
+cist_v1_1label,100R_1-4W_-6-,,100,YOLO26_Samu_original,3,,,False,,,,,,
+cist_v1_1label,100R_1-4W_-6-,,100,YOLO26_Samu_clahe,3,,,False,,,,,,
+cist_v1_1label,100R_1-4W_-77-,,100,YOLO11_Geral_original,1,,0.8718,False,,,,,,
+cist_v1_1label,100R_1-4W_-77-,,100,YOLO11_Geral_clahe,1,,0.8718,False,,,,,,
+cist_v1_1label,100R_1-4W_-77-,,100,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,100R_1-4W_-77-,,100,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,100R_1-4W_-77-,,100,YOLO26_Corpo_Cist_original,1,,0.5118,False,,,,,,
+cist_v1_1label,100R_1-4W_-77-,,100,YOLO26_Corpo_Cist_clahe,1,,0.5118,False,,,,,,
+cist_v1_1label,100R_1-4W_-77-,,100,YOLO26_Samu_original,2,,,False,,,,,,
+cist_v1_1label,100R_1-4W_-77-,,100,YOLO26_Samu_clahe,2,,,False,,,,,,
+cist_v1_1label,100R_1-4W_-9-,,100,YOLO11_Geral_original,1,,0.8348,False,,,,,,
+cist_v1_1label,100R_1-4W_-9-,,100,YOLO11_Geral_clahe,1,,0.8348,False,,,,,,
+cist_v1_1label,100R_1-4W_-9-,,100,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,100R_1-4W_-9-,,100,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,100R_1-4W_-9-,,100,YOLO26_Corpo_Cist_original,1,,0.6607,False,,,,,,
+cist_v1_1label,100R_1-4W_-9-,,100,YOLO26_Corpo_Cist_clahe,1,,0.6607,False,,,,,,
+cist_v1_1label,100R_1-4W_-9-,,100,YOLO26_Samu_original,3,,,False,,,,,,
+cist_v1_1label,100R_1-4W_-9-,,100,YOLO26_Samu_clahe,3,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-13-,,150,YOLO11_Geral_original,1,,0.8104,False,,,,,,
+cist_v1_1label,150R_1-4W_-13-,,150,YOLO11_Geral_clahe,1,,0.8104,False,,,,,,
+cist_v1_1label,150R_1-4W_-13-,,150,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-13-,,150,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-13-,,150,YOLO26_Corpo_Cist_original,1,,0.6312,False,,,,,,
+cist_v1_1label,150R_1-4W_-13-,,150,YOLO26_Corpo_Cist_clahe,1,,0.6312,False,,,,,,
+cist_v1_1label,150R_1-4W_-13-,,150,YOLO26_Samu_original,7,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-13-,,150,YOLO26_Samu_clahe,7,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-20-,,150,YOLO11_Geral_original,1,,0.7786,False,,,,,,
+cist_v1_1label,150R_1-4W_-20-,,150,YOLO11_Geral_clahe,1,,0.7786,False,,,,,,
+cist_v1_1label,150R_1-4W_-20-,,150,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-20-,,150,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-20-,,150,YOLO26_Corpo_Cist_original,1,,0.3629,False,,,,,,
+cist_v1_1label,150R_1-4W_-20-,,150,YOLO26_Corpo_Cist_clahe,1,,0.3629,False,,,,,,
+cist_v1_1label,150R_1-4W_-20-,,150,YOLO26_Samu_original,0,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-20-,,150,YOLO26_Samu_clahe,0,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-30-,,150,YOLO11_Geral_original,1,,0.8905,False,,,,,,
+cist_v1_1label,150R_1-4W_-30-,,150,YOLO11_Geral_clahe,1,,0.8905,False,,,,,,
+cist_v1_1label,150R_1-4W_-30-,,150,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-30-,,150,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-30-,,150,YOLO26_Corpo_Cist_original,1,,0.691,False,,,,,,
+cist_v1_1label,150R_1-4W_-30-,,150,YOLO26_Corpo_Cist_clahe,1,,0.691,False,,,,,,
+cist_v1_1label,150R_1-4W_-30-,,150,YOLO26_Samu_original,1,,0.0033,False,,,,,,
+cist_v1_1label,150R_1-4W_-30-,,150,YOLO26_Samu_clahe,1,,0.0033,False,,,,,,
+cist_v1_1label,150R_1-4W_-36-,,150,YOLO11_Geral_original,1,,0.746,False,,,,,,
+cist_v1_1label,150R_1-4W_-36-,,150,YOLO11_Geral_clahe,1,,0.746,False,,,,,,
+cist_v1_1label,150R_1-4W_-36-,,150,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-36-,,150,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-36-,,150,YOLO26_Corpo_Cist_original,1,,0.5145,False,,,,,,
+cist_v1_1label,150R_1-4W_-36-,,150,YOLO26_Corpo_Cist_clahe,1,,0.5145,False,,,,,,
+cist_v1_1label,150R_1-4W_-36-,,150,YOLO26_Samu_original,0,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-36-,,150,YOLO26_Samu_clahe,0,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-38-,,150,YOLO11_Geral_original,1,,0.8361,False,,,,,,
+cist_v1_1label,150R_1-4W_-38-,,150,YOLO11_Geral_clahe,1,,0.8361,False,,,,,,
+cist_v1_1label,150R_1-4W_-38-,,150,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-38-,,150,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-38-,,150,YOLO26_Corpo_Cist_original,1,,0.4933,False,,,,,,
+cist_v1_1label,150R_1-4W_-38-,,150,YOLO26_Corpo_Cist_clahe,1,,0.4933,False,,,,,,
+cist_v1_1label,150R_1-4W_-38-,,150,YOLO26_Samu_original,0,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-38-,,150,YOLO26_Samu_clahe,0,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-46-,,150,YOLO11_Geral_original,1,,0.8811,False,,,,,,
+cist_v1_1label,150R_1-4W_-46-,,150,YOLO11_Geral_clahe,1,,0.8811,False,,,,,,
+cist_v1_1label,150R_1-4W_-46-,,150,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-46-,,150,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-46-,,150,YOLO26_Corpo_Cist_original,1,,0.6065,False,,,,,,
+cist_v1_1label,150R_1-4W_-46-,,150,YOLO26_Corpo_Cist_clahe,1,,0.6065,False,,,,,,
+cist_v1_1label,150R_1-4W_-46-,,150,YOLO26_Samu_original,2,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-46-,,150,YOLO26_Samu_clahe,2,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-49-,,150,YOLO11_Geral_original,1,,0.8452,False,,,,,,
+cist_v1_1label,150R_1-4W_-49-,,150,YOLO11_Geral_clahe,1,,0.8452,False,,,,,,
+cist_v1_1label,150R_1-4W_-49-,,150,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-49-,,150,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-49-,,150,YOLO26_Corpo_Cist_original,1,,0.5832,False,,,,,,
+cist_v1_1label,150R_1-4W_-49-,,150,YOLO26_Corpo_Cist_clahe,1,,0.5832,False,,,,,,
+cist_v1_1label,150R_1-4W_-49-,,150,YOLO26_Samu_original,1,,0.0044,False,,,,,,
+cist_v1_1label,150R_1-4W_-49-,,150,YOLO26_Samu_clahe,1,,0.0044,False,,,,,,
+cist_v1_1label,150R_1-4W_-59-,,150,YOLO11_Geral_original,1,,0.8861,False,,,,,,
+cist_v1_1label,150R_1-4W_-59-,,150,YOLO11_Geral_clahe,1,,0.8861,False,,,,,,
+cist_v1_1label,150R_1-4W_-59-,,150,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-59-,,150,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-59-,,150,YOLO26_Corpo_Cist_original,1,,0.4987,False,,,,,,
+cist_v1_1label,150R_1-4W_-59-,,150,YOLO26_Corpo_Cist_clahe,1,,0.4987,False,,,,,,
+cist_v1_1label,150R_1-4W_-59-,,150,YOLO26_Samu_original,0,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-59-,,150,YOLO26_Samu_clahe,0,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-6-,,150,YOLO11_Geral_original,2,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-6-,,150,YOLO11_Geral_clahe,2,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-6-,,150,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-6-,,150,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-6-,,150,YOLO26_Corpo_Cist_original,1,,0.5495,False,,,,,,
+cist_v1_1label,150R_1-4W_-6-,,150,YOLO26_Corpo_Cist_clahe,1,,0.5495,False,,,,,,
+cist_v1_1label,150R_1-4W_-6-,,150,YOLO26_Samu_original,3,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-6-,,150,YOLO26_Samu_clahe,3,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-62-,,150,YOLO11_Geral_original,1,,0.7128,False,,,,,,
+cist_v1_1label,150R_1-4W_-62-,,150,YOLO11_Geral_clahe,1,,0.7128,False,,,,,,
+cist_v1_1label,150R_1-4W_-62-,,150,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-62-,,150,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-62-,,150,YOLO26_Corpo_Cist_original,1,,0.7532,False,,,,,,
+cist_v1_1label,150R_1-4W_-62-,,150,YOLO26_Corpo_Cist_clahe,1,,0.7532,False,,,,,,
+cist_v1_1label,150R_1-4W_-62-,,150,YOLO26_Samu_original,7,,,False,,,,,,
+cist_v1_1label,150R_1-4W_-62-,,150,YOLO26_Samu_clahe,7,,,False,,,,,,
+cist_v1_1label,330R_1-4W_-45-,,330,YOLO11_Geral_original,1,,0.7661,False,,,,,,
+cist_v1_1label,330R_1-4W_-45-,,330,YOLO11_Geral_clahe,1,,0.7661,False,,,,,,
+cist_v1_1label,330R_1-4W_-45-,,330,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,330R_1-4W_-45-,,330,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,330R_1-4W_-45-,,330,YOLO26_Corpo_Cist_original,1,,0.3979,False,,,,,,
+cist_v1_1label,330R_1-4W_-45-,,330,YOLO26_Corpo_Cist_clahe,1,,0.3979,False,,,,,,
+cist_v1_1label,330R_1-4W_-45-,,330,YOLO26_Samu_original,0,,,False,,,,,,
+cist_v1_1label,330R_1-4W_-45-,,330,YOLO26_Samu_clahe,0,,,False,,,,,,
+cist_v1_1label,330R_1-4W_-52-,,330,YOLO11_Geral_original,1,,0.8593,False,,,,,,
+cist_v1_1label,330R_1-4W_-52-,,330,YOLO11_Geral_clahe,1,,0.8593,False,,,,,,
+cist_v1_1label,330R_1-4W_-52-,,330,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,330R_1-4W_-52-,,330,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,330R_1-4W_-52-,,330,YOLO26_Corpo_Cist_original,1,,0.59,False,,,,,,
+cist_v1_1label,330R_1-4W_-52-,,330,YOLO26_Corpo_Cist_clahe,1,,0.59,False,,,,,,
+cist_v1_1label,330R_1-4W_-52-,,330,YOLO26_Samu_original,1,,0.0724,False,,,,,,
+cist_v1_1label,330R_1-4W_-52-,,330,YOLO26_Samu_clahe,1,,0.0724,False,,,,,,
+cist_v1_1label,330R_1-4W_-59-,,330,YOLO11_Geral_original,2,,,False,,,,,,
+cist_v1_1label,330R_1-4W_-59-,,330,YOLO11_Geral_clahe,2,,,False,,,,,,
+cist_v1_1label,330R_1-4W_-59-,,330,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,330R_1-4W_-59-,,330,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,330R_1-4W_-59-,,330,YOLO26_Corpo_Cist_original,1,3320.0,0.612,False,,orange orange red brown brown,,,1.0,
+cist_v1_1label,330R_1-4W_-59-,,330,YOLO26_Corpo_Cist_clahe,1,33.0,0.612,False,,orange orange black brown,,,1.0,
+cist_v1_1label,330R_1-4W_-59-,,330,YOLO26_Samu_original,3,,,False,,,,,,
+cist_v1_1label,330R_1-4W_-59-,,330,YOLO26_Samu_clahe,3,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-1-,,470,YOLO11_Geral_original,1,,0.8625,False,,,,,,
+cist_v1_1label,470R_1-4W_-1-,,470,YOLO11_Geral_clahe,1,,0.8625,False,,,,,,
+cist_v1_1label,470R_1-4W_-1-,,470,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-1-,,470,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-1-,,470,YOLO26_Corpo_Cist_original,1,,0.5037,False,,,,,,
+cist_v1_1label,470R_1-4W_-1-,,470,YOLO26_Corpo_Cist_clahe,1,,0.5037,False,,,,,,
+cist_v1_1label,470R_1-4W_-1-,,470,YOLO26_Samu_original,2,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-1-,,470,YOLO26_Samu_clahe,2,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-102-,,470,YOLO11_Geral_original,1,,0.8303,False,,,,,,
+cist_v1_1label,470R_1-4W_-102-,,470,YOLO11_Geral_clahe,1,,0.8303,False,,,,,,
+cist_v1_1label,470R_1-4W_-102-,,470,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-102-,,470,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-102-,,470,YOLO26_Corpo_Cist_original,1,,0.5178,False,,,,,,
+cist_v1_1label,470R_1-4W_-102-,,470,YOLO26_Corpo_Cist_clahe,1,,0.5178,False,,,,,,
+cist_v1_1label,470R_1-4W_-102-,,470,YOLO26_Samu_original,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-102-,,470,YOLO26_Samu_clahe,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-108-,,470,YOLO11_Geral_original,1,570000.0,0.8992,False,,green violet yellow,,,,
+cist_v1_1label,470R_1-4W_-108-,,470,YOLO11_Geral_clahe,1,,0.8992,False,,,,,,
+cist_v1_1label,470R_1-4W_-108-,,470,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-108-,,470,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-108-,,470,YOLO26_Corpo_Cist_original,1,570000.0,0.6646,False,,green violet yellow,,,,
+cist_v1_1label,470R_1-4W_-108-,,470,YOLO26_Corpo_Cist_clahe,1,,0.6646,False,,,,,,
+cist_v1_1label,470R_1-4W_-108-,,470,YOLO26_Samu_original,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-108-,,470,YOLO26_Samu_clahe,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-133-,,470,YOLO11_Geral_original,1,,0.8361,False,,,,,,
+cist_v1_1label,470R_1-4W_-133-,,470,YOLO11_Geral_clahe,1,,0.8361,False,,,,,,
+cist_v1_1label,470R_1-4W_-133-,,470,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-133-,,470,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-133-,,470,YOLO26_Corpo_Cist_original,1,,0.696,False,,,,,,
+cist_v1_1label,470R_1-4W_-133-,,470,YOLO26_Corpo_Cist_clahe,1,,0.696,False,,,,,,
+cist_v1_1label,470R_1-4W_-133-,,470,YOLO26_Samu_original,2,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-133-,,470,YOLO26_Samu_clahe,2,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-135-,,470,YOLO11_Geral_original,1,,0.8426,False,,,,,,
+cist_v1_1label,470R_1-4W_-135-,,470,YOLO11_Geral_clahe,1,,0.8426,False,,,,,,
+cist_v1_1label,470R_1-4W_-135-,,470,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-135-,,470,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-135-,,470,YOLO26_Corpo_Cist_original,1,,0.5347,False,,,,,,
+cist_v1_1label,470R_1-4W_-135-,,470,YOLO26_Corpo_Cist_clahe,1,,0.5347,False,,,,,,
+cist_v1_1label,470R_1-4W_-135-,,470,YOLO26_Samu_original,1,,0.0034,False,,,,,,
+cist_v1_1label,470R_1-4W_-135-,,470,YOLO26_Samu_clahe,1,,0.0034,False,,,,,,
+cist_v1_1label,470R_1-4W_-148-,,470,YOLO11_Geral_original,1,,0.8796,False,,,,,,
+cist_v1_1label,470R_1-4W_-148-,,470,YOLO11_Geral_clahe,1,,0.8796,False,,,,,,
+cist_v1_1label,470R_1-4W_-148-,,470,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-148-,,470,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-148-,,470,YOLO26_Corpo_Cist_original,1,,0.5553,False,,,,,,
+cist_v1_1label,470R_1-4W_-148-,,470,YOLO26_Corpo_Cist_clahe,1,,0.5553,False,,,,,,
+cist_v1_1label,470R_1-4W_-148-,,470,YOLO26_Samu_original,2,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-148-,,470,YOLO26_Samu_clahe,2,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-154-,,470,YOLO11_Geral_original,1,,0.8289,False,,,,,,
+cist_v1_1label,470R_1-4W_-154-,,470,YOLO11_Geral_clahe,1,,0.8289,False,,,,,,
+cist_v1_1label,470R_1-4W_-154-,,470,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-154-,,470,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-154-,,470,YOLO26_Corpo_Cist_original,1,,0.4482,False,,,,,,
+cist_v1_1label,470R_1-4W_-154-,,470,YOLO26_Corpo_Cist_clahe,1,,0.4482,False,,,,,,
+cist_v1_1label,470R_1-4W_-154-,,470,YOLO26_Samu_original,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-154-,,470,YOLO26_Samu_clahe,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-158-,,470,YOLO11_Geral_original,1,,0.7701,False,,,,,,
+cist_v1_1label,470R_1-4W_-158-,,470,YOLO11_Geral_clahe,1,,0.7701,False,,,,,,
+cist_v1_1label,470R_1-4W_-158-,,470,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-158-,,470,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-158-,,470,YOLO26_Corpo_Cist_original,1,,0.5795,False,,,,,,
+cist_v1_1label,470R_1-4W_-158-,,470,YOLO26_Corpo_Cist_clahe,1,,0.5795,False,,,,,,
+cist_v1_1label,470R_1-4W_-158-,,470,YOLO26_Samu_original,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-158-,,470,YOLO26_Samu_clahe,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-163-,,470,YOLO11_Geral_original,1,,0.7007,False,,,,,,
+cist_v1_1label,470R_1-4W_-163-,,470,YOLO11_Geral_clahe,1,,0.7007,False,,,,,,
+cist_v1_1label,470R_1-4W_-163-,,470,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-163-,,470,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-163-,,470,YOLO26_Corpo_Cist_original,1,,0.5303,False,,,,,,
+cist_v1_1label,470R_1-4W_-163-,,470,YOLO26_Corpo_Cist_clahe,1,,0.5303,False,,,,,,
+cist_v1_1label,470R_1-4W_-163-,,470,YOLO26_Samu_original,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-163-,,470,YOLO26_Samu_clahe,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-23-,,470,YOLO11_Geral_original,1,,0.8656,False,,,,,,
+cist_v1_1label,470R_1-4W_-23-,,470,YOLO11_Geral_clahe,1,,0.8656,False,,,,,,
+cist_v1_1label,470R_1-4W_-23-,,470,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-23-,,470,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-23-,,470,YOLO26_Corpo_Cist_original,1,,0.5426,False,,,,,,
+cist_v1_1label,470R_1-4W_-23-,,470,YOLO26_Corpo_Cist_clahe,1,,0.5426,False,,,,,,
+cist_v1_1label,470R_1-4W_-23-,,470,YOLO26_Samu_original,4,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-23-,,470,YOLO26_Samu_clahe,4,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-36-,,470,YOLO11_Geral_original,1,,0.7967,False,,,,,,
+cist_v1_1label,470R_1-4W_-36-,,470,YOLO11_Geral_clahe,1,,0.7967,False,,,,,,
+cist_v1_1label,470R_1-4W_-36-,,470,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-36-,,470,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-36-,,470,YOLO26_Corpo_Cist_original,1,,0.5257,False,,,,,,
+cist_v1_1label,470R_1-4W_-36-,,470,YOLO26_Corpo_Cist_clahe,1,,0.5257,False,,,,,,
+cist_v1_1label,470R_1-4W_-36-,,470,YOLO26_Samu_original,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-36-,,470,YOLO26_Samu_clahe,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-42-,,470,YOLO11_Geral_original,1,,0.7863,False,,,,,,
+cist_v1_1label,470R_1-4W_-42-,,470,YOLO11_Geral_clahe,1,,0.7863,False,,,,,,
+cist_v1_1label,470R_1-4W_-42-,,470,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-42-,,470,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-42-,,470,YOLO26_Corpo_Cist_original,1,,0.596,False,,,,,,
+cist_v1_1label,470R_1-4W_-42-,,470,YOLO26_Corpo_Cist_clahe,1,,0.596,False,,,,,,
+cist_v1_1label,470R_1-4W_-42-,,470,YOLO26_Samu_original,5,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-42-,,470,YOLO26_Samu_clahe,5,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-44-,,470,YOLO11_Geral_original,1,,0.7317,False,,,,,,
+cist_v1_1label,470R_1-4W_-44-,,470,YOLO11_Geral_clahe,1,,0.7317,False,,,,,,
+cist_v1_1label,470R_1-4W_-44-,,470,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-44-,,470,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-44-,,470,YOLO26_Corpo_Cist_original,1,,0.5241,False,,,,,,
+cist_v1_1label,470R_1-4W_-44-,,470,YOLO26_Corpo_Cist_clahe,1,,0.5241,False,,,,,,
+cist_v1_1label,470R_1-4W_-44-,,470,YOLO26_Samu_original,3,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-44-,,470,YOLO26_Samu_clahe,3,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-76-,,470,YOLO11_Geral_original,1,,0.8095,False,,,,,,
+cist_v1_1label,470R_1-4W_-76-,,470,YOLO11_Geral_clahe,1,,0.8095,False,,,,,,
+cist_v1_1label,470R_1-4W_-76-,,470,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-76-,,470,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-76-,,470,YOLO26_Corpo_Cist_original,1,,0.7165,False,,,,,,
+cist_v1_1label,470R_1-4W_-76-,,470,YOLO26_Corpo_Cist_clahe,1,,0.7165,False,,,,,,
+cist_v1_1label,470R_1-4W_-76-,,470,YOLO26_Samu_original,1,,0.0145,False,,,,,,
+cist_v1_1label,470R_1-4W_-76-,,470,YOLO26_Samu_clahe,1,,0.0145,False,,,,,,
+cist_v1_1label,470R_1-4W_-84-,,470,YOLO11_Geral_original,1,,0.8161,False,,,,,,
+cist_v1_1label,470R_1-4W_-84-,,470,YOLO11_Geral_clahe,1,,0.8161,False,,,,,,
+cist_v1_1label,470R_1-4W_-84-,,470,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-84-,,470,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-84-,,470,YOLO26_Corpo_Cist_original,1,,0.7523,False,,,,,,
+cist_v1_1label,470R_1-4W_-84-,,470,YOLO26_Corpo_Cist_clahe,1,,0.7523,False,,,,,,
+cist_v1_1label,470R_1-4W_-84-,,470,YOLO26_Samu_original,2,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-84-,,470,YOLO26_Samu_clahe,2,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-85-,,470,YOLO11_Geral_original,1,,0.8774,False,,,,,,
+cist_v1_1label,470R_1-4W_-85-,,470,YOLO11_Geral_clahe,1,,0.8774,False,,,,,,
+cist_v1_1label,470R_1-4W_-85-,,470,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-85-,,470,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-85-,,470,YOLO26_Corpo_Cist_original,1,,0.52,False,,,,,,
+cist_v1_1label,470R_1-4W_-85-,,470,YOLO26_Corpo_Cist_clahe,1,,0.52,False,,,,,,
+cist_v1_1label,470R_1-4W_-85-,,470,YOLO26_Samu_original,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-85-,,470,YOLO26_Samu_clahe,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-94-,,470,YOLO11_Geral_original,1,,0.7942,False,,,,,,
+cist_v1_1label,470R_1-4W_-94-,,470,YOLO11_Geral_clahe,1,,0.7942,False,,,,,,
+cist_v1_1label,470R_1-4W_-94-,,470,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-94-,,470,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-94-,,470,YOLO26_Corpo_Cist_original,1,,0.5757,False,,,,,,
+cist_v1_1label,470R_1-4W_-94-,,470,YOLO26_Corpo_Cist_clahe,1,,0.5757,False,,,,,,
+cist_v1_1label,470R_1-4W_-94-,,470,YOLO26_Samu_original,3,,,False,,,,,,
+cist_v1_1label,470R_1-4W_-94-,,470,YOLO26_Samu_clahe,3,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-16-,,620,YOLO11_Geral_original,1,,0.8152,False,,,,,,
+cist_v1_1label,620R_1-4W_-16-,,620,YOLO11_Geral_clahe,1,,0.8152,False,,,,,,
+cist_v1_1label,620R_1-4W_-16-,,620,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-16-,,620,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-16-,,620,YOLO26_Corpo_Cist_original,1,,0.5541,False,,,,,,
+cist_v1_1label,620R_1-4W_-16-,,620,YOLO26_Corpo_Cist_clahe,1,,0.5541,False,,,,,,
+cist_v1_1label,620R_1-4W_-16-,,620,YOLO26_Samu_original,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-16-,,620,YOLO26_Samu_clahe,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-21-,,620,YOLO11_Geral_original,1,,0.88,False,,,,,,
+cist_v1_1label,620R_1-4W_-21-,,620,YOLO11_Geral_clahe,1,,0.88,False,,,,,,
+cist_v1_1label,620R_1-4W_-21-,,620,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-21-,,620,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-21-,,620,YOLO26_Corpo_Cist_original,1,,0.5423,False,,,,,,
+cist_v1_1label,620R_1-4W_-21-,,620,YOLO26_Corpo_Cist_clahe,1,,0.5423,False,,,,,,
+cist_v1_1label,620R_1-4W_-21-,,620,YOLO26_Samu_original,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-21-,,620,YOLO26_Samu_clahe,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-36-,,620,YOLO11_Geral_original,1,,0.8956,False,,,,,,
+cist_v1_1label,620R_1-4W_-36-,,620,YOLO11_Geral_clahe,1,,0.8956,False,,,,,,
+cist_v1_1label,620R_1-4W_-36-,,620,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-36-,,620,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-36-,,620,YOLO26_Corpo_Cist_original,1,,0.6041,False,,,,,,
+cist_v1_1label,620R_1-4W_-36-,,620,YOLO26_Corpo_Cist_clahe,1,,0.6041,False,,,,,,
+cist_v1_1label,620R_1-4W_-36-,,620,YOLO26_Samu_original,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-36-,,620,YOLO26_Samu_clahe,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-39-,,620,YOLO11_Geral_original,1,,0.8123,False,,,,,,
+cist_v1_1label,620R_1-4W_-39-,,620,YOLO11_Geral_clahe,1,,0.8123,False,,,,,,
+cist_v1_1label,620R_1-4W_-39-,,620,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-39-,,620,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-39-,,620,YOLO26_Corpo_Cist_original,1,,0.6944,False,,,,,,
+cist_v1_1label,620R_1-4W_-39-,,620,YOLO26_Corpo_Cist_clahe,1,,0.6944,False,,,,,,
+cist_v1_1label,620R_1-4W_-39-,,620,YOLO26_Samu_original,4,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-39-,,620,YOLO26_Samu_clahe,4,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-49-,,620,YOLO11_Geral_original,1,,0.8323,False,,,,,,
+cist_v1_1label,620R_1-4W_-49-,,620,YOLO11_Geral_clahe,1,,0.8323,False,,,,,,
+cist_v1_1label,620R_1-4W_-49-,,620,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-49-,,620,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-49-,,620,YOLO26_Corpo_Cist_original,1,,0.629,False,,,,,,
+cist_v1_1label,620R_1-4W_-49-,,620,YOLO26_Corpo_Cist_clahe,1,,0.629,False,,,,,,
+cist_v1_1label,620R_1-4W_-49-,,620,YOLO26_Samu_original,2,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-49-,,620,YOLO26_Samu_clahe,2,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-57-,,620,YOLO11_Geral_original,1,,0.5781,False,,,,,,
+cist_v1_1label,620R_1-4W_-57-,,620,YOLO11_Geral_clahe,1,,0.5781,False,,,,,,
+cist_v1_1label,620R_1-4W_-57-,,620,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-57-,,620,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-57-,,620,YOLO26_Corpo_Cist_original,1,,0.7172,False,,,,,,
+cist_v1_1label,620R_1-4W_-57-,,620,YOLO26_Corpo_Cist_clahe,1,,0.7172,False,,,,,,
+cist_v1_1label,620R_1-4W_-57-,,620,YOLO26_Samu_original,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-57-,,620,YOLO26_Samu_clahe,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-61-,,620,YOLO11_Geral_original,1,,0.8685,False,,,,,,
+cist_v1_1label,620R_1-4W_-61-,,620,YOLO11_Geral_clahe,1,,0.8685,False,,,,,,
+cist_v1_1label,620R_1-4W_-61-,,620,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-61-,,620,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-61-,,620,YOLO26_Corpo_Cist_original,1,,0.5391,False,,,,,,
+cist_v1_1label,620R_1-4W_-61-,,620,YOLO26_Corpo_Cist_clahe,1,,0.5391,False,,,,,,
+cist_v1_1label,620R_1-4W_-61-,,620,YOLO26_Samu_original,1,,0.0039,False,,,,,,
+cist_v1_1label,620R_1-4W_-61-,,620,YOLO26_Samu_clahe,1,,0.0039,False,,,,,,
+cist_v1_1label,620R_1-4W_-65-,,620,YOLO11_Geral_original,1,,0.8553,False,,,,,,
+cist_v1_1label,620R_1-4W_-65-,,620,YOLO11_Geral_clahe,1,,0.8553,False,,,,,,
+cist_v1_1label,620R_1-4W_-65-,,620,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-65-,,620,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-65-,,620,YOLO26_Corpo_Cist_original,1,,0.4524,False,,,,,,
+cist_v1_1label,620R_1-4W_-65-,,620,YOLO26_Corpo_Cist_clahe,1,,0.4524,False,,,,,,
+cist_v1_1label,620R_1-4W_-65-,,620,YOLO26_Samu_original,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-65-,,620,YOLO26_Samu_clahe,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-8-,,620,YOLO11_Geral_original,1,,0.8433,False,,,,,,
+cist_v1_1label,620R_1-4W_-8-,,620,YOLO11_Geral_clahe,1,,0.8433,False,,,,,,
+cist_v1_1label,620R_1-4W_-8-,,620,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-8-,,620,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-8-,,620,YOLO26_Corpo_Cist_original,1,,0.6223,False,,,,,,
+cist_v1_1label,620R_1-4W_-8-,,620,YOLO26_Corpo_Cist_clahe,1,,0.6223,False,,,,,,
+cist_v1_1label,620R_1-4W_-8-,,620,YOLO26_Samu_original,1,,0.007,False,,,,,,
+cist_v1_1label,620R_1-4W_-8-,,620,YOLO26_Samu_clahe,1,,0.007,False,,,,,,
+cist_v1_1label,620R_1-4W_-80-,,620,YOLO11_Geral_original,1,,0.8304,False,,,,,,
+cist_v1_1label,620R_1-4W_-80-,,620,YOLO11_Geral_clahe,1,,0.8304,False,,,,,,
+cist_v1_1label,620R_1-4W_-80-,,620,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-80-,,620,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-80-,,620,YOLO26_Corpo_Cist_original,1,,0.635,False,,,,,,
+cist_v1_1label,620R_1-4W_-80-,,620,YOLO26_Corpo_Cist_clahe,1,,0.635,False,,,,,,
+cist_v1_1label,620R_1-4W_-80-,,620,YOLO26_Samu_original,0,,,False,,,,,,
+cist_v1_1label,620R_1-4W_-80-,,620,YOLO26_Samu_clahe,0,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-31-,,820,YOLO11_Geral_original,1,,0.7335,False,,,,,,
+cist_v1_1label,820R_1-4W_-31-,,820,YOLO11_Geral_clahe,1,,0.7335,False,,,,,,
+cist_v1_1label,820R_1-4W_-31-,,820,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-31-,,820,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-31-,,820,YOLO26_Corpo_Cist_original,1,,0.649,False,,,,,,
+cist_v1_1label,820R_1-4W_-31-,,820,YOLO26_Corpo_Cist_clahe,1,,0.649,False,,,,,,
+cist_v1_1label,820R_1-4W_-31-,,820,YOLO26_Samu_original,3,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-31-,,820,YOLO26_Samu_clahe,3,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-42-,,820,YOLO11_Geral_original,1,820.0,0.8241,True,,grey red brown gold,,,5.0,
+cist_v1_1label,820R_1-4W_-42-,,820,YOLO11_Geral_clahe,1,,0.8241,False,,,,,,
+cist_v1_1label,820R_1-4W_-42-,,820,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-42-,,820,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-42-,,820,YOLO26_Corpo_Cist_original,1,,0.686,False,,,,,,
+cist_v1_1label,820R_1-4W_-42-,,820,YOLO26_Corpo_Cist_clahe,1,,0.686,False,,,,,,
+cist_v1_1label,820R_1-4W_-42-,,820,YOLO26_Samu_original,0,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-42-,,820,YOLO26_Samu_clahe,0,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-66-,,820,YOLO11_Geral_original,1,,0.797,False,,,,,,
+cist_v1_1label,820R_1-4W_-66-,,820,YOLO11_Geral_clahe,1,,0.797,False,,,,,,
+cist_v1_1label,820R_1-4W_-66-,,820,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-66-,,820,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-66-,,820,YOLO26_Corpo_Cist_original,1,,0.7308,False,,,,,,
+cist_v1_1label,820R_1-4W_-66-,,820,YOLO26_Corpo_Cist_clahe,1,,0.7308,False,,,,,,
+cist_v1_1label,820R_1-4W_-66-,,820,YOLO26_Samu_original,1,,0.0095,False,,,,,,
+cist_v1_1label,820R_1-4W_-66-,,820,YOLO26_Samu_clahe,1,,0.0095,False,,,,,,
+cist_v1_1label,820R_1-4W_-7-,,820,YOLO11_Geral_original,1,,0.878,False,,,,,,
+cist_v1_1label,820R_1-4W_-7-,,820,YOLO11_Geral_clahe,1,,0.878,False,,,,,,
+cist_v1_1label,820R_1-4W_-7-,,820,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-7-,,820,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-7-,,820,YOLO26_Corpo_Cist_original,1,,0.6107,False,,,,,,
+cist_v1_1label,820R_1-4W_-7-,,820,YOLO26_Corpo_Cist_clahe,1,,0.6107,False,,,,,,
+cist_v1_1label,820R_1-4W_-7-,,820,YOLO26_Samu_original,1,,0.0103,False,,,,,,
+cist_v1_1label,820R_1-4W_-7-,,820,YOLO26_Samu_clahe,1,,0.0103,False,,,,,,
+cist_v1_1label,820R_1-4W_-74-,,820,YOLO11_Geral_original,1,8.200000000000001,0.7401,False,,grey red gold,,,,
+cist_v1_1label,820R_1-4W_-74-,,820,YOLO11_Geral_clahe,1,,0.7401,False,,,,,,
+cist_v1_1label,820R_1-4W_-74-,,820,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-74-,,820,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-74-,,820,YOLO26_Corpo_Cist_original,2,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-74-,,820,YOLO26_Corpo_Cist_clahe,2,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-74-,,820,YOLO26_Samu_original,1,,0.0103,False,,,,,,
+cist_v1_1label,820R_1-4W_-74-,,820,YOLO26_Samu_clahe,1,,0.0103,False,,,,,,
+cist_v1_1label,820R_1-4W_-8-,,820,YOLO11_Geral_original,1,,0.7445,False,,,,,,
+cist_v1_1label,820R_1-4W_-8-,,820,YOLO11_Geral_clahe,1,,0.7445,False,,,,,,
+cist_v1_1label,820R_1-4W_-8-,,820,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-8-,,820,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-8-,,820,YOLO26_Corpo_Cist_original,1,,0.6242,False,,,,,,
+cist_v1_1label,820R_1-4W_-8-,,820,YOLO26_Corpo_Cist_clahe,1,,0.6242,False,,,,,,
+cist_v1_1label,820R_1-4W_-8-,,820,YOLO26_Samu_original,0,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-8-,,820,YOLO26_Samu_clahe,0,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-80-,,820,YOLO11_Geral_original,1,,0.905,False,,,,,,
+cist_v1_1label,820R_1-4W_-80-,,820,YOLO11_Geral_clahe,1,,0.905,False,,,,,,
+cist_v1_1label,820R_1-4W_-80-,,820,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-80-,,820,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-80-,,820,YOLO26_Corpo_Cist_original,1,,0.5605,False,,,,,,
+cist_v1_1label,820R_1-4W_-80-,,820,YOLO26_Corpo_Cist_clahe,1,,0.5605,False,,,,,,
+cist_v1_1label,820R_1-4W_-80-,,820,YOLO26_Samu_original,0,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-80-,,820,YOLO26_Samu_clahe,0,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-90-,,820,YOLO11_Geral_original,1,,0.789,False,,,,,,
+cist_v1_1label,820R_1-4W_-90-,,820,YOLO11_Geral_clahe,1,2.0,0.789,False,,red black gold,,,,
+cist_v1_1label,820R_1-4W_-90-,,820,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-90-,,820,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-90-,,820,YOLO26_Corpo_Cist_original,1,,0.6001,False,,,,,,
+cist_v1_1label,820R_1-4W_-90-,,820,YOLO26_Corpo_Cist_clahe,1,3.0,0.6001,False,,orange black gold,,,,
+cist_v1_1label,820R_1-4W_-90-,,820,YOLO26_Samu_original,4,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-90-,,820,YOLO26_Samu_clahe,4,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-97-,,820,YOLO11_Geral_original,1,8.200000000000001,0.8626,False,,grey red gold,,,,
+cist_v1_1label,820R_1-4W_-97-,,820,YOLO11_Geral_clahe,1,,0.8626,False,,,,,,
+cist_v1_1label,820R_1-4W_-97-,,820,YOLO26_Corpo_original,0,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-97-,,820,YOLO26_Corpo_clahe,0,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-97-,,820,YOLO26_Corpo_Cist_original,1,8.200000000000001,0.7503,False,,grey red gold,,,,
+cist_v1_1label,820R_1-4W_-97-,,820,YOLO26_Corpo_Cist_clahe,1,,0.7503,False,,,,,,
+cist_v1_1label,820R_1-4W_-97-,,820,YOLO26_Samu_original,6,,,False,,,,,,
+cist_v1_1label,820R_1-4W_-97-,,820,YOLO26_Samu_clahe,6,,,False,,,,,,

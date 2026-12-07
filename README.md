@@ -6,6 +6,11 @@
 > O escopo dessa implementação são imagens estáticas com resistores separados;
 > os scripts e relatórios históricos abaixo permanecem como referência.
 
+> **Detector atual da linha em notebooks:** YOLO26. O [notebook de uso](notebooks/46_usar_yolo26.ipynb)
+> testa o modelo ajustado para corpos e Cist, com supressão de duplicatas e o
+> YOLO26 Samu como reserva quando não encontra nenhuma caixa. A regra é exploratória e ainda falha em imagens com
+> vários resistores; veja os [resultados e limitações](notebooks/RESULTADOS_YOLO26_CORPO.md).
+
 Projeto para contar resistores e estimar seus valores a partir das faixas de cores em imagens e vídeos.
 
 ## Documentação completa
@@ -18,11 +23,11 @@ Os relatórios detalhados de benchmark ficam em [benchmarks/EXECUTION_REPORT.md]
 
 ## Exemplo de detecção em imagem real
 
-A imagem abaixo mostra a última saída anotada do modo especializado para fita. O sistema detectou 14 resistores e identificou 470 ohms em 14 de 14 componentes.
+A imagem abaixo mostra uma saída histórica do modo especializado para fita, com 14 caixas marcadas como 470 Ω. Ela não valida a contagem integral nem o desempenho do YOLO26 atual.
 
 ![Última detecção de resistores em fita](docs/assets/last_detection_470ohm.jpg)
 
-Resultado registrado: contagem 14/14 e leitura 470 ohms em 14/14.
+Resultado histórico exibido: 14 caixas marcadas como 470 Ω; a imagem já possui anotações desenhadas.
 
 Este primeiro MVP já fornece:
 
