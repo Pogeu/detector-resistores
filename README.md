@@ -10,6 +10,8 @@
 > testa o modelo ajustado para corpos e Cist, com supressão de duplicatas e o
 > YOLO26 Samu como reserva quando não encontra nenhuma caixa. A regra é exploratória e ainda falha em imagens com
 > vários resistores; veja os [resultados e limitações](notebooks/RESULTADOS_YOLO26_CORPO.md).
+> Os ensaios mais recentes de contagem e leitura de múltiplas peças estão em
+> [RESULTADOS_MULTIPLOS.md](notebooks/RESULTADOS_MULTIPLOS.md).
 
 Projeto para contar resistores e estimar seus valores a partir das faixas de cores em imagens e vídeos.
 

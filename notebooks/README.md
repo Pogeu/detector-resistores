@@ -211,6 +211,12 @@ ficam fora do Git; os caminhos no Windows e na pedrogpu estão no
 obteve apenas 3 contagens corretas nas 27 imagens Samu com mais de um resistor;
 leitura de valores individuais nessas cenas ainda não foi validada.
 
+Os [notebooks 55 a 61](RESULTADOS_MULTIPLOS.md) comparam resolução, ajuste com
+mais exemplos de múltiplas peças, resultados por grupo e um protótipo de
+associação de corpos. O protótipo ainda não substitui o notebook 46: melhorou
+a contagem em parte do Samu, mas piorou a leitura no teste sintético descrito
+no relatório.
+
 ## Protocolo e limites
 
 - Para a auditoria dos sete datasets adicionais e a comparação pareada entre

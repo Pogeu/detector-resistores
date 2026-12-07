@@ -1,0 +1,7 @@
+{
+  "selected": "ajuste_best_960",
+  "best_candidate": "ajuste_best_960",
+  "checkpoint": "best",
+  "sha256": "61fe893f438fb986e39d1116315ff230a1c00be60506131b8ce0ca2110007373",
+  "criterion": "média de contagem exata em múltiplos, um e vazio; desempate por MAE em múltiplos e ordem fixa"
+}

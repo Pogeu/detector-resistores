@@ -1,0 +1,5 @@
+treatment,method,images,one_detection,correct_values,routed_to_multi
+original,atual,164,164,60,0
+original,roteado,164,159,60,5
+clahe,atual,164,164,72,0
+clahe,roteado,164,159,72,5
