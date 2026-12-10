@@ -1,0 +1,25 @@
+# Local datasets and generated experiment outputs
+data/
+datasets/
+runs/
+outputs/
+work/
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.onnx
+
+# Credentials and local Python environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Locally generated previews and archives
+data_preview.png
+*.zip
