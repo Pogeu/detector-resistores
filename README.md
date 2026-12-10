@@ -13,7 +13,7 @@ Cada abordagem testada para a proposta "Contagem e identificação automática d
 | `abordagem-ps2` | Benchmark do segundo repositório (`detector-resistores-ps2`): Samu v2 e Jaymark em YOLO26 e reprodução do HiRes. Histórico importado sem alterações. |
 | `solucao-final` | Sistema final `resistor-reader/`: detector YOLO26s em blocos, segmentador UNet++ de faixas em duas passadas, decodificador probabilístico IEC 60062 com confiança calibrada e abstenção, adaptação de domínio e extensão para vídeo. Inclui relatório e apresentação em `docs/final/` e a API do site em `server/web_api.py`. |
 
-O sistema final está documentado em [resistor-reader/README.md](resistor-reader/README.md) e no relatório [docs/final/Relatorio_Pedro_Bastos.pdf](docs/final/Relatorio_Pedro_Bastos.pdf).
+O sistema final está documentado em [resistor-reader/README.md](resistor-reader/README.md) e no relatório [docs/final/Relatorio_Pedro_Bastos.pdf](docs/final/Relatorio_Pedro_Bastos.pdf). A apresentação (15 min) e o roteiro de fala estão em `docs/final/`.
 
 ## Documentação completa
 

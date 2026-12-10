@@ -123,6 +123,63 @@ def fig_qualitative(out: str, panels):
     plt.close(fig)
 
 
+def fig_color_code(out: str):
+    """Ilustração didática: como ler um resistor de 4 faixas e a tabela cor -> dígito."""
+    import matplotlib.pyplot as plt
+    from matplotlib.patches import FancyBboxPatch, Rectangle, Circle
+    C = dict(preto="#111111", marrom="#8B4A1B", vermelho="#D62828", laranja="#F77F00", amarelo="#F2C100",
+             verde="#2E9B4B", azul="#1F5FD0", violeta="#8A3FD1", cinza="#8C8C8C", branco="#FFFFFF",
+             dourado="#C9A227", prata="#BFC5CC")
+    fig, ax = plt.subplots(figsize=(10, 4.6))
+    ax.set_xlim(0, 100); ax.set_ylim(0, 46); ax.axis("off")
+    # corpo e terminais
+    ax.plot([4, 24], [34, 34], color="#9AA0A6", lw=4, solid_capstyle="round")
+    ax.plot([76, 96], [34, 34], color="#9AA0A6", lw=4, solid_capstyle="round")
+    ax.add_patch(FancyBboxPatch((24, 27), 52, 14, boxstyle="round,pad=0,rounding_size=6", fc="#E9D8B4", ec="#B79F6B", lw=1.5))
+    bands = [(32, "amarelo", "1ª faixa\namarelo\n= 4"), (42, "violeta", "2ª faixa\nvioleta\n= 7"),
+             (52, "vermelho", "3ª faixa\nvermelho\n= ×100"), (67, "dourado", "4ª faixa\ndourado\n= ±5%")]
+    for x, c, lab in bands:
+        ax.add_patch(Rectangle((x, 27.6), 3.4, 12.8, fc=C[c], ec="#222222", lw=0.6))
+        ax.plot([x + 1.7, x + 1.7], [27, 22.5], color="#555555", lw=0.8)
+        ax.text(x + 1.7, 18.6, lab, ha="center", va="center", fontsize=9, color="#0B2A4A")
+    ax.text(50, 44, "47 × 100 = 4.700 Ω = 4,7 kΩ ±5%", ha="center", va="center", fontsize=13, fontweight="bold", color="#0B2A4A")
+    # tabela cor -> dígito
+    ax.text(50, 12.8, "Cor de cada dígito (1ª e 2ª faixas)", ha="center", fontsize=10, color="#0B2A4A", fontweight="bold")
+    digs = ["preto", "marrom", "vermelho", "laranja", "amarelo", "verde", "azul", "violeta", "cinza", "branco"]
+    for i, c in enumerate(digs):
+        x = 9 + i * 9.1
+        ax.add_patch(Circle((x, 6.4), 2.6, fc=C[c], ec="#222222", lw=0.8))
+        ax.text(x, 6.4, str(i), ha="center", va="center", fontsize=10, fontweight="bold",
+                color="white" if c in ("preto", "marrom", "azul", "violeta", "verde", "vermelho", "cinza") else "black")
+        ax.text(x, 1.4, c, ha="center", va="center", fontsize=7.5, color="#0B2A4A")
+    fig.savefig(out, dpi=200, bbox_inches="tight", facecolor="white")
+    plt.close(fig)
+
+
+def fig_steps(out: str):
+    """Os quatro passos do sistema, em linguagem simples (para a apresentação)."""
+    import matplotlib.pyplot as plt
+    from matplotlib.patches import FancyBboxPatch, FancyArrowPatch, Circle
+    steps = [("1", "Achar", "Um detector marca\ncada resistor\nna foto", "#1F5FD0"),
+             ("2", "Alinhar", "Gira o resistor para\na horizontal e separa\nas faixas de cor", "#2E9B4B"),
+             ("3", "Decifrar", "Calcula a chance\nde cada valor\npossível", "#F77F00"),
+             ("4", "Responder", "Dá valor, tolerância\ne a confiança: ok,\nrevisar ou ilegível", "#8A3FD1")]
+    fig, ax = plt.subplots(figsize=(11, 3.4))
+    ax.set_xlim(0, 100); ax.set_ylim(0, 30); ax.axis("off")
+    w, gap, x0 = 22.2, 3.4, 0.5
+    for i, (n, title, desc, col) in enumerate(steps):
+        x = x0 + i * (w + gap)
+        ax.add_patch(FancyBboxPatch((x, 1), w, 28, boxstyle="round,pad=0,rounding_size=2.2", fc="#F3F7FC", ec=col, lw=2.4))
+        ax.add_patch(Circle((x + 3.6, 24.4), 2.5, fc=col, ec="none"))
+        ax.text(x + 3.6, 24.4, n, ha="center", va="center", fontsize=15, fontweight="bold", color="white")
+        ax.text(x + 7.0, 24.4, title, ha="left", va="center", fontsize=13.5, fontweight="bold", color="#0B2A4A")
+        ax.text(x + w / 2, 11.5, desc, ha="center", va="center", fontsize=11.5, color="#0B2A4A", linespacing=1.5)
+        if i < 3:
+            ax.add_patch(FancyArrowPatch((x + w + 0.4, 15), (x + w + gap - 0.4, 15), arrowstyle="-|>", mutation_scale=18, color="#0B2A4A", lw=1.8))
+    fig.savefig(out, dpi=200, bbox_inches="tight", facecolor="white")
+    plt.close(fig)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--results", default="/home/pedro/faculdade/work/results")
@@ -132,6 +189,8 @@ def main():
     fig_ablation(a.results, a.out)
     fig_reliability(a.results, a.out)
     fig_oracle(a.results, a.out)
+    fig_color_code(os.path.join(a.out, "codigo_cores.png"))
+    fig_steps(os.path.join(a.out, "passos.png"))
     d = os.path.join(a.results, "final_demo")
     panels = [("IMG_20260920_232100_anotada.jpg", "(a) fita: 14 de 15 detectados"),
               ("comp_000_preto_anotada.jpg", "(b) cena sintética: 9 de 9"),
