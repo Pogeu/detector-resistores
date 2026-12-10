@@ -1,0 +1,135 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazil]{babel}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{navy}{HTML}{0B3C6E}
+\titleformat{\section}{\large\bfseries\color{navy}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{12pt}{4pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlist{nosep,leftmargin=1.2em}
+\newcommand{\tempo}[1]{\hfill\textcolor{gray}{\small #1}}
+\newcommand{\fale}[1]{\par\textit{``#1''}}
+
+\begin{document}
+
+{\LARGE\bfseries\color{navy} Roteiro da apresentação}\\[2pt]
+{\large Detecção, contagem e leitura automática de resistores em imagens}\\[2pt]
+Pedro Nicollas Pereira Azevedo Della Torre Bastos \quad|\quad 17 slides, cerca de 14 minutos + 1 de folga
+
+\vspace{4pt}
+\textbf{Como usar.} Cada bloco traz o tempo sugerido, a ideia que precisa ficar e um texto-base para falar com as suas palavras. Os números estão nos slides; quem quiser detalhes tem o relatório (8 páginas). Fale devagar e use os exemplos, não as siglas.
+
+\begin{center}
+\begin{tabular}{@{}llr@{\hspace{2.2em}}llr@{}}
+\toprule
+\# & Slide & Tempo & \# & Slide & Tempo\\
+\midrule
+1 & Capa & 0:30 & 9 & Saber quando duvidar & 1:15\\
+2 & Sumário & 0:30 & 10 & Resultados & 1:15\\
+3 & O que queremos fazer & 1:00 & 11 & Fotos reais e adaptação & 1:15\\
+4 & Como se lê um resistor & 1:00 & 12 & O sistema na prática & 0:45\\
+5 & Três tentativas & 1:30 & 13 & Limitações e próximos passos & 0:45\\
+6 & Quatro passos & 1:15 & 14 & Conclusão & 0:45\\
+7 & Exemplo passo a passo & 1:00 & 15--17 & Referências, obrigado, logo & 0:15\\
+8 & Probabilidade em vez de palpite & 1:15 & & \textbf{Total} & \textbf{14:30}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section*{Slide 1: Capa \tempo{0:30}}
+\textbf{Ideia:} apresentar o tema em uma frase.
+\fale{Boa tarde. Eu sou o Pedro e vou mostrar um sistema que olha uma foto com vários resistores, conta quantos são e lê o valor de cada um, sem ninguém precisar decifrar as faixas de cor.}
+
+\section*{Slide 2: Sumário \tempo{0:30}}
+\textbf{Ideia:} dar o mapa da conversa.
+\fale{Vou falar do problema, do caminho que fizemos até a solução final, de como o sistema funciona e do que ele consegue de verdade, com os números e as limitações.}
+
+\section*{Slide 3: O que queremos fazer \tempo{1:00}}
+\textbf{Ideia:} entrada (foto), saída (contagem, posição, valor, tolerância) e o diferencial: \emph{avisar quando não tem certeza}.
+\fale{A ideia é simples de enunciar: você tira uma foto, com os resistores soltos, em qualquer posição, e o sistema diz quantos são, onde está cada um e qual o valor, com a tolerância. O ponto que mais me interessou é o último: quando a foto não deixa claro, o sistema avisa em vez de inventar um valor. Na prática, um número errado dito com confiança é pior do que dizer ``não sei''.}
+\textbf{Mostre:} a foto da fita, com 15 resistores de 470~$\Omega$ (são as nossas fotos).
+
+\section*{Slide 4: Como se lê um resistor \tempo{1:00}}
+\textbf{Ideia:} nivelar o público. Quem nunca leu um resistor entende o problema.
+\fale{Quem trabalha com eletrônica sabe, mas vale lembrar: o valor está escrito em cores. Cada cor é um número. As duas primeiras faixas são os dígitos, a terceira multiplica e a última diz a tolerância. Aqui: amarelo é 4, violeta é 7, vermelho multiplica por 100, então 4,7 quilo-ohms, com dourado de ±5\%. Parece fácil, mas com foto torta, sombra e cores parecidas, como marrom e preto, o computador erra.}
+\textbf{Dica:} aponte com o dedo/laser as quatro faixas na ordem.
+
+\section*{Slide 5: Nosso caminho, três tentativas \tempo{1:30}}
+\textbf{Ideia:} mostrar processo, não só resultado. Cada tentativa deixou uma lição que virou parte da solução final.
+\fale{Antes do sistema final, a gente tentou três caminhos. Na primeira, juntamos métodos clássicos de imagem com YOLO. Funcionou muito bem nas nossas fotos, mas ficou cheia de regras especiais para cada tipo de foto. Na segunda, usamos o YOLO mais novo para achar o resistor e as faixas: achava bem, mas errava a contagem quando tinha vários resistores, acertando só 3 de 27 cenas. Na terceira, fizemos um detector para cada cor de faixa, mas ele dependia de dados com rótulos de qualidade desigual e nunca dizia quando estava em dúvida. A lição das três foi a mesma: precisávamos de um teste honesto, com valores conhecidos, e de um leitor que trabalhasse com incerteza.}
+\textbf{Se faltar tempo:} corte os detalhes de cada linha e fique só na lição final.
+
+\section*{Slide 6: Solução final em quatro passos \tempo{1:15}}
+\textbf{Ideia:} a figura é o resumo do sistema; guarde-a para voltar a ela nas perguntas.
+\fale{O sistema final tem quatro passos. Um: achar, um detector marca cada resistor na foto. Dois: alinhar, cada resistor é girado para a horizontal e as faixas de cor são separadas. Três: decifrar, em vez de escolher uma cor por faixa, calculamos a chance de cada valor possível. Quatro: responder, damos o valor, a tolerância e uma confiança, que vira ok, revisar ou ilegível.}
+
+\section*{Slide 7: Exemplo passo a passo \tempo{1:00}}
+\textbf{Ideia:} fazer o público \emph{ver} a leitura acontecer num caso difícil (foto tremida, fundo quadriculado).
+\fale{Aqui um exemplo real, com a imagem borrada. O detector acha o resistor, o sistema gira para a horizontal e separa as faixas: verde, azul, vermelho e dourado. Isso dá 56 vezes 100, ou 5,6 quilo-ohms com 5\%. A confiança foi 0,95 e o sistema marcou como ok. Repare que ele leu certo mesmo com a foto ruim, porque olha o resistor duas vezes: uma para achar a direção e outra, já alinhado, para ler com mais precisão.}
+
+\section*{Slide 8: Probabilidade em vez de palpite \tempo{1:15}}
+\textbf{Ideia:} o maior ganho do trabalho; sem jargão.
+\fale{O erro mais comum era escolher a cor errada em uma única faixa. Para resolver, o sistema não escolhe: ele considera todas as combinações possíveis e usa o que sabemos de resistores, como valores comerciais, o sentido de leitura e quantas faixas existem. Isso derruba combinações impossíveis. Em 693 imagens com as faixas marcadas à mão, o acerto subiu de 81\% para 98\%. A maior melhora está nos resistores de cinco faixas.}
+\textbf{Se perguntarem:} ``argmax'' é só escolher a cor mais provável de cada faixa.
+
+\section*{Slide 9: Saber quando duvidar \tempo{1:15}}
+\textbf{Ideia:} a confiança é útil porque é honesta: quando diz ``ok'' acerta quase sempre.
+\fale{Cada leitura vem com um selo. Ok: confiança alta. Nos 171 resistores de grupos que o sistema nunca viu, 99\% dos marcados como ok estavam certos. Revisar: provável, mas vale conferir. Ilegível: ele prefere não responder a chutar. Se eu aceitar tudo, o acerto é 92,4\%; se eu aceitar só os ok, que são cerca de 65\% dos resistores, vai para 99,1\%. Esse é o trade-off: responder menos para errar quase nunca.}
+
+\section*{Slide 10: Resultados em fotos novas \tempo{1:15}}
+\textbf{Ideia:} os quatro números que o público deve levar.
+\fale{Resumindo o desempenho em fotos novas. Contagem: 40 de 40 cenas montadas, com 276 resistores no total, acertamos o número exato. Leitura do valor em resistores de grupos inéditos: 92,4\%. Entre os marcados como ok: 99,1\% corretos. E tudo isso em meio segundo por foto numa placa de vídeo comum.}
+\textbf{Ênfase:} ``inéditos'' significa que o valor e o grupo não apareceram no treino.
+
+\section*{Slide 11: Fotos reais e adaptação \tempo{1:15}}
+\textbf{Ideia:} ser transparente: câmera e luz diferentes exigem adaptação; o 38/38 é otimista.
+\fale{Foto real é diferente de base de dados. Nas nossas fotos da fita, com 60 resistores de 470 ohms, o modelo sem adaptação acertava só 4 a 6. Com poucas fotos e os valores conhecidos, ele se ajusta sozinho e vai para 53 ou 54 de 60. Quando testamos em fotos que não foram usadas no ajuste, o acerto é de 88 a 90\%. No pacote do MATLAB, passa de 15 para 38 de 38, mas eu trato esse 38 como otimista, porque as mesmas peças aparecem nas fotos de ajuste e de teste.}
+
+\section*{Slide 12: O sistema na prática \tempo{0:45}}
+\textbf{Ideia:} fechar o ciclo com imagens de saída; mencionar o site.
+\fale{Aqui estão saídas do sistema: verde é ok, laranja é revisar, vermelho é ilegível. Esses exemplos são ilustrativos. O mesmo modelo já está rodando num site, o resistor-lens.pogeu.com, onde dá para enviar uma foto e ver o resultado.}
+\textbf{Opcional:} se tiver internet, abra o site e envie uma foto; tenha um print de reserva.
+
+\section*{Slide 13: Limitações e próximos passos \tempo{0:45}}
+\textbf{Ideia:} mostrar maturidade: o que não funciona e o que falta.
+\fale{Para ser honesto sobre os limites: só funciona para resistores axiais de três a cinco faixas, não para SMD. LEDs e capacitores às vezes são contados como resistores, e peças coladas se fundem. Em um tipo novo de foto, é preciso adaptar. Parte dos valores foi conferida por nós, e alguns testes repetem valores, por isso dou mais peso aos testes com grupos inéditos. O próximo passo é testar em vídeo real e treinar o detector com exemplos de ``não resistor''.}
+
+\section*{Slide 14: Conclusão \tempo{0:45}}
+\textbf{Ideia:} três frases para ficar na memória.
+\fale{Em resumo: um único sistema conta, lê valor e tolerância e avisa quando não tem certeza. Contagem exata em 40 de 40 cenas, 92,4\% de leitura correta em valores inéditos e 99,1\% de acerto nos ok. O modelo final já está no ar, e o código, o relatório e as três tentativas estão no repositório detector-resistores, uma branch por tentativa. Obrigado, fico à disposição para perguntas.}
+
+\section*{Slides 15 a 17: Referências, Obrigado, logo \tempo{0:15}}
+Passe pela referência sem ler. Deixe o ``Obrigado'' na tela durante as perguntas.
+
+\section*{Perguntas prováveis e respostas curtas}
+\begin{itemize}
+\item \textbf{Por que não usar só um modelo pronto de visão?} Nas tentativas, os detectores prontos (YOLO) achavam bem o resistor, mas a leitura do valor errava e não tinha noção de dúvida. O ganho veio de juntar segmentação de faixas, decodificação por probabilidade e abstenção.
+\item \textbf{O que significa o 99\%?} Entre os resistores que o sistema marcou como ok (65\% do total), 99,1\% estavam certos, em 171 resistores de grupos inéditos. Com 171 amostras o intervalo de confiança do 92,4\% é de 87 a 95\%.
+\item \textbf{O artigo HiRes diz 96\%; por que o seu é 92\%?} O teste oficial do HiRes tem todos os valores de teste também no treino (vazamento). Quando reproduzimos o método deles, ficou perto de 84\%. O nosso 92,4\% é em grupos que o modelo nunca viu, então é mais exigente.
+\item \textbf{Por que precisa adaptar?} Cada câmera e iluminação muda as cores. O modelo base errava nas nossas fotos (4--6 de 60). Adaptamos com poucas fotos e os \emph{valores} conhecidos, sem marcar as faixas à mão.
+\item \textbf{38 de 38 no MATLAB é real?} É o melhor caso, porque as mesmas peças estão nas fotos de ajuste e teste. Sem adaptação foram 15 de 38 (39,5\%) e 35 de 38 entre as três melhores hipóteses.
+\item \textbf{E LEDs e capacitores?} No pacote do MATLAB o detector marcou 2 LEDs e 1 capacitor como resistor. É uma limitação conhecida; falta treinar com exemplos negativos.
+\item \textbf{Funciona em vídeo?} Só testamos com dados sintéticos. Vídeo real é trabalho futuro.
+\item \textbf{E o resistor SMD ou de seis faixas?} Fora do escopo desta versão.
+\item \textbf{Quanto tempo leva?} Cerca de 0,5 s por foto numa placa de vídeo; na CPU, perto de 1,4 s por resistor.
+\item \textbf{Como está o site?} Mesmo modelo do trabalho. Numa foto de exemplo com 6 resistores, 3 saíram ok, 2 revisar e 1 ilegível: o sistema se absteve no que não dava para ler.
+\end{itemize}
+
+\section*{Dicas finais}
+\begin{itemize}
+\item Ensaie com cronômetro: o alvo é terminar em 14 minutos para sobrar folga.
+\item Se o tempo apertar, resuma os slides 5 e 11 e pule detalhes do 8.
+\item Evite siglas (ECE, mAP, UNet++, argmax). Se precisarem aparecer, explique em uma frase: ``é o modelo que separa as faixas por cor''.
+\item Olhe para o público ao falar os números; a tela serve de apoio.
+\item Se perguntarem algo que você não sabe, aponte o relatório: ``isso está detalhado na seção de avaliação''.
+\end{itemize}
+
+\end{document}
