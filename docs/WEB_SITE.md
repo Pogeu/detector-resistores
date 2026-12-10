@@ -26,7 +26,7 @@ O site é buildless e fica em `site/dist/`. A interface usa JavaScript local par
 - decidir a orientação usando a faixa de tolerância dourada/prateada;
 - decodificar códigos de 4 ou 5 faixas e exibir baixa confiança quando não há evidência suficiente.
 
-A inferência principal é executada pela API FastAPI em `server/web_api.py`, usando a GPU do servidor remoto. Os arquivos `server/resistor-api.service`, `server/pogeu-nginx.conf`, `server/pogeu-Dockerfile` e `server/pogeu-cloudflared.yml` documentam a execução do serviço e a publicação em `pogeu.com`.
+A inferência é executada pela API em `server/web_api.py` (servidor HTTP padrão do Python), que usa o pacote `resistor-reader/` (detector YOLO26 + segmentador de faixas + decodificador probabilístico) na GPU do servidor. Cada leitura traz `status` (`ok`, `revisar` ou `ilegivel`), a confiança calibrada e as alternativas mais prováveis; a versão anterior da API ficou em `server/web_api_legacy.py`. Os arquivos `server/resistor-api.service`, `server/pogeu-nginx.conf`, `server/pogeu-Dockerfile` e `server/pogeu-cloudflared.yml` documentam a execução do serviço e a publicação em `pogeu.com`.
 
 O arquivo de demonstração `site/dist/assets/Electronic-Axial-Lead-Resistors-Array.png` contém seis resistores. A leitura de referência encontra: 47 kΩ, 2,2 kΩ, 200 Ω, 1,5 kΩ, 47 Ω e 39 kΩ.
 

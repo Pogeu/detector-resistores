@@ -1,0 +1,39 @@
+% ============================================================================
+%  Relatório final - Processamento de Sinais 2
+%  Modelo com o estilo visual da "Proposta de trabalho" (classe relatorio.cls).
+%  Compilar com:  make        (pdflatex + bibtex + pdflatex x2)
+%  Seções em arquivos separados: secoes_1a4.tex, secao_resultados.tex, secao_fim.tex.
+% ============================================================================
+\documentclass{relatorio}      % opções: [numerado] seções numeradas; [legendasemrotulo] legenda sem "Figura N:"
+\graphicspath{{figuras/}}
+
+% ---- cabeçalho corrente (esquerda / direita) -------------------------------
+\cabecalhoesq{Relatório final - Processamento de Sinais 2}
+\cabecalhodir{Detecção de resistores}
+
+% ---- capa -------------------------------------------------------------------
+% linhas do bloco institucional separadas por \\ (negrito, 9 pt, centralizadas)
+\instituicao{UNIVERSIDADE FEDERAL DE CIÊNCIA E INOVAÇÃO DO RIO DE JANEIRO\\
+             UFCIRJ\\
+             ENGENHARIA ELETRÔNICA\\
+             PROCESSAMENTO DE SINAIS 2}
+\professor{Prof Gabriel Matos Araujo}
+% título: uma linha por \\ (18 pt negrito); a 1a quebra tem espaçamento maior
+\title{CONTAGEM E IDENTIFICAÇÃO AUTOMÁTICA\\
+       DO VALOR DE RESISTORES\\
+       EM IMAGENS}
+\author{Pedro Nicollas Pereira Azevedo Della Torre Bastos}
+\localcapa{Rio de Janeiro, Rio de Janeiro, Brasil}
+\date{Dezembro de 2026}
+
+\begin{document}
+\maketitle
+
+\input{secoes_1a4}
+\input{secao_resultados}
+\input{secao_fim}
+
+\bibliographystyle{relatorio}
+\bibliography{referencias}
+
+\end{document}

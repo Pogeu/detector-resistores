@@ -1,0 +1,145 @@
+\section{Resultados e discussão}
+\label{sec:resultados}
+Os intervalos entre colchetes são intervalos de confiança de Wilson a 95\%. Como os conjuntos são pequenos (de 60 a 276 leituras), diferenças de poucos pontos percentuais não são significativas e são discutidas como tendências. Todos os números da leitura usam a mesma configuração (duas passadas, \textit{flip} na segunda, temperatura 1,0, limiar de status 0,80), exceto onde indicado.
+
+\subsection{Detecção e contagem}
+A \autoref{tab:detector} compara o detector treinado neste trabalho com os detectores das abordagens anteriores em dois conjuntos de teste que não entram em nenhum treino: o teste do conjunto agregado (807 imagens) e o teste de detecção do HiRes (180 imagens, um resistor por foto). Cada detector é bom no conjunto de que veio e fraco no outro (o detector do HiRes cai para 0,29 de mAP50 no conjunto agregado, e o YOLO26n da abordagem \textit{ps2} cai para 0,28 no teste do HiRes). O detector deste trabalho, treinado com as duas fontes, é o único que se mantém acima de 0,72 nos dois. Na contagem exata por imagem (limiar 0,30 neste experimento) ele também é o melhor no conjunto agregado (91,7\%).
+
+\begin{table}[h]
+\centering
+\caption{Detectores de resistor (classe única) em dois conjuntos de teste: mAP50 e contagem exata por imagem}
+\label{tab:detector}
+\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+& \multicolumn{2}{c}{Agregado (807 img.)} & \multicolumn{2}{c}{HiRes det. (180 img.)} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Detector & mAP50 & Contagem (\%) & mAP50 & Contagem (\%) \\
+\midrule
+Este trabalho (YOLO26s)          & 0,724 & 91,7 & 0,984 & 99,4 \\
+\textit{ps2} (YOLO26n)           & 0,885 & 89,1 & 0,284 & 72,8 \\
+HiRes (YOLOv8n)                  & 0,294 & 74,2 & 0,987 & 99,4 \\
+\textit{master} (YOLO11n geral)  & 0,397 & 62,7 & 0,977 & 96,1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Um quarto conjunto (ElectroCom61, 100 imagens) foi descartado da comparação: suas caixas incluem os terminais do componente, convenção diferente de todas as outras bases, e por isso nenhum detector treinado em caixas do corpo atinge IoU 0,5 (mAP50 abaixo de 0,03). Nesse conjunto o detector deste trabalho acerta a contagem em 57\% das imagens, contra 43 a 52\% dos demais.
+
+Nas cenas com vários resistores o detector contou corretamente \textbf{40 das 40 cenas sintéticas} (RB-3; 276 resistores, precisão e revocação de localização iguais a 1,00). Nas quatro fotos reais em fita (RB-4) encontrou 15, 15, 15 e 14 dos 15 resistores de cada foto (59/60, nenhum falso positivo); o resistor que falta na quarta foto está colado a outro, e as duas peças saem em uma única caixa (\autoref{fig:qualitativo}). No pacote do MATLAB (RB-5) todos os 39 resistores foram encontrados, mas três distratores (dois LEDs e um capacitor eletrolítico) também foram detectados; assim, a contagem de componentes exata ocorreu em 14 das 16 imagens. O detector não foi treinado com exemplos negativos desse tipo.
+
+\subsection{Leitura do valor e da tolerância}
+A \autoref{tab:leitura} resume a leitura em cada \textit{benchmark} com o modelo apropriado ao protocolo. No RB-1 (teste oficial do HiRes, com o detector deste trabalho) o sistema acerta valor e tolerância em 96,2\% das imagens, contra 84,0\% (89/106) da reprodução do HiRes feita pelo autor; como os dois modelos viram os mesmos grupos no treino (seção \textit{\nameref{sec:dados}}), a comparação é válida mas otimista para ambos. O RB-2 é o protocolo honesto: o modelo \textit{group} nunca viu os valores dos 171 recortes avaliados e ainda assim acerta 92,4\%. No RB-3, em cenas montadas, o acerto é de 92,4\% com o detector e a leitura encadeados, o que mostra que o desempenho dos recortes isolados se mantém quando os resistores aparecem em posições e ângulos arbitrários.
+
+\begin{table}[h]
+\centering
+\caption{Valor e tolerância exatos por \textit{benchmark} (limiar de status \textit{ok} = 0,80)}
+\label{tab:leitura}
+\small
+\begin{tabular}{@{}llrcc@{}}
+\toprule
+Benchmark & Modelo / protocolo & $n$ & Exatos (\%) [IC 95\%] & Precisão em \textit{ok} (cobertura) \\
+\midrule
+RB-1 HiRes, teste oficial & \textit{std}, vazamento de grupos & 106 & 96,2 [90,7--98,5] & 100\% (60\%) \\
+RB-2 grupos inéditos & \textit{group}, sem detector & 171 & 92,4 [87,4--95,5] & 99,1\% (65\%) \\
+RB-3 cenas sintéticas & \textit{group} + detector & 276 & 92,4 [88,6--95,0] & 98,3\% (64\%) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Tamanho da janela da segunda passada.} A primeira versão do leitor usava uma janela de 2,6 vezes a extensão das faixas e obteve 76,0\% no RB-2 (76,1\% na validação), pior que a leitura de uma só passada (93,6\%). A inspeção mostrou que, em recortes justos, a janela larga encolhe o resistor e a rede passa a ver extremidades escuras do corpo como faixas extras (\textit{brown} duplicado) ou a trocar marrom por vermelho. Reduzir a janela para 1,9 vez recuperou 29 dos 33 casos que a passada única acertava, sem perder nenhum dos 30 acertos controlados; na validação, 2,6, 1,9 e 1,6 vezes deram 76,1\%, 92,0\% e 93,2\%, e o valor 1,9 foi mantido (a diferença para 1,6 é de uma imagem). O ajuste foi diagnosticado em um subconjunto do próprio teste e confirmado na validação; por isso o RB-2 deve ser lido com esse cuidado.
+
+\paragraph{Ablações.} A \autoref{tab:ablacao} e a \autoref{fig:oracle} isolam o efeito de cada componente do decodificador. Com as máscaras reais do HiRes (decodificação isolada da segmentação, 693 imagens; a geometria é ajustada fora do grupo avaliado), o \textit{argmax} rígido acerta 81,4\%, e o decodificador completo 97,7\%; a diferença está nos resistores de 5 faixas, em que o sentido de leitura é ambíguo (49,8\% contra 96,7\%). Sobre imagens segmentadas pela rede (RB-2), remover o \textit{prior} geométrico custa 7,0 pontos e remover o \textit{prior} de séries E custa 2,3 pontos; sem os dois, o acerto cai para 83,6\%. O \textit{flip} na segunda passada não mudou a exatidão (92,4\% nos dois casos) e custa 3,6 vezes mais tempo em CPU; a segunda passada em si, medida em recortes justos, equivale à leitura de uma só passada (92,4\% contra 93,6\%, diferença de duas imagens), mas é decisiva em cenas: no RB-3 sobe de 83,3\% para 92,4\%, porque ali o recorte do detector corta ou inclina o resistor.
+
+\begin{table}[h]
+\centering
+\caption{Ablações no RB-2 (171 recortes de grupos inéditos, modelo \textit{group}, CPU)}
+\label{tab:ablacao}
+\small
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Variante & Exatos (\%) & ECE & AURC & \textit{ok}: prec. & s/img \\
+\midrule
+Completo (2 passadas, \textit{flip})  & 92,4 & 0,120 & 0,016 & 99,1 & 1,35 \\
+1 passada                             & 93,6 & 0,136 & 0,018 & 97,3 & 1,37 \\
+Sem \textit{flip}                     & 92,4 & 0,114 & 0,015 & 98,2 & 0,37 \\
+Sem \textit{prior} geométrico         & 85,4 & 0,083 & 0,029 & 99,1 & 1,09 \\
+Sem \textit{prior} de séries E        & 90,1 & 0,117 & 0,018 & 99,1 & 1,37 \\
+Sem os dois \textit{priors}           & 83,6 & 0,082 & 0,032 & 99,1 & 1,32 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.72\textwidth]{oracle.png}
+\caption{Decodificação com máscaras reais (693 imagens): o decodificador probabilístico corrige a ambiguidade de direção nos resistores de 5 faixas}
+\label{fig:oracle}
+\end{figure}
+
+\subsection{Confiança e abstenção}
+A \autoref{fig:calibracao} mostra a calibração e a curva risco-cobertura no RB-2. O ajuste da temperatura na validação deu $T^\ast=0{,}9$, quase 1, e reduz o ECE de 0,119 para 0,100, ganho pequeno demais para justificar mudar o padrão. A confiança é conservadora: acima de 0,80 (status \textit{ok}) a exatidão observada é de 99,1\% com 65\% de cobertura, e os erros restantes se concentram nas leituras com confiança abaixo de 0,6. Portanto o sistema entrega 65\% das leituras com cerca de 1 erro em 100, e os 35\% restantes vêm marcados como \textit{revisar} ou \textit{ilegível} com as alternativas ordenadas. A principal falha de calibração é a subconfiança em faixas intermediárias (confiança de 0,45 com exatidão de 0,70, por exemplo), o que reduz a cobertura sem criar risco.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.92\textwidth]{calibracao_rb2.png}
+\caption{Diagrama de confiabilidade e curva risco-cobertura no RB-2}
+\label{fig:calibracao}
+\end{figure}
+
+\subsection{Fotos reais em fita (RB-4)}
+Os 60 resistores das quatro fotos do autor (todos 470 $\Omega$ $\pm$5\%, faixas amarelo-violeta-marrom-dourado) mostram o efeito do deslocamento de domínio. Os modelos treinados só nos dados públicos acertam 4 de 60 (\textit{std}) e 6 de 60 (\textit{all}); o marrom escuro da fita, quase da cor do corpo, é lido como vermelho, preto ou laranja, e a confiança cai, de modo que quase nada passa como \textit{ok}. A adaptação de domínio resolve o problema: com pseudo-rótulos gerados pelo próprio sistema a partir do valor conhecido, a leitura chega a 88,3\% [77,8--94,2] no protocolo \textit{leave-one-photo-out} (cada foto é lida por um modelo que não viu a foto). Como duas das fotos mostram a mesma cena, também foi avaliado um protocolo \textit{leave-one-scene-out}, em que o modelo nunca viu a cena avaliada: 90,0\% [79,9--95,3] (54/60). Com todas as fotos no ajuste (sem independência), 93,3\%.
+
+\begin{table}[h]
+\centering
+\caption{RB-4: resistores da fita com valor e tolerância exatos (de 15 por foto) e contagem do detector}
+\label{tab:fita}
+\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Modelo & Foto 1 & Foto 2 & Foto 3 & Foto 4 \\
+\midrule
+Contagem do detector (verdade: 15)        & 15 & 15 & 15 & 14 \\
+Sem adaptação (\textit{std} / \textit{all}) & 1/0 & 1/3 & 2/3 & 0/0 \\
+Adaptação \textit{leave-one-photo-out}    & 15 & 10 & 15 & 13 \\
+Adaptação \textit{leave-one-scene-out}    & 15 & 10 & 15 & 14 \\
+Adaptação com todas as fotos (em amostra) & 15 & 12 & 15 & 14 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+A calibração, porém, não resiste ao deslocamento de domínio: sem adaptação, os dois modelos marcam como \textit{ok} 15 (\textit{std}) e 13 (\textit{all}) leituras e só uma delas está correta, isto é, o sistema erra com confiança. Nos modelos adaptados, 54 das 55 leituras \textit{ok} do protocolo \textit{leave-one-scene-out} estão corretas (56 de 56 na adaptação com todas as fotos). Os erros que sobram concentram-se na foto 2 (a de menor resolução, 1264 $\times$ 825 px): 10 dos 15 resistores corretos nos protocolos independentes; dos 5 restantes, 4 saem como \textit{revisar} ou \textit{ilegível} e 1 como \textit{ok} (o único erro confiante).
+
+\subsection{Pacote do MATLAB (RB-5)}
+O pacote do MATLAB tem resistores bege de filme de carbono sobre fundo branco, com marrom escuro e dourado de baixo contraste. Os 39 resistores foram rotulados manualmente por inspeção visual dos recortes (a maioria é 220 $\Omega$, 1 k$\Omega$ ou 10 k$\Omega$; um resistor de leitura ambígua ficou fora da pontuação), e a verdade-terreno de cada valor é, portanto, do próprio autor e não de uma fonte externa. A \autoref{tab:matlab} mostra o resultado. Sem adaptação ao MATLAB (modelo adaptado só às fotos da fita), o sistema acerta 15 dos 38 resistores pontuados (39,5\% [25,6--55,3]); o valor correto está entre as três melhores alternativas em 35 (92,1\%), e só 8 leituras saem como \textit{ok}, 6 delas corretas. A causa é o mesmo deslocamento de domínio da fita: o marrom escuro é lido como preto e o dourado como amarelo, em recortes de cerca de 185 px no lado maior (mediana), e a confiança do modelo fica mal calibrada (ECE de 0,38). Adaptando com pseudo-rótulos das outras imagens (4 dobras, cada imagem lida por um modelo que não viu seus pseudo-rótulos), todos os 38 resistores são lidos corretamente com status \textit{ok} (100\% [90,8--100]). Esse número é otimista: o pacote tem poucos valores (220 $\Omega$, 1 k$\Omega$ e 10 k$\Omega$ respondem por 31 dos 38 resistores) e os mesmos três resistores fotografados em duas imagens (\arq{res2clc} e \arq{res2clcRev}), de modo que uma imagem retida compartilha aparência com as dobras de treino. Ele indica que poucas imagens bastam para adaptar o domínio, e não que o sistema generaliza a resistores inéditos desse tipo. As três detecções espúrias (LEDs e capacitor) foram descartadas na pontuação de valor.
+
+\begin{table}[h]
+\centering
+\caption{RB-5: 38 resistores pontuados em 16 imagens do pacote do MATLAB}
+\label{tab:matlab}
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Modelo & Exatos (\%) & Valor certo entre as 3 alternativas (\%) & \textit{ok}: corretos/total \\
+\midrule
+Sem adaptação ao MATLAB & 39,5 (15/38) & 92,1 (35/38) & 6/8 \\
+Adaptado, 4 dobras por imagem & 100 (38/38) & 100 (38/38) & 38/38 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.99\textwidth]{qualitativo.png}
+\caption{Exemplos de saída do modelo entregue: fita (foto 4, com dois resistores colados em uma caixa), cena sintética e imagem do MATLAB; verde = \textit{ok}, laranja = \textit{revisar}, vermelho = \textit{ilegível}. O modelo entregue foi adaptado com pseudo-rótulos das fotos (a) e (c), de modo que esses dois painéis são ilustrativos e não medem generalização}
+\label{fig:qualitativo}
+\end{figure}
+
+\subsection{Opções de robustez usadas na API do site}
+A API que alimenta o site (\arq{server/web\_api.py}) liga duas opções que ficam desligadas na biblioteca, de modo que todas as tabelas acima continuam valendo para o padrão. A primeira, o \textit{resgate}, tenta também a leitura de uma passada quando a leitura da segunda passada fica ilegível (confiança abaixo de 0,35) e fica com a mais confiante. No RB-2 ela sobe o acerto exato de 92,4\% para 93,6\% (160/171, IC 95\% de 88,8 a 96,4\%), mantém a precisão das leituras \textit{ok} em 99,1\% e aumenta a cobertura de 64,9\% para 66,1\%; no RB-3, o acerto passa de 92,4\% para 92,8\%. A segunda, a \textit{reescala}, reduz a imagem quando o lado maior mediano das caixas passa de 450 px, até 200 px, escala próxima à das imagens do pacote do MATLAB; imagens dentro da escala de treino não mudam. A reescala existe por causa da imagem de exemplo do site, uma foto de catálogo com seis resistores de cerca de 700 px de comprimento. Sem as duas opções o detector erra as caixas e nenhum resistor é lido; com elas, os seis são detectados, 47 $\Omega$, 2,2 k$\Omega$ e 39 k$\Omega$ saem corretos, todos como \textit{ok}, 47 k$\Omega$ e 1,5 k$\Omega$ saem corretos como \textit{revisar} e o resistor de 200 $\Omega$ sai \textit{ilegível}, ou seja, o sistema se abstém em vez de errar. Como o alvo da reescala foi escolhido olhando essa imagem, ela não conta como validação.
+
+\subsection{Tempo de execução}
+Em GPU (RTX 5060), detecção e leitura de uma cena sintética de até 12 resistores levam 0,47 s em média, e a leitura de um recorte HiRes isolado, 0,12 s. Em CPU, a leitura de um recorte leva 1,35 s com \textit{flip} e 0,37 s sem. Esses tempos atendem a meta da proposta para uso interativo; o vídeo é processado por quadro e fusão temporal, sem requisito de tempo real.
+
+\subsection{Comparação com as abordagens anteriores}
+Com o mesmo teste do HiRes (RB-1), o sistema passa de 84,0\% (reprodução do HiRes) para 96,2\%. Nas fotos em fita, a abordagem \textit{master} reportava 57/57 resistores com valor correto usando um modo específico para as fotos do autor; o sistema atual lê 56/60 sem esse modo, e 53 a 54/60 com protocolos em que o modelo não viu a foto, um desempenho comparável, mas obtido com um único pipeline sem regras manuais por cena. No MATLAB, a abordagem \textit{master} reportava 37 de 39 valores iguais aos da saída nativa do MATLAB; o sistema atual não usa o código do MATLAB e é medido contra rótulos manuais, e a contagem de componentes (14/16 imagens, com distratores detectados) é pior que a contagem 16/16 da \textit{master}. As abordagens \textit{notebooks} e \textit{ps2} não tinham verdade-terreno de valor em cenas com vários resistores e não são comparáveis nesse aspecto.

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "resistor-reader"
+version = "1.0.0"
+description = "Contagem, localizacao e leitura do valor de resistores axiais em imagens (YOLO + segmentacao de faixas + decodificacao probabilistica IEC 60062)"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24", "opencv-python-headless>=4.8", "pillow>=10", "scipy>=1.10",
+  "scikit-learn>=1.3", "torch>=2.1", "torchvision>=0.16",
+  "ultralytics>=8.3", "segmentation-models-pytorch>=0.3.4", "timm>=0.9",
+  "albumentations>=1.4", "pandas>=2.0", "matplotlib>=3.7", "pyyaml", "tqdm", "joblib>=1.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+resistor-reader = "resistor_reader.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+resistor_reader = ["geom_model.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
