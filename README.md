@@ -2,6 +2,19 @@
 
 Projeto para contar resistores e estimar seus valores a partir das faixas de cores em imagens e vídeos.
 
+## Abordagens e branches
+
+Cada abordagem testada para a proposta "Contagem e identificação automática do valor de resistores em imagens" fica em uma branch própria:
+
+| branch | abordagem |
+|---|---|
+| `master` | Abordagem principal: OpenCV, YOLO, decodificador do HiRes, CNN de Caoile e porte do código MATLAB, com modo especializado para fitas. |
+| `proposta-notebooks` | Notebooks seguindo a proposta: YOLO26 para corpos e para múltiplos resistores, segmentação de faixas, bases Samu e jbhepner. |
+| `abordagem-ps2` | Benchmark do segundo repositório (`detector-resistores-ps2`): Samu v2 e Jaymark em YOLO26 e reprodução do HiRes. Histórico importado sem alterações. |
+| `solucao-final` | Sistema final `resistor-reader/`: detector YOLO26s em blocos, segmentador UNet++ de faixas em duas passadas, decodificador probabilístico IEC 60062 com confiança calibrada e abstenção, adaptação de domínio e extensão para vídeo. Inclui relatório e apresentação em `docs/final/` e a API do site em `server/web_api.py`. |
+
+O sistema final está documentado em [resistor-reader/README.md](resistor-reader/README.md) e no relatório [docs/final/Relatorio_Pedro_Bastos.pdf](docs/final/Relatorio_Pedro_Bastos.pdf).
+
 ## Documentação completa
 
 O estado técnico, datasets, fontes, métodos, resultados, comandos Windows/Linux, uso no pedrogpu e pendências estão reunidos em [docs/PROJECT_STATUS.md](docs/PROJECT_STATUS.md).

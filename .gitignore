@@ -6,6 +6,9 @@ __pycache__/
 .pytest_cache/
 *.egg-info/
 *.pt
+# Pesos do sistema final (resistor-reader), versionados de propósito.
+!resistor-reader/weights/band_segmenter.pt
+!resistor-reader/weights/resistor_detector.pt
 tmp/
 dist/
 build/
