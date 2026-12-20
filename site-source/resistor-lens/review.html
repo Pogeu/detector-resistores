@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Revisão humana — Resistor Lens</title>
+  <link rel="stylesheet" href="styles.css?v=1.7">
+  <link rel="stylesheet" href="review.css?v=1.7">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./"><span class="brand-mark">Ω</span><strong>Resistor Lens</strong></a>
+    <span class="local-badge"><i></i>revisão humana</span>
+  </header>
+  <main class="review-shell">
+    <div class="review-header">
+      <div>
+        <p class="eyebrow">CURADORIA</p>
+        <h1>Revisar correções</h1>
+        <p>Confira o recorte e o valor informado. Só os itens aprovados entram no conjunto curado; a aprovação não altera o modelo em produção.</p>
+      </div>
+      <a class="button button-secondary" href="./">Voltar ao detector</a>
+    </div>
+    <section id="review-login" class="review-login" aria-labelledby="review-login-title">
+      <h2 id="review-login-title">Acesso do revisor</h2>
+      <p class="review-note">Cole o token administrativo configurado no servidor. Ele fica apenas nesta sessão do navegador.</p>
+      <form id="login-form">
+        <label for="review-token">Token</label>
+        <input id="review-token" type="password" autocomplete="current-password" required>
+        <button class="button button-primary" type="submit">Abrir fila</button>
+      </form>
+      <p id="login-status" class="review-status" role="status"></p>
+    </section>
+    <section id="review-panel" class="review-panel" hidden aria-label="Fila de revisão">
+      <div class="review-toolbar">
+        <div class="review-filters" role="group" aria-label="Filtrar correções">
+          <button class="review-filter" type="button" data-status="pending" aria-pressed="true">Pendentes</button>
+          <button class="review-filter" type="button" data-status="approved" aria-pressed="false">Aprovadas</button>
+          <button class="review-filter" type="button" data-status="rejected" aria-pressed="false">Rejeitadas</button>
+        </div>
+        <div class="correction-actions">
+          <button id="export-button" class="button button-primary" type="button">Baixar aprovadas</button>
+          <button id="logout-button" class="button button-secondary" type="button">Sair</button>
+        </div>
+      </div>
+      <p id="queue-status" class="review-status" role="status"></p>
+      <div id="review-queue" class="review-queue"></div>
+      <p class="review-footer">O pacote baixado contém apenas os recortes aprovados e seus rótulos. O treinamento continua sendo uma etapa separada.</p>
+    </section>
+  </main>
+  <script src="review.js?v=1.7" defer></script>
+</body>
+</html>

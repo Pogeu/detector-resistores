@@ -18,6 +18,7 @@ data/sources/
 data/results/
 data/derived/
 data/inputs/
+data/feedback/
 runs/
 outputs/
 .env

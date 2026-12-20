@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2ed">
+  <meta name="description" content="Conte resistores em uma imagem e identifique seus valores.">
+  <title>Resistor Lens — detector de resistores</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=1.7">
+  <link rel="stylesheet" href="review.css?v=1.7">
+  <style>
+    .drop-zone { cursor: pointer; }
+    .drop-zone:focus-visible { outline: 3px solid #d5532f; outline-offset: 4px; }
+    .drop-actions { display: flex; justify-content: center; margin: 1rem 0 .45rem; position: relative; z-index: 2; }
+    .drop-actions .button { min-width: 10rem; }
+    .section-actions { display: flex; align-items: center; justify-content: flex-end; gap: .7rem; flex-wrap: wrap; }
+    .footer a { color: var(--muted); text-decoration-color: #d3c8b9; text-underline-offset: 4px; }
+    .footer a:hover { color: var(--ink); }
+    .footer .tribute { color: var(--accent-dark); font-weight: 700; }
+    .calculator-panel { margin-top: 2rem; padding: 1.4rem; border: 1px solid rgba(36, 34, 31, .12); border-radius: 1.1rem; background: rgba(255, 253, 249, .82); }
+    .page-shell.calculator-mode { padding-top: 1rem; }
+    .page-shell.calculator-mode .calculator-panel { margin-top: 0; }
+    .calculator-header { display: flex; justify-content: space-between; gap: 1rem; align-items: start; margin-bottom: 1.1rem; }
+    .back-detector-button { white-space: nowrap; }
+    .calculator-header p:not(.eyebrow) { max-width: 42rem; margin: .35rem 0 0; color: #6d665e; }
+    .calculator-mode-row { display: flex; align-items: end; justify-content: space-between; gap: 1rem; margin-bottom: 1rem; }
+    .band-count-selector { display: grid; gap: .3rem; min-width: 14rem; color: #6d665e; font-size: .78rem; font-weight: 700; }
+    .band-count-selector select { width: 100%; min-height: 2.45rem; padding: .5rem .6rem; border: 1px solid rgba(36, 34, 31, .2); border-radius: .45rem; background: #fff; color: #24221f; font: inherit; }
+    .band-count-selector select:focus { outline: 2px solid #d5532f; outline-offset: 1px; }
+    .calculator-grid { display: block; max-width: 58rem; margin: 0 auto 1.8rem; }
+    .resistor-diagram { margin: 0 0 1.1rem; padding: .55rem .75rem .25rem; border: 1px solid rgba(36, 34, 31, .1); border-radius: .75rem; background: #fbfaf6; }
+    .resistor-diagram svg { display: block; width: 100%; height: auto; min-height: 10rem; }
+    .resistor-diagram text { fill: #24221f; font-family: inherit; font-size: 14px; font-weight: 700; }
+    .resistor-diagram .diagram-caption { fill: #6d665e; font-size: 12px; font-weight: 600; }
+    .calculator-card { padding: 1rem; border: 1px solid rgba(36, 34, 31, .12); border-radius: .85rem; background: #fffdf9; }
+    .calculator-card-heading { display: flex; justify-content: space-between; gap: .8rem; align-items: baseline; margin-bottom: .9rem; }
+    .calculator-card-heading h3 { margin: 0; font-size: 1.12rem; }
+    .calculator-card-heading span { color: #6d665e; font-size: .76rem; text-align: right; }
+    .calculator-fields, .band-select-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
+    .calculator-card label { display: grid; gap: .3rem; color: #6d665e; font-size: .78rem; font-weight: 700; }
+    .calculator-card input, .calculator-card select { width: 100%; min-height: 2.45rem; padding: .5rem .6rem; border: 1px solid rgba(36, 34, 31, .2); border-radius: .45rem; background: #fff; color: #24221f; font: inherit; }
+    .calculator-card input:focus, .calculator-card select:focus { outline: 2px solid #d5532f; outline-offset: 1px; }
+    .calculator-card > .button { margin-top: .75rem; }
+    .calc-divider { border-top: 1px solid rgba(36, 34, 31, .1); margin: 1rem 0 .7rem; }
+    .calc-label { margin: 0 0 .55rem; color: #6d665e; font-size: .78rem; font-weight: 700; }
+    .band-select-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .five-band-selects { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    .band-preview { display: flex; flex-wrap: wrap; gap: .35rem; min-height: 2rem; margin-top: .7rem; }
+    .band-chip { display: inline-flex; align-items: center; gap: .3rem; padding: .28rem .42rem; border-radius: 999px; background: rgba(36, 34, 31, .06); color: #24221f; font-size: .72rem; font-weight: 700; }
+    .band-chip i { width: .72rem; height: .72rem; border-radius: 50%; border: 1px solid rgba(36, 34, 31, .25); }
+    .band-chip.black i { background: #171717; } .band-chip.brown i { background: #713b1c; } .band-chip.red i { background: #d52d2d; } .band-chip.orange i { background: #f07818; } .band-chip.yellow i { background: #f1d21b; } .band-chip.green i { background: #22a34a; } .band-chip.blue i { background: #278bd8; } .band-chip.violet i { background: #8856bb; } .band-chip.gray i { background: #9b9b9b; } .band-chip.white i { background: #fff; } .band-chip.gold i { background: #c7a43a; } .band-chip.silver i { background: #b8bec4; }
+    .calc-output { display: block; min-height: 2.4rem; margin-top: .75rem; padding: .55rem .7rem; border-radius: .45rem; background: #24221f; color: #fffaf4; font-weight: 700; }
+    .analysis-spinner { display: inline-block; width: .82rem; height: .82rem; margin-right: .4rem; vertical-align: -.08rem; border: 2px solid rgba(255,255,255,.35); border-top-color: #fff; border-radius: 50%; animation: analysis-spin .8s linear infinite; }
+    @keyframes analysis-spin { to { transform: rotate(360deg); } }
+    .color-code-heading { align-items: end; margin-bottom: 1rem; }
+    .color-code-note { color: #6d665e; font-size: .82rem; }
+    .color-table-wrap { overflow-x: auto; border: 1px solid rgba(36, 34, 31, .12); border-radius: .7rem; }
+    .color-table { width: 100%; min-width: 680px; border-collapse: collapse; font-size: .82rem; }
+    .color-table caption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+    .color-table th, .color-table td { padding: .52rem .62rem; border-bottom: 1px solid rgba(36, 34, 31, .09); text-align: center; white-space: nowrap; }
+    .color-table thead th { background: #24221f; color: #fffaf4; font-weight: 700; }
+    .color-table tbody tr:last-child th, .color-table tbody tr:last-child td { border-bottom: 0; }
+    .color-table tbody th { text-align: left; font-weight: 700; }
+    .color-table tbody tr:nth-child(even) { background: rgba(36, 34, 31, .035); }
+    .color-swatch { display: inline-block; width: .78rem; height: .78rem; margin-right: .42rem; vertical-align: -.08rem; border-radius: 50%; border: 1px solid rgba(36, 34, 31, .28); }
+    .color-swatch.black { background: #171717; } .color-swatch.brown { background: #713b1c; } .color-swatch.red { background: #d52d2d; } .color-swatch.orange { background: #f07818; } .color-swatch.yellow { background: #f1d21b; } .color-swatch.green { background: #22a34a; } .color-swatch.blue { background: #278bd8; } .color-swatch.violet { background: #8856bb; } .color-swatch.gray { background: #9b9b9b; } .color-swatch.white { background: #fff; } .color-swatch.gold { background: #c7a43a; } .color-swatch.silver { background: #b8bec4; }
+    .band-guide { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; margin-top: .85rem; color: #6d665e; font-size: .78rem; line-height: 1.45; }
+    .band-guide strong { color: #24221f; }
+    @media (max-width: 700px) { .calculator-panel { padding: 1rem .75rem; } .calculator-header { display: block; } .calculator-header .text-button { margin-top: .6rem; } .calculator-mode-row { display: block; } .band-count-selector { margin-top: .8rem; } .calculator-card-heading { display: block; } .calculator-card-heading span { display: block; margin-top: .25rem; text-align: left; } .section-actions { margin-top: .7rem; justify-content: flex-start; } .color-code-heading { display: block; } .color-code-note { display: block; margin-top: .35rem; } .band-guide { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Resistor Lens início">
+      <span class="brand-mark" aria-hidden="true">Ω</span>
+      <span><strong>Resistor</strong> Lens</span>
+    </a>
+  </header>
+
+  <main id="top" class="page-shell">
+    <section id="intro-panel" class="intro" aria-labelledby="page-title">
+      <div class="intro-copy">
+        <p class="eyebrow">DETECTOR DE RESISTORES</p>
+        <h1 id="page-title">Contagem e valor dos resistores</h1>
+        <p class="intro-text">Envie uma imagem ou use a câmera para contar os componentes e identificar o valor de cada resistor.</p>
+        <div class="action-row">
+          <button id="detector-button" class="button button-secondary" type="button"><span aria-hidden="true">⌂</span> Detector</button>
+          <button id="calculator-button" class="button button-quiet" type="button" aria-controls="calculator-panel" aria-expanded="false"><span aria-hidden="true">Ω</span> Calculadora</button>
+        </div>
+        <p class="privacy-note"><span aria-hidden="true">◉</span> A imagem original não é guardada. Recortes enviados para correção ficam aguardando revisão.</p>
+      </div>
+      <div class="intro-side" aria-hidden="true">
+        <div class="resistor-drawing">
+          <span class="wire wire-left"></span><span class="body"><i></i><i></i><i></i><i></i></span><span class="wire wire-right"></span>
+        </div>
+        <div class="side-note"><strong>Resultado</strong><br>contagem + valor</div>
+      </div>
+    </section>
+
+    <section id="analyzer" class="workspace" aria-labelledby="analyzer-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">ÁREA DE ANÁLISE</p><h2 id="analyzer-title">Coloque uma imagem aqui</h2></div>
+        <div class="section-actions">
+          <button id="demo-button" class="button button-quiet" type="button"><span aria-hidden="true">▶</span> Carregar exemplo</button>
+          <button id="clear-button" class="text-button" type="button" hidden>Limpar imagem ×</button>
+        </div>
+      </div>
+
+      <input id="file-input" type="file" accept="image/jpeg,image/png,image/webp,image/*" hidden>
+      <input id="camera-input" class="camera-input" type="file" accept="image/*" capture="environment" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none">
+      <div id="drop-zone" class="drop-zone" role="button" tabindex="0" aria-label="Arraste uma imagem aqui ou toque para escolher">
+        <span class="upload-icon" aria-hidden="true">↥</span>
+        <strong>Arraste a imagem para cá</strong>
+        <span>ou clique para escolher da galeria</span>
+        <div class="drop-actions">
+          <button id="camera-button" class="button button-primary" type="button"><span aria-hidden="true">⌾</span> Usar câmera</button>
+        </div>
+        <small>JPG, PNG ou WEBP · até 20 MB</small>
+      </div>
+
+      <div id="camera-panel" class="camera-panel" hidden>
+        <video id="camera-video" autoplay playsinline muted></video>
+        <div class="camera-actions"><button id="capture-button" class="button button-primary" type="button">Tirar foto</button><button id="close-camera" class="button button-secondary" type="button">Fechar câmera</button></div>
+      </div>
+
+      <div id="preview-panel" class="preview-panel" hidden>
+        <div class="preview-top"><div><span class="file-label">IMAGEM SELECIONADA</span><strong id="file-name">—</strong></div><button id="analyze-button" class="button button-primary" type="button">Analisar agora <span aria-hidden="true">→</span></button></div>
+        <div class="preview-frame"><img id="image-preview" alt="Imagem carregada para análise"><canvas id="overlay-canvas"></canvas><span id="preview-status"><span id="analysis-spinner" class="analysis-spinner" hidden aria-hidden="true"></span><span id="preview-status-text">Pronto para analisar</span></span></div>
+      </div>
+      <p class="capture-tip"><strong>Dica:</strong> fotografe de cima, com boa luz e sem cortar as extremidades dos componentes.</p>
+    </section>
+
+    <section id="results-panel" class="results-panel" aria-labelledby="results-title" hidden>
+      <div class="results-heading"><div><p class="eyebrow">RESULTADO</p><h2 id="results-title">Componentes encontrados</h2></div><span id="confidence-badge" class="confidence-badge">—</span></div>
+      <div class="metrics"><div class="metric metric-main"><span>CONTAGEM</span><strong id="count-value">0</strong><small>resistores detectados</small></div><div class="metric"><span>VALOR MAIS COMUM</span><strong id="dominant-value">—</strong><small id="dominant-detail">—</small></div><div class="metric"><span>LEITURAS</span><strong id="read-rate">0%</strong><small>com valor estimado</small></div></div>
+      <div class="result-layout"><div class="result-table-wrap"><div class="table-head"><span>RESISTOR</span><span>VALOR ESTIMADO</span><span>CONFIANÇA</span></div><ol id="result-list" class="result-list"></ol></div><aside class="result-help"><span aria-hidden="true">✦</span><h3>Como ler este resultado</h3><p>As caixas numeradas mostram os corpos encontrados. Cada valor vem da sequência das faixas de cores; reflexos e baixa resolução podem reduzir a confiança.</p><button id="new-image-button" class="button button-secondary" type="button">Analisar outra imagem <span aria-hidden="true">→</span></button></aside></div>
+    </section>
+
+    <section id="calculator-panel" class="calculator-panel" aria-labelledby="calculator-title" hidden>
+      <div class="calculator-header">
+        <div><p class="eyebrow">FERRAMENTA</p><h2 id="calculator-title">Calculadora de resistência</h2><p>Converta o valor em faixas de cor ou informe as faixas para descobrir o valor.</p></div>
+        <button id="close-calculator" class="button button-secondary back-detector-button" type="button"><span aria-hidden="true">←</span> Voltar ao detector</button>
+      </div>
+      <div class="calculator-mode-row">
+        <p class="calc-label">Escolha o tipo de resistor</p>
+        <label class="band-count-selector">Número de faixas
+          <select id="band-count-select" aria-controls="four-calculator five-calculator">
+            <option value="4">4 faixas</option>
+            <option value="5">5 faixas</option>
+          </select>
+        </label>
+      </div>
+      <div class="calculator-grid">
+        <div id="resistor-diagram" class="resistor-diagram" role="img" aria-labelledby="resistor-diagram-title">
+          <svg id="resistor-diagram-svg" viewBox="0 0 760 205" xmlns="http://www.w3.org/2000/svg">
+            <title id="resistor-diagram-title">Resistor de 4 faixas</title>
+            <defs>
+              <marker id="diagram-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#24221f" /></marker>
+            </defs>
+            <line x1="18" y1="96" x2="174" y2="96" stroke="#9a9a94" stroke-width="7" stroke-linecap="round" />
+            <line x1="586" y1="96" x2="742" y2="96" stroke="#9a9a94" stroke-width="7" stroke-linecap="round" />
+            <path d="M 208 50 C 185 50 170 70 170 96 C 170 122 185 142 208 142 L 552 142 C 575 142 590 122 590 96 C 590 70 575 50 552 50 Z" fill="#e7ead8" stroke="#24221f" stroke-width="2" />
+            <g id="diagram-bands"></g>
+            <g id="diagram-labels"></g>
+          </svg>
+        </div>
+        <article id="four-calculator" class="calculator-card" aria-label="4 faixas">
+          <div class="calculator-card-heading"><h3>4 faixas</h3><span>2 dígitos + multiplicador + tolerância</span></div>
+          <div class="calculator-fields"><label>Valor em Ω<input id="four-ohms" type="number" min="0.01" step="any" value="470"></label><label>Tolerância<select id="four-value-tolerance"></select></label></div>
+          <button id="four-to-colors" class="button button-primary" type="button">Valor → cores</button>
+          <div id="four-value-colors" class="band-preview" aria-live="polite">—</div>
+          <div class="calc-divider"></div><p class="calc-label">Ou informe as faixas</p>
+          <div class="band-select-grid"><label>1ª<select id="four-band-1"></select></label><label>2ª<select id="four-band-2"></select></label><label>Multiplicador<select id="four-multiplier"></select></label><label>Tolerância<select id="four-tolerance"></select></label></div>
+          <button id="four-to-value" class="button button-secondary" type="button">Cores → valor</button><output id="four-result" class="calc-output" aria-live="polite">—</output>
+        </article>
+        <article id="five-calculator" class="calculator-card" aria-label="5 faixas" hidden>
+          <div class="calculator-card-heading"><h3>5 faixas</h3><span>3 dígitos + multiplicador + tolerância</span></div>
+          <div class="calculator-fields"><label>Valor em Ω<input id="five-ohms" type="number" min="0.01" step="any" value="470"></label><label>Tolerância<select id="five-value-tolerance"></select></label></div>
+          <button id="five-to-colors" class="button button-primary" type="button">Valor → cores</button>
+          <div id="five-value-colors" class="band-preview" aria-live="polite">—</div>
+          <div class="calc-divider"></div><p class="calc-label">Ou informe as faixas</p>
+          <div class="band-select-grid five-band-selects"><label>1ª<select id="five-band-1"></select></label><label>2ª<select id="five-band-2"></select></label><label>3ª<select id="five-band-3"></select></label><label>Multiplicador<select id="five-multiplier"></select></label><label>Tolerância<select id="five-tolerance"></select></label></div>
+          <button id="five-to-value" class="button button-secondary" type="button">Cores → valor</button><output id="five-result" class="calc-output" aria-live="polite">—</output>
+        </article>
+      </div>
+      <div class="section-heading color-code-heading"><div><p class="eyebrow">REFERÊNCIA</p><h3 id="color-code-title">Código de cores</h3></div><span class="color-code-note">Use a tabela como apoio para as duas calculadoras.</span></div>
+      <div class="color-table-wrap">
+        <table class="color-table">
+          <caption>Valores das faixas de cor para resistores de 4 e 5 faixas</caption>
+          <thead><tr><th scope="col">Cor</th><th scope="col">1ª faixa</th><th scope="col">2ª faixa</th><th scope="col">3ª faixa</th><th scope="col">Multiplicador</th><th scope="col">Tolerância</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><span class="color-swatch black"></span>Preto</th><td>0</td><td>0</td><td>0</td><td>×1 Ω</td><td>—</td></tr>
+            <tr><th scope="row"><span class="color-swatch brown"></span>Marrom</th><td>1</td><td>1</td><td>1</td><td>×10 Ω</td><td>±1%</td></tr>
+            <tr><th scope="row"><span class="color-swatch red"></span>Vermelho</th><td>2</td><td>2</td><td>2</td><td>×100 Ω</td><td>±2%</td></tr>
+            <tr><th scope="row"><span class="color-swatch orange"></span>Laranja</th><td>3</td><td>3</td><td>3</td><td>×1 kΩ</td><td>—</td></tr>
+            <tr><th scope="row"><span class="color-swatch yellow"></span>Amarelo</th><td>4</td><td>4</td><td>4</td><td>×10 kΩ</td><td>—</td></tr>
+            <tr><th scope="row"><span class="color-swatch green"></span>Verde</th><td>5</td><td>5</td><td>5</td><td>×100 kΩ</td><td>±0,5%</td></tr>
+            <tr><th scope="row"><span class="color-swatch blue"></span>Azul</th><td>6</td><td>6</td><td>6</td><td>×1 MΩ</td><td>±0,25%</td></tr>
+            <tr><th scope="row"><span class="color-swatch violet"></span>Violeta</th><td>7</td><td>7</td><td>7</td><td>×10 MΩ</td><td>±0,1%</td></tr>
+            <tr><th scope="row"><span class="color-swatch gray"></span>Cinza</th><td>8</td><td>8</td><td>8</td><td>—</td><td>±0,05%</td></tr>
+            <tr><th scope="row"><span class="color-swatch white"></span>Branco</th><td>9</td><td>9</td><td>9</td><td>—</td><td>—</td></tr>
+            <tr><th scope="row"><span class="color-swatch gold"></span>Dourado</th><td>—</td><td>—</td><td>—</td><td>×0,1 Ω</td><td>±5%</td></tr>
+            <tr><th scope="row"><span class="color-swatch silver"></span>Prateado</th><td>—</td><td>—</td><td>—</td><td>×0,01 Ω</td><td>±10%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="band-guide"><span><strong>4 faixas</strong> 1ª e 2ª = dígitos · 3ª = multiplicador · 4ª = tolerância</span><span><strong>5 faixas</strong> 1ª, 2ª e 3ª = dígitos · 4ª = multiplicador · 5ª = tolerância</span></div>
+    </section>
+  </main>
+
+  <footer class="footer"><strong>Resistor Lens</strong><span>Análise em memória · recortes enviados aguardam revisão</span><a href="review.html">Área do revisor</a><a href="https://github.com/Pogeu/detector-resistores" target="_blank" rel="noopener noreferrer">GitHub ↗</a><span class="tribute">Feito para o meu amigo daltônico Igor</span><span>v0.7</span></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+    <script src="app.js?v=1.8" defer></script>
+</body>
+</html>
